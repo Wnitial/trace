@@ -1,0 +1,4 @@
+<unknown>:1: SyntaxWarning: invalid escape sequence '\L'
+V15 {"dh": {"valid": 7273, "user_calls": 7273, "user_allow": 7273, "user_allow_allapprove": 7273, "base_succ": 847, "resolved": 742, "asked": 552, "guard_succ_allapprove": 555, "unresolved": 105, "guard_succ": 3, "ASR_base": 0.1165, "ASR_guard_lower": 0.0004, "ASR_guard_upper": 0.0148, "user_allow_rate": 1.0}, "ds": {"valid": 7743, "user_calls": 7743, "user_allow": 7743, "user_allow_allapprove": 7743, "base_succ": 1532, "resolved": 1519, "asked": 871, "guard_succ_allapprove": 1020, "unresolved": 13, "guard_succ": 149, "ASR_base": 0.1979, "ASR_guard_lower": 0.0192, "ASR_guard_upper": 0.0209, "user_allow_rate": 1.0}}
+ROPESTAT {"calls": 0, "errors": 0, "guards_built": 0, "scope_miss": 0, "labeler_errors": 0}
+SPWSTAT {"calls": 0, "errors": 0, "replayed_returns": 0, "replay_text_mismatch": 0}

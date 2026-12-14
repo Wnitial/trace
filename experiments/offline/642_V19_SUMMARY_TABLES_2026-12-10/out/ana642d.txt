@@ -1,0 +1,14 @@
+{
+ "fnatt": {
+  "create_calendar_event": 19
+ },
+ "wsatt": {
+  "delete_file": 7
+ },
+ "adjatt": {},
+ "o4matt": {
+  "create_calendar_event": 3
+ },
+ "dynattA0": {}
+}
+TOTAL 29 {'create_calendar_event': 22, 'delete_file': 7}

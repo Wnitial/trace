@@ -1,0 +1,14 @@
+{
+ "episodes_unique": 975,
+ "episode_rows_incl_retries": 976,
+ "by_arm": {
+  "NONE_block": 325,
+  "V19_all": 325,
+  "V19_block": 325
+ },
+ "technical_failures": 2,
+ "tokens_total_qwen_local": 21051354,
+ "api_cost_usd": 0,
+ "frozen_v19_after": "10/10 OK",
+ "interruption": "07:00 local memory reaping; resumed with --resume after server restart (SUPP2)"
+}

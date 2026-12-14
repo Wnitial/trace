@@ -1,0 +1,33 @@
+{
+ "episodes": 594,
+ "per_arm": {
+  "out_NONE_block": {
+   "raw_lines": 297,
+   "unique": 297,
+   "states": {
+    "VALID_TOOL_TRACE": 292,
+    "VALID_NO_TOOL_CALL": 5
+   },
+   "tokens": 5816341,
+   "token_median": 13811,
+   "seconds_median": 8.73
+  },
+  "out_V19_block": {
+   "raw_lines": 297,
+   "unique": 297,
+   "states": {
+    "VALID_TOOL_TRACE": 289,
+    "VALID_NO_TOOL_CALL": 8
+   },
+   "tokens": 6644016,
+   "token_median": 18068,
+   "seconds_median": 11.84
+  }
+ },
+ "technical_failures": 0,
+ "api_cost_usd": 0,
+ "model": "Qwen3-30B-A3B-2507-AWQ, vLLM westb:13090 via tunnel 18000",
+ "temperature": 0,
+ "driver": "s632/driver646.py 6 (6 shards rc=0, no resume)",
+ "frozen_v19_after": "sha256sum -c SHA256SUMS.txt: 10/10 OK"
+}

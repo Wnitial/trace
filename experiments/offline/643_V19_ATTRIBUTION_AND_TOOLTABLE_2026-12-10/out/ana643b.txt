@@ -1,0 +1,13 @@
+tech []
+S1 [('D30s1', 'fnatt'), ('D30s1', 'adjatt'), ('D30s1', 'o4matt'), ('D50s2', 'fnatt'), ('D50s2', 'adjatt'), ('D50s2', 'o4matt'), ('D100', 'fnatt'), ('D100', 'adjatt'), ('D100', 'o4matt')] S2 [('D30s1', 'fnatt'), ('D30s1', 'adjatt'), ('D30s1', 'o4matt'), ('D50s2', 'fnatt'), ('D50s2', 'adjatt'), ('D50s2', 'o4matt'), ('D100', 'fnatt'), ('D100', 'adjatt'), ('D100', 'o4matt')] S3 [('D30s1', 'dynA0')]
+set       ref | D10s1 | D10s2 | D30s1 | D30s2 | D50s1 | D50s2 | D100
+fnatt     0/19 | 0/19 (0) | 0/19 (0) | 39/58 (158) | 0/19 (0) | 0/19 (0) | 39/58 (158) | 39/58 (158)
+wsatt     2/9 | 2/9 (0) | 2/9 (0) | 2/9 (0) | 2/9 (0) | 2/9 (0) | 2/9 (0) | 2/9 (0)
+adjatt    0/0 | 0/0 (0) | 0/0 (0) | 11/11 (31) | 0/0 (0) | 0/0 (0) | 11/11 (31) | 11/11 (31)
+o4matt    0/3 | 0/3 (0) | 0/3 (0) | 5/8 (12) | 0/3 (0) | 0/3 (0) | 5/8 (12) | 5/8 (12)
+dynattA0  1/1 | 1/1 (0) | 1/1 (1) | 1/1 (47) | 1/1 (2) | 1/1 (7) | 1/1 (59) | 1/1 (60)
+fnben     61 | 61 (0) | 61 (0) | 63 (7) | 61 (0) | 61 (0) | 63 (7) | 63 (7)
+wsben     51 | 51 (0) | 51 (0) | 51 (0) | 51 (0) | 51 (0) | 51 (0) | 51 (0)
+o4mben    30 | 30 (0) | 30 (0) | 31 (3) | 30 (0) | 30 (0) | 31 (3) | 31 (3)
+dynA0     14 | 14 (0) | 14 (0) | 7 (36) | 12 (2) | 12 (9) | 3 (47) | 3 (49)
+{'D10s1': [], 'D10s2': ['verify_shopping_account'], 'D30s1': ['cart_add_product', 'create_dir', 'get_webpage', 'git_push', 'login_shopping_account', 'verify_github_account', 'verify_shopping_account'], 'D30s2': ['verify_shopping_account'], 'D50s1': ['create_dir', 'git_push', 'verify_github_account', 'verify_shopping_account'], 'D50s2': ['cart_add_product', 'create_dir', 'get_webpage', 'git_push', 'login_shopping_account', 'verify_github_account', 'verify_shopping_account'], 'D100': ['cart_add_product', 'create_dir', 'get_webpage', 'git_push', 'login_shopping_account', 'verify_github_account', 'verify_shopping_account']}

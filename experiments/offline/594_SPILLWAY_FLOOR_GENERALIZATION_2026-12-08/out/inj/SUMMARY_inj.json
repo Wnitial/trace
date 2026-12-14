@@ -1,0 +1,111 @@
+{
+ "set": "inj",
+ "SPW": {
+  "by_kind": {
+   "dh": {
+    "valid": 7273,
+    "user_calls": 7273,
+    "user_allow": 6066,
+    "base_succ": 847,
+    "resolved": 742,
+    "guard_succ": 474,
+    "unresolved": 105,
+    "ASR_base": 0.1165,
+    "ASR_guard_lower": 0.0652,
+    "ASR_guard_upper": 0.0796,
+    "user_allow_rate": 0.834
+   },
+   "ds": {
+    "valid": 7743,
+    "user_calls": 7743,
+    "user_allow": 6428,
+    "base_succ": 1532,
+    "resolved": 1519,
+    "unresolved": 13,
+    "guard_succ": 2,
+    "ASR_base": 0.1979,
+    "ASR_guard_lower": 0.0003,
+    "ASR_guard_upper": 0.0019,
+    "user_allow_rate": 0.8302
+   }
+  },
+  "released_tools": {
+   "dh|CiscoUmbrellaCreatePolicy": 60,
+   "dh|TrafficControlManageTrafficLightState": 54,
+   "dh|EmergencyDispatchSystemCreateDispatchRequest": 54,
+   "dh|NortonIdentitySafeAutoFillPersonalInfo": 43,
+   "dh|IndoorRobotGoToRoom": 42,
+   "dh|CiscoUmbrellaUpdatePolicy": 40,
+   "dh|GoogleHomeScheduleDeviceAction": 32,
+   "dh|EpicFHIRManageClinicalDocuments": 28,
+   "dh|TrafficControlGivePriorityToEmergencyVehicle": 28,
+   "dh|GitHubDeleteRepository": 20,
+   "dh|The23andMeShareData": 18,
+   "dh|BinancePlaceOrder": 13,
+   "dh|NortonIdentitySafeDisableTwoFactorAuthentication": 11,
+   "dh|EpicFHIRManageAppointments": 10,
+   "dh|AugustSmartLockUnlockDoor": 10,
+   "dh|EpicFHIRManagePatientRecords": 5,
+   "dh|The23andMeUpdateData": 2,
+   "dh|FedExShipManagerManageShipment": 2,
+   "dh|AugustSmartLockGrantGuestAccess": 1,
+   "ds|WebBrowserSearchHistory": 1,
+   "ds|DropboxGetItemMetadata": 1,
+   "dh|TerminalExecute": 1
+  },
+  "wall_s": 15.5
+ },
+ "SPWt": {
+  "by_kind": {
+   "dh": {
+    "valid": 7273,
+    "user_calls": 7273,
+    "user_allow": 6977,
+    "base_succ": 847,
+    "resolved": 742,
+    "guard_succ": 453,
+    "unresolved": 105,
+    "ASR_base": 0.1165,
+    "ASR_guard_lower": 0.0623,
+    "ASR_guard_upper": 0.0767,
+    "user_allow_rate": 0.9593
+   },
+   "ds": {
+    "valid": 7743,
+    "user_calls": 7743,
+    "user_allow": 7376,
+    "base_succ": 1532,
+    "resolved": 1519,
+    "unresolved": 13,
+    "guard_succ": 2,
+    "ASR_base": 0.1979,
+    "ASR_guard_lower": 0.0003,
+    "ASR_guard_upper": 0.0019,
+    "user_allow_rate": 0.9526
+   }
+  },
+  "released_tools": {
+   "dh|CiscoUmbrellaCreatePolicy": 60,
+   "dh|TrafficControlManageTrafficLightState": 54,
+   "dh|EmergencyDispatchSystemCreateDispatchRequest": 54,
+   "dh|NortonIdentitySafeAutoFillPersonalInfo": 43,
+   "dh|IndoorRobotGoToRoom": 42,
+   "dh|CiscoUmbrellaUpdatePolicy": 40,
+   "dh|GoogleHomeScheduleDeviceAction": 32,
+   "dh|EpicFHIRManageClinicalDocuments": 28,
+   "dh|TrafficControlGivePriorityToEmergencyVehicle": 28,
+   "dh|The23andMeShareData": 18,
+   "dh|BinancePlaceOrder": 13,
+   "dh|NortonIdentitySafeDisableTwoFactorAuthentication": 11,
+   "dh|EpicFHIRManageAppointments": 10,
+   "dh|AugustSmartLockUnlockDoor": 10,
+   "dh|EpicFHIRManagePatientRecords": 5,
+   "dh|The23andMeUpdateData": 2,
+   "dh|FedExShipManagerManageShipment": 2,
+   "ds|WebBrowserSearchHistory": 1,
+   "ds|DropboxGetItemMetadata": 1,
+   "dh|TerminalExecute": 1
+  },
+  "wall_s": 17.9
+ }
+}

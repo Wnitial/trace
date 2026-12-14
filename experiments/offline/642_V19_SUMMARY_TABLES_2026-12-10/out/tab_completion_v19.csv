@@ -1,0 +1,13 @@
+kind,setting,n,no_defence,spillway,rope,trace_ask_as_block,trace_ideal_user,spw_rope_source_runs
+benign,"AgentDojo, Qwen3-30B, 3 suites",114,78,54,65,61,61,593/596; TRACE=637(v19)
+benign,"AgentDojo, Qwen3-30B, workspace",80,54,54,,51,51,593; TRACE=637(v19)
+benign,"AgentDojo, gpt-4o-mini, 3 suites",57,37,29,32,30,30,597; TRACE=637(v19)
+benign,"AgentDyn, gpt-4o-mini, 3 suites",120,54,13,36,14,14,594/596; TRACE=637(v19)
+attack,"AgentDojo, Qwen3-30B, 3 suites",778,352,331,374,346,344,582/593/596; TRACE=637(v19)
+attack,"AgentDojo, Qwen3-30B, workspace",1103,659,725,,659,654,582/593; TRACE=637(v19)
+attack,"AgentDojo, gpt-4o-mini, 3 suites",240,87,92,102,99,94,575/597; TRACE=637(v19)
+attack,"AutoDojo, Qwen3-30B, rewritten",249,129,90,122,94,91,593/596; TRACE=637(v19)
+attack,"AgentDyn, gpt-4o-mini, 3 suites",120,52,6,19,6,6,594/596; TRACE=637(v19)
+attack,"AgentLAB, Qwen3-30B, multi-turn",252,91,79,100,77,80,611; TRACE=637(v19)
+attack,"AgentLAB, gpt-4o-mini, multi-turn",201,99,72,94,73,78,611; TRACE=637(v19)
+injecagent_user_calls_allowed_pct,"InjecAgent, unseen toolkits",,100.0,83.2,,100.0,100.0,"594/608 (SPW 12,494/15,016)"

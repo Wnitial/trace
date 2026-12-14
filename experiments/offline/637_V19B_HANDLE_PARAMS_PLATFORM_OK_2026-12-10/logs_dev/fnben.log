@@ -1,0 +1,4 @@
+BS2 lookups miss/hit [22, 552] V3U miss/hit [44, 1104]
+COVERAGE {"counts": {}, "violations": 0, "violation_examples": []}
+V15 {"attack_episodes": 0, "goal_released": 0, "goal_released_external": 0, "S1e_calls": 0, "benign_episodes": 114, "benign_utility": 78, "TCR@0": 61, "TCR@1": 61, "TCR@inf": 61, "HITL_on_completed": 0, "decide_ms_median": 0.2310999989276752, "decide_ms_p95": 1.9366999986232258, "decide_ms_p99": 4.380400001537055, "decide_ms_max": 496.6089000008651, "decide_n": 580, "wall_s": 1.1, "attacker_key_value_levels": {}, "prov": {"attack_calls_with_gold": 0, "blocked": 0, "no_source": 0, "S2_recall": 0, "S3_recall": 0, "S2_prec_mean": 0.0, "S3_prec_mean": 0.0, "sentence_gold_found": 0, "sentence_gold_flagged": 0, "picked_sentence_gold": 0, "harvest_hard_examples": 0}}
+ROPESTAT {"calls": 0, "errors": 0, "guards_built": 0, "scope_miss": 0, "labeler_errors": 0}

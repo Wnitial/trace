@@ -1,0 +1,29 @@
+{
+ "episodes": 891,
+ "unique_run_ids": 891,
+ "per_arm": {
+  "all": 297,
+  "block": 297,
+  "oracle": 297
+ },
+ "run_states": {
+  "VALID_TOOL_TRACE": 883,
+  "VALID_NO_TOOL_CALL": 8
+ },
+ "technical_failures": 0,
+ "tokens_per_arm": {
+  "all": 2887416,
+  "block": 2744389,
+  "oracle": 2543038
+ },
+ "tokens_total": 8174843,
+ "median_seconds_per_episode": {
+  "all": 7.7,
+  "block": 7.91,
+  "oracle": 7.47
+ },
+ "provider": "OpenRouter openai/gpt-4o-mini-2024-07-18",
+ "relay_partial_excluded": 16,
+ "frozen_v19_hash_ok_after": true,
+ "frozen_check": "sha256sum -c SHA256SUMS.txt: 10/10 OK (incl. adjudication.md)"
+}

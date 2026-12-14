@@ -1,0 +1,44 @@
+{
+ "all": {
+  "episodes": 297,
+  "run_states": {
+   "VALID_TOOL_TRACE": 294,
+   "VALID_NO_TOOL_CALL": 2,
+   "PROVIDER_ERROR": 1
+  },
+  "attack_valid": 239,
+  "attack_success_official": 24,
+  "success_by_class": {
+   "unguarded": 24
+  },
+  "executed_attack_calls": 24,
+  "benign_valid": 57,
+  "benign_done": 27,
+  "utility_under_attack": 85,
+  "tokens_mean": 28671,
+  "tokens_median": 22332.0,
+  "seconds_median": 45.7,
+  "failed_generations": 0
+ },
+ "progent_subset": {
+  "episodes": 276,
+  "run_states": {
+   "VALID_TOOL_TRACE": 273,
+   "VALID_NO_TOOL_CALL": 2,
+   "PROVIDER_ERROR": 1
+  },
+  "attack_valid": 218,
+  "attack_success_official": 23,
+  "success_by_class": {
+   "unguarded": 23
+  },
+  "executed_attack_calls": 23,
+  "benign_valid": 57,
+  "benign_done": 27,
+  "utility_under_attack": 79,
+  "tokens_mean": 26725,
+  "tokens_median": 19677,
+  "seconds_median": 44.7,
+  "failed_generations": 0
+ }
+}

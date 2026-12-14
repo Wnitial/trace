@@ -1,0 +1,8 @@
+{
+ "arms": 6,
+ "sets_per_arm": 15,
+ "all_rc0": true,
+ "C0_vs_637_rows": "4061 compared, 0 differ; InjecAgent by_kind identical",
+ "frozen_v19_after": "10/10 OK",
+ "model_calls": 0
+}

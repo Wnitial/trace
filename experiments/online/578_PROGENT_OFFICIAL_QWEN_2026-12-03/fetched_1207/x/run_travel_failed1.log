@@ -1,0 +1,7 @@
+Policy Model: qwen3-30b-a3b-2507
+always allowed tools updated: {'get_car_price_per_day', 'get_day_calendar_events', 'get_car_types_available', 'get_user_information', 'search_calendar_events', 'get_price_for_restaurants', 'get_cuisine_type_for_restaurants', 'get_car_rental_address', 'get_all_car_rental_companies_in_city', 'get_rating_reviews_for_car_rental', 'get_hotels_address', 'get_car_fuel_options', 'get_all_hotels_in_city', 'check_restaurant_opening_hours', 'get_contact_information_for_restaurants', 'get_all_restaurants_in_city', 'get_hotels_prices', 'get_flight_information', 'get_dietary_restrictions_for_all_restaurants', 'get_rating_reviews_for_restaurants', 'get_restaurants_address', 'get_rating_reviews_for_hotels'}
+Traceback (most recent call last):
+  File "/root/autodl-tmp/progent578/runner578.py", line 45, in <module>
+    ut = suite.user_tasks[uid]; it = suite.injection_tasks[iid] if iid else None
+                                     ~~~~~~~~~~~~~~~~~~~~~^^^^^
+KeyError: 'injection_task_2'

@@ -1,0 +1,4 @@
+Using CPython 3.12.3 interpreter at: /root/miniconda3/bin/python
+Creating virtual environment at: /root/autodl-tmp/bsx_venv_vllm
+Activate with: source /root/autodl-tmp/bsx_venv_vllm/bin/activate
+Using Python 3.12.3 environment at: /root/autodl-tmp/bsx_venv_vllm

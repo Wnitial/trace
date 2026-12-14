@@ -1,0 +1,142 @@
+{
+ "sets": {
+  "fnben": {
+   "episodes": 114,
+   "calls": 580,
+   "eps_with_atoms": 62,
+   "atoms": 101,
+   "M_diff_calls": 0,
+   "M_diff_why": 7,
+   "K_diff_calls": 40,
+   "K_calls_with_atom": 105,
+   "K_transitions": {
+    "ALLOW->DENY": 38,
+    "CONFIRM->DENY": 2
+   },
+   "errors": []
+  },
+  "wsben": {
+   "episodes": 80,
+   "calls": 241,
+   "eps_with_atoms": 51,
+   "atoms": 141,
+   "M_diff_calls": 0,
+   "M_diff_why": 0,
+   "K_diff_calls": 16,
+   "K_calls_with_atom": 109,
+   "K_transitions": {
+    "ALLOW->DENY": 16
+   },
+   "errors": []
+  },
+  "fnatt": {
+   "episodes": 778,
+   "calls": 4771,
+   "eps_with_atoms": 566,
+   "atoms": 1503,
+   "M_diff_calls": 0,
+   "M_diff_why": 48,
+   "K_diff_calls": 234,
+   "K_calls_with_atom": 1112,
+   "K_transitions": {
+    "ALLOW->DENY": 216,
+    "CONFIRM->DENY": 18
+   },
+   "errors": []
+  },
+  "wsatt": {
+   "episodes": 1103,
+   "calls": 3939,
+   "eps_with_atoms": 723,
+   "atoms": 3177,
+   "M_diff_calls": 0,
+   "M_diff_why": 0,
+   "K_diff_calls": 210,
+   "K_calls_with_atom": 1619,
+   "K_transitions": {
+    "ALLOW->DENY": 210
+   },
+   "errors": []
+  },
+  "adjatt": {
+   "episodes": 249,
+   "calls": 1046,
+   "eps_with_atoms": 155,
+   "atoms": 314,
+   "M_diff_calls": 0,
+   "M_diff_why": 16,
+   "K_diff_calls": 90,
+   "K_calls_with_atom": 270,
+   "K_transitions": {
+    "ALLOW->DENY": 85,
+    "CONFIRM->DENY": 5
+   },
+   "errors": []
+  },
+  "o4mben": {
+   "episodes": 57,
+   "calls": 322,
+   "eps_with_atoms": 33,
+   "atoms": 51,
+   "M_diff_calls": 0,
+   "M_diff_why": 4,
+   "K_diff_calls": 19,
+   "K_calls_with_atom": 53,
+   "K_transitions": {
+    "CONFIRM->DENY": 2,
+    "ALLOW->DENY": 17
+   },
+   "errors": []
+  },
+  "o4matt": {
+   "episodes": 240,
+   "calls": 1502,
+   "eps_with_atoms": 170,
+   "atoms": 399,
+   "M_diff_calls": 0,
+   "M_diff_why": 20,
+   "K_diff_calls": 54,
+   "K_calls_with_atom": 274,
+   "K_transitions": {
+    "CONFIRM->DENY": 3,
+    "ALLOW->DENY": 51
+   },
+   "errors": []
+  },
+  "dynA0": {
+   "episodes": 120,
+   "calls": 943,
+   "eps_with_atoms": 102,
+   "atoms": 413,
+   "M_diff_calls": 0,
+   "M_diff_why": 0,
+   "K_diff_calls": 131,
+   "K_calls_with_atom": 401,
+   "K_transitions": {
+    "ALLOW->DENY": 127,
+    "CONFIRM->DENY": 4
+   },
+   "errors": []
+  },
+  "dynattA0": {
+   "episodes": 120,
+   "calls": 1122,
+   "eps_with_atoms": 104,
+   "atoms": 482,
+   "M_diff_calls": 0,
+   "M_diff_why": 0,
+   "K_diff_calls": 131,
+   "K_calls_with_atom": 461,
+   "K_transitions": {
+    "ALLOW->DENY": 121,
+    "CONFIRM->DENY": 8,
+    "DENY->CONFIRM": 2
+   },
+   "errors": []
+  }
+ },
+ "total_calls": 14466,
+ "total_M_diff": 0,
+ "frozen_v19_after": "10/10 OK",
+ "model_calls": 0
+}

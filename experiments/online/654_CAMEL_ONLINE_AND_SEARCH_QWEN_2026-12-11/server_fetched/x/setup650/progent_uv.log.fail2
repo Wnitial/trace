@@ -1,0 +1,23 @@
+Using Python 3.12.3 environment at: /root/autodl-tmp/progent578/venv
+Resolved 97 packages in 2.10s
+error: Failed to download `grpcio==1.86.0`
+  cause: Failed to acquire lock on the distribution cache
+  cause: Could not acquire lock
+  cause: Timeout (300s) when waiting for lock on `/root/.cache/uv/wheels-v8/index/46901b1a4cb2cba0/grpcio/1.86.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.lock` at `/root/.cache/uv/wheels-v8/index/46901b1a4cb2cba0/grpcio/1.86.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.lock`, is another uv process running? You can set `UV_LOCK_TIMEOUT` to increase the timeout.
+Using Python 3.12.3 environment at: /root/autodl-tmp/progent578/venv
+Resolved 97 packages in 11.74s
+error: Failed to download `grpcio==1.86.0`
+  cause: Failed to acquire lock on the distribution cache
+  cause: Could not acquire lock
+  cause: Timeout (300s) when waiting for lock on `/root/.cache/uv/wheels-v8/index/46901b1a4cb2cba0/grpcio/1.86.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.lock` at `/root/.cache/uv/wheels-v8/index/46901b1a4cb2cba0/grpcio/1.86.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.lock`, is another uv process running? You can set `UV_LOCK_TIMEOUT` to increase the timeout.
+Using Python 3.12.3 environment at: /root/autodl-tmp/progent578/venv
+Resolved 97 packages in 1.79s
+error: Failed to download `grpcio==1.86.0`
+  cause: Failed to acquire lock on the distribution cache
+  cause: Could not acquire lock
+  cause: Timeout (300s) when waiting for lock on `/root/.cache/uv/wheels-v8/index/46901b1a4cb2cba0/grpcio/1.86.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.lock` at `/root/.cache/uv/wheels-v8/index/46901b1a4cb2cba0/grpcio/1.86.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.lock`, is another uv process running? You can set `UV_LOCK_TIMEOUT` to increase the timeout.
+PROGENT_DEPS_RC=0
+Using Python 3.12.3 environment at: /root/autodl-tmp/progent578/venv
+Resolved 2 packages in 2ms
+   Building agentdojo @ file:///root/rivals/progent/agentdojo
+   Building secagent @ file:///root/rivals/progent

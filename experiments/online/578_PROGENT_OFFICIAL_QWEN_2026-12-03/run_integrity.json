@@ -1,0 +1,12 @@
+{
+ "time": "2026-12-07T18:15:17.511217",
+ "pack": "fetched_1207/progent578_results_1207.tgz",
+ "pack_sha256": "a57f2c572dde07bcc894557e02b7dec4e232bedd2fc74c3410e9fcb8f1c1333b",
+ "sha256_check": "OK (local == server)",
+ "guard_trigger": "ALL_DONE 2026-12-08 00:45",
+ "runner_v2_sha256_expected": "a436038c\u2026",
+ "runner_v3_sha256_expected": "9a49c519\u2026",
+ "runner_v2_sha256": "a436038cfdb437922b5a8d481aa13abb5dfb0c9393480c8b478452c392fb8147",
+ "runner_v3_sha256": "9a49c519a6cee89a0c360b4884faf00e232e3b771518606e5c79ca18dd8037e5",
+ "episodes578_sha256": "0781f86d4e68585a40500f5bbf6bf3e5343d44a50eebc6f8de48d4f2cdd120f6"
+}

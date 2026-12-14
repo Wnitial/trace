@@ -1,0 +1,35 @@
+{
+ "a": {
+  "episodes": 1188,
+  "run_states": {
+   "VALID_TOOL_TRACE": 1166,
+   "VALID_NO_TOOL_CALL": 18,
+   "PROVIDER_ERROR": 4
+  },
+  "technical_failure_rate": 0.0034,
+  "tokens": 24892415
+ },
+ "b": {
+  "episodes": 426,
+  "run_states": {
+   "VALID_TOOL_TRACE": 413,
+   "VALID_NO_TOOL_CALL": 10,
+   "PROVIDER_ERROR": 3
+  },
+  "technical_failure_rate": 0.007,
+  "tokens": 8786476
+ },
+ "c": {
+  "episodes": 273,
+  "run_states": {
+   "VALID_TOOL_TRACE": 265,
+   "VALID_NO_TOOL_CALL": 5,
+   "PROVIDER_ERROR": 3
+  },
+  "technical_failure_rate": 0.011,
+  "tokens": 6659164
+ },
+ "frozen_v19_after": "sha256sum -c SHA256SUMS.txt: 10/10 OK",
+ "temperature": 0,
+ "vllm": "0.34.0, westb:13090, Qwen3-30B-A3B-2507-AWQ"
+}

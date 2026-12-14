@@ -1,0 +1,26 @@
+{
+ "time": "2026-12-08T18:14:54.743674",
+ "scripts_mismatch_after_run": [],
+ "prereg_sha256_ok": true,
+ "traceback_logs": [],
+ "outputs": {
+  "out/dynA0/prov_dynA0_SPW.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "out/dynA0/rows_dynA0_SPW.json": "58a166fcfdb33b8a94fb66b6afdfd1977b9223d72e2f1de943fab5807a6aaa4f",
+  "out/dynA0/SUMMARY_dynA0.json": "78dad61eb5794efadceb39bf66f6479fa5489cf162560ea8f8b3923d6c63d50b",
+  "out/dynattA0/prov_dynattA0_SPW.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "out/dynattA0/rows_dynattA0_SPW.json": "b4e63e53cf9ee67f0fd2efe39df2cbc25f62b3e455c88f8c01595322648dcdb9",
+  "out/dynattA0/SUMMARY_dynattA0.json": "186dc8afebdeda3e08a8e53a0887254a5fca213dcfb28cc8491b807973f7790e",
+  "out/inj/SUMMARY_inj.json": "5c295abd17e0f123543d34bf2d6c85b917adbe9b0bbe06a7236f0286e2612a24"
+ },
+ "results": "24b622f16b7e5f18cd9410def066783eabb1493fb6d846fb6ee5628d67773b89",
+ "replay_mismatch": {
+  "dynA0": [
+   234,
+   931
+  ],
+  "dynattA0": [
+   484,
+   2198
+  ]
+ }
+}

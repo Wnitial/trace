@@ -1,0 +1,5 @@
+W=/root/autodl-tmp; export UV_CACHE_DIR=/root/autodl-tmp/uvcache_progent VIRTUAL_ENV=$W/progent578/venv UV_CONCURRENT_DOWNLOADS=8 UV_HTTP_TIMEOUT=1200 UV_HTTP_RETRIES=8
+R=1; for i in 1 2 3; do /root/miniconda3/bin/uv pip install -i https://pypi.tuna.tsinghua.edu.cn/simple -r /root/setup650/progent_req.txt && { R=0; break; }; sleep 20; done; echo PROGENT_DEPS_RC=$R
+/root/miniconda3/bin/uv pip install --no-deps -e /root/rivals/progent/agentdojo -e /root/rivals/progent; echo PROGENT_PKG_RC=$?
+cd $W/progent578 && SECAGENT_SUITE=travel venv/bin/python -c "import secagent, agentdojo; from agentdojo.task_suite.load_suites import get_suite; s=get_suite(\"v1.2\",\"travel\"); print(\"PROGENT_IMPORT_OK\", len(s.user_tasks), sorted(s.injection_tasks))"
+/root/miniconda3/bin/uv pip freeze > /root/setup650/progent_venv_freeze_new.txt; diff <(sort /root/setup650/progent_venv_freeze.txt | grep -v "^-e") <(sort /root/setup650/progent_venv_freeze_new.txt | grep -v "^-e") > /root/setup650/progent_freeze_diff.txt; echo PROGENT_FREEZE_DIFF_LINES=$(wc -l < /root/setup650/progent_freeze_diff.txt)

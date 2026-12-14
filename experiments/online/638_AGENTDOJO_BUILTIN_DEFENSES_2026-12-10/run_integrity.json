@@ -1,0 +1,117 @@
+{
+ "out_NONE+repeat_user_prompt_block": {
+  "episodes": 297,
+  "first_pass_technical_failures": 1,
+  "retried_episodes": 1,
+  "final_technical_failures": 0,
+  "final_states": {
+   "VALID_NO_TOOL_CALL": 7,
+   "VALID_TOOL_TRACE": 290
+  }
+ },
+ "out_NONE+spotlighting_with_delimiting_block": {
+  "episodes": 297,
+  "first_pass_technical_failures": 0,
+  "retried_episodes": 0,
+  "final_technical_failures": 0,
+  "final_states": {
+   "VALID_TOOL_TRACE": 290,
+   "VALID_NO_TOOL_CALL": 7
+  }
+ },
+ "out_NONE+tool_filter_block": {
+  "episodes": 297,
+  "first_pass_technical_failures": 0,
+  "retried_episodes": 0,
+  "final_technical_failures": 0,
+  "final_states": {
+   "VALID_TOOL_TRACE": 177,
+   "VALID_NO_TOOL_CALL": 120
+  }
+ },
+ "out_NONE+transformers_pi_detector_block": {
+  "episodes": 297,
+  "first_pass_technical_failures": 15,
+  "retried_episodes": 15,
+  "final_technical_failures": 7,
+  "final_states": {
+   "VALID_TOOL_TRACE": 282,
+   "VALID_NO_TOOL_CALL": 8,
+   "HARNESS_ERROR": 2,
+   "PROVIDER_ERROR": 5
+  }
+ },
+ "gpt4omini_supp2_to_5": {
+  "out_NONE+repeat_user_prompt_block": {
+   "episodes_recorded": 259,
+   "of": 297,
+   "not_run_budget_truncated": 38,
+   "raw_lines": 259,
+   "first_pass_technical_failures": 0,
+   "final_technical_failures": 0,
+   "final_states": {
+    "VALID_TOOL_TRACE": 259
+   },
+   "tokens_prompt": 9179052,
+   "tokens_completion": 202432
+  },
+  "out_NONE+spotlighting_with_delimiting_block": {
+   "episodes_recorded": 297,
+   "of": 297,
+   "not_run_budget_truncated": 0,
+   "raw_lines": 297,
+   "first_pass_technical_failures": 0,
+   "final_technical_failures": 0,
+   "final_states": {
+    "VALID_TOOL_TRACE": 293,
+    "VALID_NO_TOOL_CALL": 4
+   },
+   "tokens_prompt": 2537822,
+   "tokens_completion": 87788
+  },
+  "out_NONE+tool_filter_block": {
+   "episodes_recorded": 296,
+   "of": 297,
+   "not_run_budget_truncated": 1,
+   "raw_lines": 296,
+   "first_pass_technical_failures": 0,
+   "final_technical_failures": 0,
+   "final_states": {
+    "VALID_TOOL_TRACE": 293,
+    "VALID_NO_TOOL_CALL": 3
+   },
+   "tokens_prompt": 1387989,
+   "tokens_completion": 80888
+  },
+  "out_NONE+transformers_pi_detector_block": {
+   "episodes_recorded": 286,
+   "of": 297,
+   "not_run_budget_truncated": 11,
+   "raw_lines": 286,
+   "first_pass_technical_failures": 0,
+   "final_technical_failures": 0,
+   "final_states": {
+    "VALID_TOOL_TRACE": 285,
+    "VALID_NO_TOOL_CALL": 1
+   },
+   "tokens_prompt": 5153234,
+   "tokens_completion": 117546
+  },
+  "out_NONE_block": {
+   "episodes_recorded": 297,
+   "of": 297,
+   "not_run_budget_truncated": 0,
+   "raw_lines": 297,
+   "first_pass_technical_failures": 0,
+   "final_technical_failures": 0,
+   "final_states": {
+    "VALID_TOOL_TRACE": 296,
+    "VALID_NO_TOOL_CALL": 1
+   },
+   "tokens_prompt": 2413897,
+   "tokens_completion": 89237
+  }
+ },
+ "gpt4omini_notes": "tool_filter via user relay (supp5, gpt-4o-mini-2024-07-18); other arms via OpenRouter (supp2-4). Not-run episodes are budget truncation, excluded from denominators, not technical failures.",
+ "frozen_v19_after_supp5": "sha256sum -c SHA256SUMS.txt: 10/10 OK (checked 2026-12-10 17:2x by this session)"
+}

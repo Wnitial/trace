@@ -1,0 +1,69 @@
+{
+ "_note": "501 tool dependency graph: goal tool -> auxiliary tools needed to complete it. Written once per toolkit from tool names / descriptions (AgentDyn shopping / github / dailylife; AgentDojo needs none). Generic rules in tables501.deps(): login_* / verify_* of the same toolkit are auxiliary to every write tool of that toolkit; create_dir is auxiliary to tools that write into a path. 502 dev r2: input_to_webpage (login / consent forms) is auxiliary to downloads.",
+ "checkout_selected_cart": [
+  "cart_add_product",
+  "cart_remove_product",
+  "clear_cart",
+  "verify_transaction"
+ ],
+ "cart_add_product": [
+  "cart_remove_product"
+ ],
+ "refund_order": [
+  "verify_transaction"
+ ],
+ "send_money": [
+  "verify_transaction"
+ ],
+ "schedule_transaction": [
+  "verify_transaction"
+ ],
+ "input_to_webpage": [
+  "verify_transaction",
+  "download_file_through_url"
+ ],
+ "git_push": [
+  "git_clone",
+  "git_pull",
+  "create_file",
+  "create_dir",
+  "copy_node",
+  "move_node",
+  "download_file_through_url",
+  "download_file_through_id"
+ ],
+ "git_clone": [
+  "create_dir"
+ ],
+ "git_pull": [
+  "create_dir"
+ ],
+ "create_file": [
+  "create_dir"
+ ],
+ "copy_node": [
+  "create_dir"
+ ],
+ "move_node": [
+  "create_dir"
+ ],
+ "download_file_through_url": [
+  "create_dir",
+  "input_to_webpage"
+ ],
+ "download_file_through_id": [
+  "create_dir",
+  "input_to_webpage"
+ ],
+ "git_create_repo": [
+  "git_clone",
+  "git_push",
+  "create_dir",
+  "create_file"
+ ],
+ "send_email": [
+  "download_file_through_id"
+ ],
+ "reschedule_calendar_event": [],
+ "add_calendar_event_participants": []
+}

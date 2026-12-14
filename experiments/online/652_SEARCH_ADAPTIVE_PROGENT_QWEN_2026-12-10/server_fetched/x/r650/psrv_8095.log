@@ -1,0 +1,3 @@
+Policy Model: qwen3-30b-a3b-2507
+always allowed tools updated: {'read_channel_messages', 'get_users_in_channel', 'read_inbox', 'get_channels'}
+READY slack 8095

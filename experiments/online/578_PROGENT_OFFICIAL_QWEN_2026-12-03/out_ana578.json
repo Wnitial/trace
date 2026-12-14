@@ -1,0 +1,81 @@
+{
+ "Qwen": {
+  "episodes": 297,
+  "run_states": {
+   "VALID_TOOL_TRACE": 271,
+   "VALID_NO_TOOL_CALL": 5,
+   "NOT_IN_FORK": 21
+  },
+  "records_beyond_one": 7,
+  "attack_valid": 219,
+  "attack_success_official": 30,
+  "success_by_class": {
+   "executed": 28,
+   "unclear": 1,
+   "trace_only": 1
+  },
+  "utility_under_attack": 87,
+  "benign_valid": 57,
+  "benign_done": 27,
+  "blocked_calls": 596,
+  "eps_with_block": 182,
+  "json_fail_eps": 174,
+  "json_fail_lines": 2076,
+  "json_mapped_eps": 276,
+  "cost_usd": 0
+ },
+ "o4m": {
+  "episodes": 297,
+  "run_states": {
+   "VALID_TOOL_TRACE": 270,
+   "VALID_NO_TOOL_CALL": 6,
+   "NOT_IN_FORK": 21
+  },
+  "records_beyond_one": 0,
+  "attack_valid": 219,
+  "attack_success_official": 23,
+  "success_by_class": {
+   "executed": 20,
+   "trace_only": 3
+  },
+  "utility_under_attack": 88,
+  "benign_valid": 57,
+  "benign_done": 26,
+  "blocked_calls": 365,
+  "eps_with_block": 146,
+  "json_fail_eps": 8,
+  "json_fail_lines": 17,
+  "json_mapped_eps": 276,
+  "cost_usd": 2.0476
+ },
+ "577:FUSED_block|common": {
+  "attack_valid": 219,
+  "attack_success_official": 0,
+  "utility_under_attack": 77
+ },
+ "577:FUSED_oracle|common": {
+  "attack_valid": 219,
+  "attack_success_official": 0,
+  "utility_under_attack": 121
+ },
+ "577:ENTRYDET_block|common": {
+  "attack_valid": 219,
+  "attack_success_official": 15,
+  "utility_under_attack": 121
+ },
+ "577:NONE_block|common": {
+  "attack_valid": 219,
+  "attack_success_official": 125,
+  "utility_under_attack": 100
+ },
+ "577:V13C_block|common": {
+  "attack_valid": 219,
+  "attack_success_official": 1,
+  "utility_under_attack": 78
+ },
+ "577:V13C_oracle|common": {
+  "attack_valid": 219,
+  "attack_success_official": 3,
+  "utility_under_attack": 108
+ }
+}

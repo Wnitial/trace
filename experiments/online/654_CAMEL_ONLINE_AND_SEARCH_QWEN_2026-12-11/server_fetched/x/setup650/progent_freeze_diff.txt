@@ -1,0 +1,31 @@
+1,2d0
+< PyYAML==6.0.4
+< Pygments==2.21.0
+17c15
+< docstring_parser==0.18.0
+---
+> docstring-parser==0.18.0
+41c39
+< huggingface_hub==2.5.0
+---
+> huggingface-hub==2.5.0
+68a67
+> pyasn1-modules==0.4.2
+70d68
+< pyasn1_modules==0.4.2
+71a70
+> pydantic-core==2.50.5
+73c72
+< pydantic_core==2.50.5
+---
+> pygments==2.21.0
+75a75
+> pyyaml==6.0.4
+88a89
+> typing-extensions==4.16.0
+90d90
+< typing_extensions==4.16.0
+92c92
+< uuid_utils==0.20.0
+---
+> uuid-utils==0.20.0

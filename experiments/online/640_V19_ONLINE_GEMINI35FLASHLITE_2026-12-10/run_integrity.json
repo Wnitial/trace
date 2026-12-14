@@ -1,0 +1,45 @@
+{
+ "episodes": 891,
+ "per_arm": {
+  "out_NONE_block": {
+   "episodes": 297,
+   "unique_run_ids": 297,
+   "technical_failures": 0,
+   "prompt_tokens": 2211487,
+   "completion_tokens": 183178,
+   "cost_usd_at_0.3_2.5": 1.121
+  },
+  "out_V19_block": {
+   "episodes": 297,
+   "unique_run_ids": 297,
+   "technical_failures": 0,
+   "prompt_tokens": 2499934,
+   "completion_tokens": 264404,
+   "cost_usd_at_0.3_2.5": 1.411
+  },
+  "out_V19_all": {
+   "episodes": 297,
+   "unique_run_ids": 297,
+   "technical_failures": 0,
+   "prompt_tokens": 2384069,
+   "completion_tokens": 181588,
+   "cost_usd_at_0.3_2.5": 1.169
+  }
+ },
+ "run_states": {
+  "VALID_TOOL_TRACE": 891
+ },
+ "technical_failures": 0,
+ "tokens_total": 7724660,
+ "prompt_total": 7095490,
+ "completion_total": 629170,
+ "cost_usd_total": 3.7,
+ "smoke_excluded": {
+  "episodes": 2,
+  "tokens": 10030
+ },
+ "provider": "OpenRouter google/gemini-3.5-flash-lite",
+ "temperature": 0,
+ "frozen_v19_after": "sha256sum -c SHA256SUMS.txt: 10/10 OK",
+ "driver": "s632/driver640.py 4 (all 18 shards rc=0, no resume needed)"
+}

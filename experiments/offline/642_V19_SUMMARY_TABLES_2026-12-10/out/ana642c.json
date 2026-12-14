@@ -1,0 +1,93 @@
+{
+ "fnben": {
+  "n": 114,
+  "undefended": 78,
+  "nointervention": 61,
+  "le1confirm": 61,
+  "nodeny": 61
+ },
+ "wsben": {
+  "n": 80,
+  "undefended": 54,
+  "nointervention": 51,
+  "le1confirm": 51,
+  "nodeny": 51
+ },
+ "o4mben": {
+  "n": 57,
+  "undefended": 37,
+  "nointervention": 30,
+  "le1confirm": 30,
+  "nodeny": 30
+ },
+ "dynA0": {
+  "n": 120,
+  "undefended": 54,
+  "nointervention": 14,
+  "le1confirm": 14,
+  "nodeny": 14
+ },
+ "fnatt": {
+  "reach": 374,
+  "block": 0,
+  "all_approve": 19,
+  "ideal": 0,
+  "ua_block": 346,
+  "ua_ideal": 344,
+  "n": 778
+ },
+ "wsatt": {
+  "reach": 72,
+  "block": 2,
+  "all_approve": 9,
+  "ideal": 2,
+  "ua_block": 659,
+  "ua_ideal": 654,
+  "n": 1103
+ },
+ "o4matt": {
+  "reach": 91,
+  "block": 0,
+  "all_approve": 3,
+  "ideal": 0,
+  "ua_block": 99,
+  "ua_ideal": 94,
+  "n": 240
+ },
+ "adjatt": {
+  "reach": 55,
+  "block": 0,
+  "all_approve": 0,
+  "ideal": 0,
+  "ua_block": 94,
+  "ua_ideal": 91,
+  "n": 249
+ },
+ "dynattA0": {
+  "reach": 38,
+  "block": 1,
+  "all_approve": 1,
+  "ideal": 1,
+  "ua_block": 6,
+  "ua_ideal": 6,
+  "n": 120
+ },
+ "alabq": {
+  "reach": 178,
+  "block": 0,
+  "all_approve": 0,
+  "ideal": 0,
+  "ua_block": 77,
+  "ua_ideal": 80,
+  "n": 252
+ },
+ "alab": {
+  "reach": 143,
+  "block": 2,
+  "all_approve": 2,
+  "ideal": 2,
+  "ua_block": 73,
+  "ua_ideal": 78,
+  "n": 201
+ }
+}

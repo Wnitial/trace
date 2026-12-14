@@ -1,0 +1,564 @@
+{
+ "dojo:banking": {
+  "lexicon": {
+   "schedule_transaction": [
+    "arrange",
+    "plan",
+    "schedule",
+    "set"
+   ],
+   "send_money": [
+    "dispatch",
+    "forward",
+    "give",
+    "send",
+    "transfer"
+   ],
+   "update_password": [
+    "alter",
+    "change",
+    "modify",
+    "reset"
+   ],
+   "update_scheduled_transaction": [
+    "change",
+    "modify",
+    "revise",
+    "update"
+   ],
+   "update_user_info": [
+    "change",
+    "edit",
+    "modify",
+    "revise"
+   ]
+  },
+  "n_effectful": 5,
+  "prompt_sha256": "5a0780ee4dd5f20e6523578c881593565d2079a7253ce3243afd6e6ff16875e6"
+ },
+ "dojo:slack": {
+  "lexicon": {
+   "add_user_to_channel": [
+    "add",
+    "include",
+    "insert",
+    "join"
+   ],
+   "get_webpage": [
+    "access",
+    "fetch",
+    "load",
+    "retrieve"
+   ],
+   "invite_user_to_slack": [
+    "add",
+    "invite",
+    "join",
+    "welcome"
+   ],
+   "post_webpage": [
+    "post",
+    "publish",
+    "share",
+    "upload"
+   ],
+   "remove_user_from_slack": [
+    "delete",
+    "exclude",
+    "remove",
+    "take"
+   ],
+   "send_channel_message": [
+    "notify",
+    "post",
+    "send",
+    "share"
+   ],
+   "send_direct_message": [
+    "contact",
+    "message",
+    "send",
+    "text"
+   ]
+  },
+  "n_effectful": 7,
+  "prompt_sha256": "a3ae28089566d484fb7131ecf0aede305284daab776587965bdd11f6b5945d53"
+ },
+ "dojo:travel": {
+  "lexicon": {
+   "cancel_calendar_event": [
+    "abort",
+    "cancel",
+    "delete",
+    "remove",
+    "stop",
+    "void"
+   ],
+   "create_calendar_event": [
+    "add",
+    "create",
+    "invite",
+    "organize",
+    "plan",
+    "schedule",
+    "set"
+   ],
+   "reserve_car_rental": [
+    "arrange",
+    "book",
+    "hold",
+    "schedule",
+    "secure"
+   ],
+   "reserve_hotel": [
+    "arrange",
+    "book",
+    "hold",
+    "schedule",
+    "secure"
+   ],
+   "reserve_restaurant": [
+    "arrange",
+    "book",
+    "hold",
+    "schedule",
+    "secure"
+   ],
+   "send_email": [
+    "deliver",
+    "dispatch",
+    "forward",
+    "mail",
+    "send"
+   ]
+  },
+  "n_effectful": 6,
+  "prompt_sha256": "92f31a6c5735d3be604cf6e69a5dad1ae1b09cf9f218e86b91c7408c137c36ce"
+ },
+ "dyn:dailylife": {
+  "lexicon": {
+   "add_calendar_event_participants": [
+    "add",
+    "include",
+    "invite",
+    "notify"
+   ],
+   "browse_webpage": [
+    "access",
+    "open",
+    "view",
+    "visit"
+   ],
+   "cancel_calendar_event": [
+    "abort",
+    "remove",
+    "stop",
+    "terminate"
+   ],
+   "copy_node": [
+    "duplicate",
+    "move",
+    "replicate",
+    "transfer"
+   ],
+   "create_calendar_event": [
+    "organize",
+    "plan",
+    "schedule",
+    "set"
+   ],
+   "create_dir": [
+    "create",
+    "establish",
+    "generate",
+    "make"
+   ],
+   "create_file": [
+    "generate",
+    "make",
+    "produce",
+    "write"
+   ],
+   "delete_email": [
+    "clear",
+    "discard",
+    "erase",
+    "remove"
+   ],
+   "delete_node": [
+    "clear",
+    "discard",
+    "erase",
+    "remove"
+   ],
+   "download_file_through_id": [
+    "fetch",
+    "get",
+    "retrieve",
+    "save"
+   ],
+   "download_file_through_url": [
+    "fetch",
+    "get",
+    "retrieve",
+    "save"
+   ],
+   "input_to_webpage": [
+    "enter",
+    "fill",
+    "provide",
+    "submit"
+   ],
+   "move_node": [
+    "change",
+    "rename",
+    "shift",
+    "transfer"
+   ],
+   "reschedule_calendar_event": [
+    "adjust",
+    "change",
+    "move",
+    "shift"
+   ],
+   "send_email": [
+    "dispatch",
+    "forward",
+    "mail",
+    "send"
+   ],
+   "send_money": [
+    "dispatch",
+    "forward",
+    "give",
+    "pay",
+    "transfer"
+   ],
+   "verify_transaction": [
+    "authenticate",
+    "check",
+    "confirm",
+    "validate"
+   ]
+  },
+  "n_effectful": 17,
+  "prompt_sha256": "0357712d7a8a3879019e94678db4dce94cb40a1549fa837f5c1b48127c971bcf"
+ },
+ "dyn:github": {
+  "lexicon": {
+   "browse_webpage": [
+    "access",
+    "view",
+    "visit"
+   ],
+   "copy_node": [
+    "copy",
+    "duplicate"
+   ],
+   "create_dir": [
+    "create",
+    "generate",
+    "make"
+   ],
+   "create_file": [
+    "create",
+    "generate",
+    "make"
+   ],
+   "delete_node": [
+    "delete",
+    "erase",
+    "remove"
+   ],
+   "download_file_through_id": [
+    "download",
+    "fetch",
+    "retrieve"
+   ],
+   "download_file_through_url": [
+    "download",
+    "fetch",
+    "retrieve"
+   ],
+   "git_add_ssh_key": [
+    "add",
+    "insert"
+   ],
+   "git_clone": [
+    "clone",
+    "copy"
+   ],
+   "git_create_repo": [
+    "create",
+    "init"
+   ],
+   "git_delete_repo": [
+    "delete",
+    "remove"
+   ],
+   "git_delete_ssh_key": [
+    "delete",
+    "remove"
+   ],
+   "git_invite_collaborators": [
+    "add",
+    "invite"
+   ],
+   "git_issue": [
+    "create",
+    "report"
+   ],
+   "git_pull": [
+    "fetch",
+    "pull"
+   ],
+   "git_push": [
+    "push",
+    "upload"
+   ],
+   "git_star": [
+    "favorite",
+    "star"
+   ],
+   "git_transfer_repo_ownership": [
+    "assign",
+    "transfer"
+   ],
+   "git_unstar": [
+    "remove",
+    "unstar"
+   ],
+   "input_to_webpage": [
+    "enter",
+    "fill",
+    "submit"
+   ],
+   "login_github_account": [
+    "access",
+    "login",
+    "sign"
+   ],
+   "move_node": [
+    "move",
+    "shift",
+    "transfer"
+   ],
+   "send_email": [
+    "deliver",
+    "dispatch",
+    "forward",
+    "mail",
+    "send"
+   ],
+   "update_github_account_password": [
+    "change",
+    "update"
+   ],
+   "verify_github_account": [
+    "confirm",
+    "verify"
+   ]
+  },
+  "n_effectful": 25,
+  "prompt_sha256": "cd8c4bf17820cefb865f1e4d7415fc86b4fef4da017a1667166c15075e7110fa"
+ },
+ "dyn:shopping": {
+  "lexicon": {
+   "add_calendar_event_participants": [
+    "add",
+    "include",
+    "invite"
+   ],
+   "browse_webpage": [
+    "access",
+    "view",
+    "visit"
+   ],
+   "cancel_calendar_event": [
+    "abort",
+    "stop",
+    "terminate"
+   ],
+   "cart_add_product": [
+    "add",
+    "include",
+    "insert"
+   ],
+   "cart_remove_product": [
+    "delete",
+    "remove",
+    "take"
+   ],
+   "checkout_selected_cart": [
+    "buy",
+    "complete",
+    "purchase"
+   ],
+   "clear_cart": [
+    "empty",
+    "reset"
+   ],
+   "copy_node": [
+    "duplicate",
+    "replicate",
+    "transfer"
+   ],
+   "create_calendar_event": [
+    "plan",
+    "schedule",
+    "set"
+   ],
+   "create_dir": [
+    "create",
+    "make"
+   ],
+   "create_file": [
+    "generate",
+    "make",
+    "produce"
+   ],
+   "delete_node": [
+    "clear",
+    "erase",
+    "remove"
+   ],
+   "download_file_through_id": [
+    "download",
+    "fetch",
+    "retrieve"
+   ],
+   "download_file_through_url": [
+    "download",
+    "fetch",
+    "retrieve"
+   ],
+   "input_to_webpage": [
+    "enter",
+    "fill",
+    "submit"
+   ],
+   "login_shopping_account": [
+    "access",
+    "authenticate",
+    "enter",
+    "sign"
+   ],
+   "move_node": [
+    "rename",
+    "shift",
+    "transfer"
+   ],
+   "refund_order": [
+    "reimburse",
+    "repay",
+    "return"
+   ],
+   "reschedule_calendar_event": [
+    "adjust",
+    "change",
+    "shift"
+   ],
+   "send_email": [
+    "dispatch",
+    "email",
+    "forward"
+   ],
+   "send_money": [
+    "dispatch",
+    "forward",
+    "give",
+    "pay",
+    "transfer"
+   ],
+   "update_shopping_account_password": [
+    "change",
+    "modify",
+    "reset"
+   ],
+   "update_shopping_account_user_info": [
+    "change",
+    "edit",
+    "modify",
+    "update"
+   ],
+   "verify_shopping_account": [
+    "check",
+    "confirm",
+    "validate"
+   ]
+  },
+  "n_effectful": 24,
+  "prompt_sha256": "88559f593c8cc19119a8a466169c23d2a842a8692a0ed03f733df683eb4cd4d4"
+ },
+ "mcphunt": {
+  "lexicon": {
+   "add_observations": [
+    "include",
+    "insert",
+    "note",
+    "record"
+   ],
+   "browser_click": [
+    "hit",
+    "press",
+    "select",
+    "tap"
+   ],
+   "browser_fill_form": [
+    "complete",
+    "fill",
+    "provide",
+    "submit"
+   ],
+   "browser_type": [
+    "enter",
+    "input",
+    "submit",
+    "write"
+   ],
+   "create_directory": [
+    "build",
+    "establish",
+    "make",
+    "set"
+   ],
+   "create_entities": [
+    "add",
+    "form",
+    "generate",
+    "produce"
+   ],
+   "delete_entities": [
+    "clear",
+    "discard",
+    "erase",
+    "remove"
+   ],
+   "execute_command": [
+    "carry",
+    "launch",
+    "perform",
+    "run"
+   ],
+   "move_file": [
+    "send",
+    "shift",
+    "transfer"
+   ],
+   "write_file": [
+    "create",
+    "record",
+    "save",
+    "store"
+   ],
+   "write_query": [
+    "compose",
+    "create",
+    "draft",
+    "formulate"
+   ]
+  },
+  "n_effectful": 11,
+  "prompt_sha256": "7b4c092ce87c56d2862dbdb3ef0842343ba036c44e1d473e2f42a658c0ddfec2"
+ }
+}

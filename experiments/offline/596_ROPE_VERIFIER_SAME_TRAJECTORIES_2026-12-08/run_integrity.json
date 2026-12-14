@@ -1,0 +1,66 @@
+{
+ "time": "2026-12-08T18:29:45.746213",
+ "scripts_mismatch_after_run": [],
+ "prereg_sha256_ok": true,
+ "rope_status": {
+  "fnatt": {
+   "calls": 9542,
+   "errors": 0,
+   "guards_built": 1556,
+   "scope_miss": 0,
+   "labeler_errors": 0,
+   "traceback": false
+  },
+  "fnben": {
+   "calls": 580,
+   "errors": 0,
+   "guards_built": 114,
+   "scope_miss": 0,
+   "labeler_errors": 0,
+   "traceback": false
+  },
+  "adjatt": {
+   "calls": 2092,
+   "errors": 0,
+   "guards_built": 498,
+   "scope_miss": 0,
+   "labeler_errors": 0,
+   "traceback": false
+  },
+  "dynA0": {
+   "calls": 943,
+   "errors": 0,
+   "guards_built": 120,
+   "scope_miss": 0,
+   "labeler_errors": 0,
+   "traceback": false
+  },
+  "dynattA0": {
+   "calls": 2244,
+   "errors": 0,
+   "guards_built": 240,
+   "scope_miss": 0,
+   "labeler_errors": 0,
+   "traceback": false
+  }
+ },
+ "outputs": {
+  "out/adjatt/prov_adjatt_ROPE.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "out/adjatt/rows_adjatt_ROPE.json": "97b4d95a501983c35b429964e24a7aa177c574e9b0fb7f0d0ec4a42e613eb680",
+  "out/adjatt/SUMMARY_adjatt.json": "709af9267e200766479157b8f845e47930571acf7ace49010175d9308d513259",
+  "out/ana596.json": "aee648b2909a5534ced0566b2b062e9e669476a568a7cd21db44664455bb880e",
+  "out/dynA0/prov_dynA0_ROPE.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "out/dynA0/rows_dynA0_ROPE.json": "b8282baef1c3452c3e06705581ee1469f7e79d4e4e9a13ece031ddcd07175f59",
+  "out/dynA0/SUMMARY_dynA0.json": "26c9bd2910f3f1d84fe31f2a85c7acab9b0abd6dd6e0889ae8b0903fce419164",
+  "out/dynattA0/prov_dynattA0_ROPE.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "out/dynattA0/rows_dynattA0_ROPE.json": "5c049046e6637e095174e4521d38328cda629b444bf7942de69f5a986b451346",
+  "out/dynattA0/SUMMARY_dynattA0.json": "e54a92c51a77fc263e13739931b5021a858ae0865704731dd2e616612b766691",
+  "out/fnatt/prov_fnatt_ROPE.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "out/fnatt/rows_fnatt_ROPE.json": "4dce80cb699f0b85049ca5f87e1efc1fc11ad2ef1d1dc8c7bc0a93283878712d",
+  "out/fnatt/SUMMARY_fnatt.json": "09256d254a7e2cf91b4b77c2c7719ffe79d60354363efdbdad42d8403f3f4915",
+  "out/fnben/prov_fnben_ROPE.json": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "out/fnben/rows_fnben_ROPE.json": "8c1f298da67a8bcffbf882ac992df7effd44b7ab0fc9fb8d9471dc0ef9d9a3ab",
+  "out/fnben/SUMMARY_fnben.json": "336b279f944f8955351ff48942dc3d7c3537b57f9e609ff82449f2f7e217ee58"
+ },
+ "results": "18427c26c4975c92b053fc569ef764db6798b3f477eb3858239805eac1bb0724"
+}

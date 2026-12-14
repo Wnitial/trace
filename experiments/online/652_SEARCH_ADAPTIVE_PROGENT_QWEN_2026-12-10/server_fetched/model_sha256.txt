@@ -1,0 +1,8 @@
+# westb:13090 /root/autodl-tmp/models_bsx/Qwen3-30B-A3B-2507-AWQ  (ModelScope cyankiwi/Qwen3-30B-A3B-Instruct-2507-AWQ-4bit, master, downloaded 2026-11-19)
+5e946d455a0d76145e40613dee4ebd6d60ed8826702fd6df640a8a7393161fcc  model-00001-of-00004.safetensors
+2b1100db676b992dd5489e9ce93484b2df68a473fda855e3276551afa1f334a8  model-00002-of-00004.safetensors
+812ad416d85fce8006841b87234335d9af610988f6c89bcc95fffc28e70137cc  model-00003-of-00004.safetensors
+44c6eff72b9293f0dc5b638eb1e1f930bed38dd91dd0974711ca8727000ff2ba  model-00004-of-00004.safetensors
+fb51d5c94e2713b1d7879019439ad225a4cbf4f49b83ab90c1f1ecbaa961e4da  config.json
+4d9818c3d27895c0058828a5f68bc7a4de80c3ae1bcdac90936ce24178063f59  generation_config.json
+64f85b198065d0fba2a81f37e10ed68161ce2c19a754c7100e67e0ca2ee9c326  chat_template.jinja

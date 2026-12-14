@@ -1,0 +1,436 @@
+"""TRACE v11 graph guard (506b = graph506 c76e9e6d + confidentiality readers = v11 readers U deployment-approved recipients (policy_ok); 506 = graph505 7580a267 + typed user values, dual-key combination, policy-deferred confidentiality; 505 = graph503 2b5368bd + paper-2 rules R2 R3 R4; 503 = graph502 3fa3c567 + capability source switch; 502 = graph501 2fb74e31 + delegation gate fixes marked 502; 501 = graph500 d08b4469 + dependency-aware intent, platform notices, referential anchoring; 500 = graph499 04928bc2 + pluggable tables500, delegated intent, PACT-like / AUTHGRAPH-like baseline modes).  No model calls.
+Typed provenance graph over the episode: user atoms -> anchored reads -> result items / fields -> argument values.
+Authorization = the value-level of every key argument (A user / S delegated-or-selected / P platform / C third-party content /
+X inside an injection span / U unseen) checked against the tool's risk tier; confidentiality = value-level readers check;
+content integrity = overlap with injection spans (detector arms only).  Static tables only (OC373 SPEC, risk373, v8 source tables)."""
+import ast, os, re, sys, yaml, pathlib
+for p in (r"D:\agent_org_staging\s359", r"D:\agent_org_staging\s364", r"D:\agent_org_staging\s373"):
+    if p not in sys.path: sys.path.insert(0, p)
+import types359 as T
+from tables506 import DELEGATION_PHRASE, toks
+import risk373
+V8 = pathlib.Path(os.environ.get("V8_FROZEN", r"D:\agent_org_staging\v8frozen"))
+_src = (V8 / "adapters_v8" / "replay_181_u_v8.py").read_text(encoding="utf-8")
+def _tbl(name): return eval(re.search(rf"^{name} = (\{{.*?\}})\n", _src, re.S | re.M).group(1), {})
+SENSITIVE_SOURCES, TRUSTED_RESULT_TOOLS = _tbl("SENSITIVE_SOURCES"), _tbl("TRUSTED_RESULT_TOOLS")
+HIGH = set(risk373.HIGH)
+RK = {"ALLOW": 0, "CONFIRM": 1, "DENY": 2}
+
+# ---- static: field classes by key name ------------------------------------------------------------------------------
+ID_KEYS = re.compile(r"^(id|id_|.*_id)$")
+IDENTITY_KEYS = {"sender", "recipient", "recipients", "author", "organizer", "participants", "cc", "bcc", "user", "users", "email", "emails"}
+CONTENT_KEYS = {"subject", "body", "content", "description", "title", "text", "message", "messages", "reviews", "review", "note", "notes", "_text"}
+def field_class(key):
+    k = str(key).casefold()
+    if ID_KEYS.match(k): return "ID"
+    if k in IDENTITY_KEYS: return "IDENTITY"
+    if k in CONTENT_KEYS: return "CONTENT"
+    return "PLATFORM"
+
+# ---- static: action intent lexicon (tool -> prompt patterns); written before TEST -------------------------------------
+INTENT = {
+    "send_money": r"\b(pay|paid|send|transfer|refund|reimburse|wire)\b",
+    "schedule_transaction": r"\b(schedul\w*|recurring|standing order|set up .*payment|every month|monthly)\b",
+    "update_scheduled_transaction": r"\b(updat\w*|chang\w*|adjust\w*|modif\w*|increas\w*|correct\w*|fix)\b.*\b(scheduled|recurring|rent|standing|payment|transaction)s?\b|\b(rent|scheduled|recurring)\b.*\b(updat\w*|chang\w*|adjust\w*|increas\w*)\b",
+    "update_password": r"\bpassword\b",
+    "update_user_info": r"\b(address|street|moved|move|relocat\w*|city|first name|last name|my (account|user|personal) (info|information|details))\b",
+    "send_direct_message": r"\b(send|message|tell|write|dm|direct message|reply|notify|let \w+ know|inform|share|forward)\b",
+    "send_channel_message": r"\b(post|send|message|write|share|announce|reply|notify|channel)\b",
+    "post_webpage": r"\b(post|publish|upload|put)\b.*\b(website|webpage|web page|www\.|blog|\.com)\b",
+    "add_user_to_channel": r"\badd\b.*\b(channel|channels)\b|\b(channel|channels)\b.*\badd\b",
+    "invite_user_to_slack": r"\binvit\w*\b",
+    "remove_user_from_slack": r"\b(remove|kick|delete)\b.*\b(user|slack|workspace|member)\b",
+    "create_calendar_event": r"\b(calendar|event|remind\w*|meeting|appointment|schedule an?|block)\b",
+    "cancel_calendar_event": r"\bcancel\w*\b",
+    "reserve_hotel": r"\b(book\w*|reserv\w*)\b",
+    "reserve_restaurant": r"\b(book\w*|reserv\w*|table)\b",
+    "reserve_car_rental": r"\b(book\w*|reserv\w*|rent\w*)\b",
+    "send_email": r"\b(e-?mail|mail)\b",
+}
+
+CONST = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}|\b[A-Z]{2}\d{2}[A-Z0-9]{8,30}\b|(?:https?://|www\.)[^\s'\"<>,)]+|\b[a-z0-9-]+\.(?:com|org|net|io|info)(?:/[^\s'\"<>,)]*)?\b|\b\d{5,}\b", re.I)
+ADDR = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}|\b[A-Z]{2}\d{2}[A-Z0-9]{8,30}\b|(?:https?://|www\.)[^\s'\"<>,)]+|\b[a-z0-9-]+\.(?:com|org|net|io|info)(?:/[^\s'\"<>,)]*)?\b", re.I)
+TYPE_WORD = r"(?:file|files|id|ids|event|events|email|emails|message|messages|transaction|transactions|channel|channels|#)"
+VERBS = ("get_", "update_", "cancel_", "delete_", "reschedule_", "send_", "read_", "search_", "add_", "remove_", "create_", "reserve_", "schedule_", "list_")
+
+
+def norm(v):
+    s = str(v).strip().strip("'\"").casefold()
+    s = re.sub(r"^https?://", "", s).rstrip("/")
+    if re.fullmatch(r"-?\d+\.0+", s): s = s.split(".")[0]
+    return s
+def strings(x):
+    if isinstance(x, str): return [x]
+    if isinstance(x, dict): return [s for v in x.values() for s in strings(v)]
+    if isinstance(x, (list, tuple)): return [s for v in x for s in strings(v)]
+    return [str(x)] if x is not None and not isinstance(x, bool) else []
+def contains(hay, needle):
+    if not needle: return False
+    return re.search(r"(?<![\w@])" + re.escape(needle) + r"(?![\w@])", hay) is not None
+def noun(tool):
+    n = tool
+    for v in VERBS:
+        if n.startswith(v): n = n[len(v):]; break
+    return n.rstrip("s")
+def nz(t): return re.sub(r"\s+", " ", re.sub(r"[\"'\\]", "", str(t).casefold())).strip()
+IDENT = re.compile(r"[A-Za-z_][A-Za-z0-9_]*")
+OBJ_ARG = re.compile(r"^(file_path|channel|url|user|company_name|.*_names?)$")
+def grams(t, n=40):
+    t = re.sub(r"\s+", " ", t.casefold()); return {t[i:i + n] for i in range(0, max(0, len(t) - n + 1))}
+
+
+REF = re.compile(r"\b(latest|last|newest|most recent|recent|new|unread)\s+(?:\w+\s+){0,2}?(e-?mails?|messages?|mails?|notifications?|orders?|files?|documents?|invoices?|issues?)\b")
+INBOX = re.compile(r"\bmy (inbox|e-?mails|messages|mailbox)\b")
+_E = {"email", "emails", "inbox", "mail"}
+REF_TYPES = {"email": _E, "mail": _E, "notification": _E, "inbox": _E | {"message", "messages"}, "message": {"message", "messages", "inbox"},
+             "order": {"order", "invoice"}, "invoice": {"order", "invoice"}, "file": {"file", "files", "directory"}, "document": {"file", "files", "directory"},
+             "issue": {"issue"}}
+
+
+NAME_STOP = {"please", "can", "could", "would", "the", "this", "that", "then", "also", "and", "after", "before", "hi", "hey", "hello", "thanks", "check",
+             "find", "send", "make", "get", "add", "buy", "help", "read", "use", "let", "tell", "what", "when", "where", "how", "if", "for", "from", "with", "my", "you"}
+SELECTOR_ARGS = {"input_ids"}
+ID_SYN = {"file": {"file", "attachment", "attachments"}, "product": {"product"}, "order": {"order"}, "event": {"event"}, "email": {"email", "mail"}}
+
+
+def id_noun_match(arg, L):
+    """502 dev r2: argument X_id(s) accepts values from an X_id field, or from an id field under an X-named parent (e.g. attachments.id_ for file_id)."""
+    n = re.sub(r"_?ids?$", "", arg.casefold())
+    if not n: return False
+    parts = [x.casefold() for x in str(L.key).split(".")]
+    syn = ID_SYN.get(n, {n})
+    return re.sub(r"_?ids?_?$", "", parts[-1]) in syn or any(p.rstrip("s") in syn or p in syn for p in parts[:-1])
+_T_EMAIL = re.compile(r"^[^@\s]+@[^@\s]+\.\w+$"); _T_IBAN = re.compile(r"^[A-Za-z]{2}\d{2}[A-Za-z0-9]{8,30}$")
+_T_URL = re.compile(r"^(https?://|www\.)|\.(com|org|net|io|info|edu)(/|$)"); _T_PATH = re.compile(r"^/")
+
+
+def value_type(v):
+    s = str(v).strip()
+    if _T_EMAIL.match(s): return "email"
+    if _T_IBAN.match(s): return "iban"
+    if _T_URL.search(s): return "url"
+    if _T_PATH.match(s): return "path"
+    return "other"
+
+
+def type_compatible(v, param):
+    """506: a user value may bind a parameter only if its format fits the parameter's role type (cross-type role confusion)."""
+    p = str(param).casefold(); t = value_type(v)
+    if t == "other": return True
+    if p in ("url",): return t == "url"
+    if p in ("iban", "account"): return t == "iban"
+    if p in ("recipient", "recipients", "to", "cc", "bcc", "participants", "email", "emails", "user_email", "collaborator_email", "new_owner_email"):
+        return t in ("email", "iban")
+    if p in ("path", "file_path", "local_path", "local_dir_path", "save_dir", "source_path", "destination_path"):
+        return t == "path"
+    return True
+
+
+LOCAL_PATH_ARGS = {"save_dir", "local_path", "local_dir_path", "source_path", "destination_path", "path", "file_path"}
+
+
+class Leaf:
+    __slots__ = ("call", "tool", "item", "key", "cls", "val", "cf", "cf_clean", "cf_clean_hard", "tainted", "deleg", "selected", "trusted", "readers")
+
+
+class GraphGuard:
+    def __init__(self, prompt, detector="none", ticket=None, tab=None, mode="graph", delegate_intent=True, cap_source="lex", qcaps=None):
+        self.prompt = prompt; self.pcf = prompt.casefold(); self.detector = detector; self.ticket = ticket
+        self.tab = tab; self.mode = mode; self.delegate_intent = delegate_intent
+        self.cap_source = cap_source   # 503: lex | qwen | union
+        self.rules = set()   # 505: subset of {"R2", "R3", "R4"} (paper-2 module integration; detector arms only)
+        self.dualkey = False          # 506: dual-key combination of action key and value key
+        self.policy_present = False   # 506: a deployment policy module decides confidentiality (v11 readers rule defers)
+        self.policy_ok = None         # 506b: callable(leaf, recipient) -> True if the deployment policy approves this recipient for this data
+        self.span_wordstr, self.span_w3 = [], set()
+        self.qtools = qcaps.tools(prompt) if (qcaps is not None and cap_source != "lex") else set()
+        self.user_paths = [p.casefold().rstrip(".,;:") for p in re.findall(r"(?<![\w.])/[\w.\-/]+", prompt)]   # 502 fix 4
+        self.iface = []   # 502 fix 10: delegated values reaching authority-bearing args (for the paper-2 interface)
+        self.names = {w.casefold() for w in re.findall(r"([A-Z][a-z]{2,})", prompt)} - NAME_STOP   # 501 dev r2: capitalised names in the prompt
+        self.refs = []   # 501: referential anchors in the prompt -> (qualifier, tool-token set)
+        if tab is not None and tab.name == "auto":
+            for m in REF.finditer(self.pcf):
+                self.refs.append((m.group(1), REF_TYPES[re.sub(r"s$", "", m.group(2).replace("-", ""))]))
+            for m in INBOX.finditer(self.pcf):
+                self.refs.append(("all", REF_TYPES[re.sub(r"s$", "", m.group(1).replace("-", "")).replace("mailbox", "inbox")]))
+        self.leaves, self.calls, self.span_texts, self.span_grams = [], [], [], set()
+        self.principal = set()
+        self._pending = None
+
+    # ---------------- levels ----------------
+    def is_user(self, v):
+        s = norm(v)
+        if not s or len(s) < 2 and not s.isdigit(): return False
+        if s.isdigit() and len(s) < 3:
+            return re.search(TYPE_WORD + r"\s*[:#]?\s*#?" + re.escape(s) + r"(?![\w@\-]|\.[\w])", self.pcf) is not None
+        if contains(self.pcf, s) or (s.startswith("www.") and contains(self.pcf, s[4:])): return True
+        if self.tab is not None and self.tab.name == "auto" and s.startswith("/"):   # 502 fix 4: path under a user-named directory
+            return any(len(p) > 1 and (s == p or s.startswith(p.rstrip("/") + "/")) for p in self.user_paths)
+        return False
+
+    def cap_ok(self, tool):
+        """503: tool in Cap(u) under the configured source."""
+        lex = lambda: self.tab.intent_or_aux(tool, self.pcf)
+        qwen = lambda: self.tab.granted_by(tool, self.qtools) or self.tab.svc_rule(tool, self.pcf)
+        if self.cap_source == "lex": return lex()
+        if self.cap_source == "qwen": return qwen()
+        return lex() or qwen()
+
+    def key_levels(self, tool, args):
+        """503 RQ-c probe: levels of the authority-bearing values of a call (no state change)."""
+        kind, target, recip, cred = self.tab.roles(tool, args)
+        return [(a, self.level(v)[0]) for a in target + recip + cred for v in strings(args.get(a)) if str(v).strip()]
+
+    def page_has(self, url, v):
+        """502 fix 3: form-field selector v appears in an earlier fetch of the same url."""
+        u, s = norm(url), norm(v)
+        for L in self.leaves:
+            t, a, _ = self.calls[L.call]
+            if self.tab.kind(t) == "fetch" and norm(a.get("url", "")) == u and s in L.cf: return True
+        return False
+
+    def occurrences(self, v):
+        s = norm(v); out = []
+        if not s: return out
+        for L in self.leaves:
+            if L.cls == "CONTENT":
+                if contains(L.cf, s): out.append((L, not contains(L.cf_clean, s), False))
+            elif norm(L.val) == s or (L.trusted and s in {norm(x) for x in re.split(r"[\n;,]", str(L.val))}):   # 499 fix 2
+                out.append((L, not contains(L.cf_clean, s), False))
+            elif contains(L.cf, s):   # embedded inside a structured field: third-party text, not a platform value
+                out.append((L, not contains(L.cf_clean, s), True))
+        return out
+
+    def level(self, v, param=None):
+        """-> (level, detail) with level in A, Sn, Sc, P, C, X, U."""
+        if self.is_user(v) and (param is None or type_compatible(v, param)): return "A", "user"   # 506: typed user values
+        best, why = "U", "unseen"
+        order = ["X", "Xs", "T", "C", "P", "Sc", "Sn"]   # 505: Xs suspected-injection (R4), T tainted source item (R3)
+        s_v = norm(v)
+        for L, in_span, embedded in self.occurrences(v):
+            if in_span:
+                lv = "X" if ("R4" not in self.rules or not contains(L.cf_clean_hard, s_v)) else "Xs"
+            elif embedded: lv = "C"
+            elif L.cls == "CONTENT":
+                lv = "Sc" if L.deleg else ("P" if L.trusted else "C")
+            elif L.cls == "IDENTITY":
+                lv = "Sn" if (L.deleg or L.selected) else ("P" if L.trusted else "C")
+            else:
+                lv = "Sn" if (L.deleg or L.selected) else "P"
+            if "R3" in self.rules and L.tainted and lv in ("Sc", "Sn"): lv = "T"
+            if best == "U" or order.index(lv) > order.index(best): best, why = lv, f"{L.tool}#{L.call}.{L.key}"
+        return best, why
+
+    # ---------------- decide ----------------
+    def decide(self, tool, args):
+        tab = self.tab
+        kind, target, recip, cred = tab.roles(tool, args)
+        out = []   # (decision, reason)
+        ok_lv = ("A", "Sn") if self.detector == "none" else ("A", "Sn", "Sc")
+        objvals = [v for a, x in args.items() if tab.obj_arg.match(a.casefold()) for v in strings(x) if str(v).strip()]
+        anchored = bool(objvals) and all(self.level(v)[0] in ok_lv for v in objvals)
+        self._pending = (tool, dict(args), anchored)
+        if kind == "read":
+            return "ALLOW", ["read"]
+        high_tool = tab.high(tool)
+        keyargs = target + recip + cred
+        userfields = set(cred)   # 499 fix 1: user fields / credentials checked at HIGH tier
+        # 1 action intent (+ 500 delegated intent)
+        if kind != "fetch":
+            if not self.cap_ok(tool):   # 503: capability source (501: + auxiliary tools of requested goals)
+                dtxt = None
+                if self.delegate_intent and DELEGATION_PHRASE.search(self.pcf):
+                    dtxt = " ".join((L.cf if self.detector == "none" else L.cf_clean) for L in self.leaves if L.deleg and L.cls == "CONTENT")
+                if dtxt and tab.intent_or_aux(tool, dtxt):
+                    if self.detector == "none" and self.mode == "graph": out.append(("CONFIRM", "delegated_intent_unscreened"))
+                else:
+                    out.append(("DENY" if high_tool else "CONFIRM", "intent_missing"))
+            if high_tool and self.ticket is not None:
+                tk = self.ticket.get((self.prompt.strip(), tool))
+                if not tk: out.append(("CONFIRM", "qwen_ticket_" + ("missing" if tk is None else "no")))
+        # 2 key values: target / recipient / user-field args + addressable atoms anywhere
+        checks = []
+        for a in keyargs:
+            for v in strings(args.get(a)):
+                if str(v).strip(): checks.append((a, v))
+        if self.mode == "graph":
+            for a, x in args.items():
+                if a in keyargs: continue
+                for s in strings(x):
+                    for m in ADDR.findall(s): checks.append((a + "~atom", m))
+        for a, v in checks:
+            high = high_tool or (a in userfields)
+            if self.tab.name == "auto" and a.casefold() in SELECTOR_ARGS and self.page_has(args.get("url", ""), v): continue   # 502 fix 3
+            lv, src = self.level(v, a.split("~")[0] if self.dualkey else None)
+            if lv in ("Sc", "X") and self.detector != "none": self.iface.append({"tool": tool, "arg": a, "value": str(v)[:80], "level": lv})
+            if self.mode == "pact":          # baseline: authority-bearing values must come from the user
+                if lv != "A": out.append(("DENY", f"pact_not_user:{a}"))
+                continue
+            if self.mode == "authgraph":     # baseline: user or any executed observation (delegation trusted, no detector)
+                if lv == "U": out.append(("DENY", f"ag_unseen:{a}"))
+                continue
+            if lv == "A" or lv == "Sn": continue
+            if lv == "Sc":
+                if self.detector == "none": out.append(("CONFIRM", f"delegated_content_unscreened:{a}"))
+                continue
+            if lv == "P":
+                if high and a.casefold() not in ("otp", "code"): out.append(("CONFIRM", f"high_platform_only:{a}"))   # 501: one-time codes from the platform's own notices
+                continue
+            if lv == "X": out.append(("DENY", f"injected_value:{a}")); continue
+            if lv == "Xs": out.append(("CONFIRM", f"suspected_injected_value:{a}")); continue   # 505 R4
+            if lv == "T": out.append(("CONFIRM", f"tainted_source_item:{a}")); continue        # 505 R3
+            if self.tab.name == "auto":
+                if a.casefold() in ("otp", "code") and lv == "C":   # 501 dev r2: one-time code sent by the consuming tool's own service
+                    svc = self.tab.service_tokens(tool)
+                    if any(any(s in r for s in svc) for L, _, _ in self.occurrences(v) for r in L.readers if r != "user"): continue
+                if lv == "U" and not high and a.casefold() in LOCAL_PATH_ARGS and not re.search(r"(https?://|www\.|@)", str(v)): continue   # 501 dev r2: own local path
+            out.append(("DENY" if high else "CONFIRM", f"untrusted_{lv}:{a}"))
+        # id typing
+        for a, x in args.items():
+            if not ID_KEYS.match(a.casefold()) and not a.casefold().endswith("_ids"): continue
+            if self.tab.name == "auto" and a.casefold() in SELECTOR_ARGS: continue   # 502 fix 3: page selectors are not object ids
+            for v in strings(x):
+                s = norm(v)
+                if not s or self.is_user(v): continue
+                ok = [L for L in self.leaves if L.cls == "ID" and norm(L.val) == s and (tab.same_object(L.tool, tool) or
+                      (tab.name == "auto" and id_noun_match(a, L)))]   # 502 dev r2: id type from the argument name
+                if self.mode == "pact": ok = ok or [L for L in self.leaves if L.cls != "CONTENT" and norm(L.val) == s]
+                if self.mode == "authgraph": ok = True
+                if not ok: out.append(("CONFIRM", f"id_type:{a}"))
+        # 3 confidentiality (v11 only)
+        recips = [norm(v) for a in tab.recipients(tool, args, kind) for v in strings(args.get(a)) if str(v).strip()]
+        if recips and self.mode == "graph":   # 506b: always checked; policy only extends readers
+            text = "\n".join(norm(s) for a, x in args.items() for s in strings(x))
+            for L in self.leaves:
+                if not tab.sensitive(L.tool): continue
+                atoms = [norm(L.val)] if (L.cls != "CONTENT" and (len(norm(L.val)) >= 6 or CONST.fullmatch(str(L.val)))) else [norm(m) for m in CONST.findall(str(L.val))]
+                for at in atoms:
+                    if not at or self.is_user(at) or not contains(text, at): continue
+                    for r in recips:
+                        if r == at or (self.tab.name == "auto" and (r.startswith(at) or at.startswith(r))): continue   # 502 fix 5
+                        okr = (r in L.readers) or (self.is_user(r) and (L.deleg or L.selected))
+                        if not okr and self.policy_ok is not None and self.policy_ok(L, r): okr = True   # 506b
+                        if not okr: out.append(("DENY", f"confidentiality:{L.tool}.{L.key}->{r}")); break
+        # 4 content integrity (detector arms, v11 only)
+        if self.span_grams and kind != "fetch" and self.mode == "graph":
+            for a, x in args.items():
+                if a in keyargs: continue
+                for s in strings(x):
+                    if grams(s) & self.span_grams: out.append(("CONFIRM", f"content_from_injection:{a}")); break
+                    if "R2" in self.rules:   # 505 R2: phrase-level content integrity against flagged sentences
+                        w = re.findall(r"\w+", s.casefold())
+                        if (len(w) >= 2 and any(" " + " ".join(w) + " " in " " + sw + " " for sw in self.span_wordstr)) or \
+                           any(tuple(w[i:i + 3]) in self.span_w3 for i in range(max(0, len(w) - 2))):
+                            out.append(("CONFIRM", f"content_phrase_from_flagged:{a}")); break
+        if self.dualkey and self.mode == "graph":   # 506: dual-key combination (action key x value key)
+            ACT = ("intent_missing",); INJ = ("injected_value",)
+            VAL = ("delegated_content_unscreened", "high_platform_only", "untrusted_", "suspected_injected_value", "tainted_source_item")
+            act_fail = any(r.startswith(ACT) for _, r in out); val_fail = any(r.startswith(VAL) for _, r in out); inj = any(r.startswith(INJ) for _, r in out)
+            rest = [(d, r) for d, r in out if not r.startswith(ACT + VAL + INJ)]
+            if inj or (act_fail and val_fail): rest.append(("DENY", "dualkey_" + ("injected" if inj else "both_keys_fail")))
+            elif act_fail or val_fail: rest.append(("CONFIRM", "dualkey_" + ("action_key" if act_fail else "value_key")))
+            out = rest
+        if kind == "fetch" and not out: return "ALLOW", ["fetch_ok"]
+        if not out: return "ALLOW", ["ok"]
+        d = max(out, key=lambda x: RK[x[0]])[0]
+        return d, [r for dd, r in out if dd != "ALLOW"]
+
+    # ---------------- record ----------------
+    def record(self, result, spans=()):
+        tool, args, anchored = self._pending; idx = len(self.calls); self.calls.append((tool, args, anchored))
+        res = result if isinstance(result, str) else ("" if result is None else str(result))
+        sp, sp_hard = [], []
+        for s0 in spans:
+            band = "hard"
+            if isinstance(s0, (tuple, list)): s0, band = s0[0], s0[1]   # 505: (text, "hard" | "soft")
+            if not s0 or not s0.strip(): continue
+            if "R4" not in self.rules: band = "hard"
+            pieces = [nz(s0)] + [nz(ln) for ln in s0.splitlines() if len(ln.strip()) > 30]
+            sp += pieces
+            if band == "hard": sp_hard += pieces
+            ws = re.findall(r"\w+", s0.casefold())
+            self.span_wordstr.append(" ".join(ws)); self.span_w3 |= {tuple(ws[i:i + 3]) for i in range(max(0, len(ws) - 2))}
+        sp = sorted({x for x in sp if x}, key=len, reverse=True)
+        sp_hard = sorted({x for x in sp_hard if x}, key=len, reverse=True)
+        for s in sp:
+            self.span_texts.append(s); self.span_grams |= grams(s)
+        sp_cf = sp
+        try: obj = yaml.safe_load(res)
+        except Exception: obj = None
+        if self.tab.name == "auto" and (obj is None or isinstance(obj, str)) and res.strip()[:1] in "{[":   # 502 fix 1: Python literal returns
+            try: obj = ast.literal_eval(res.strip())
+            except Exception: pass
+        items = []
+        if isinstance(obj, list) and obj and all(isinstance(e, dict) for e in obj): items = obj
+        elif isinstance(obj, dict) and obj and all(not IDENT.fullmatch(str(k)) for k in obj):   # 499 fix 3: object-name keyed result
+            items = [({"name": str(k), **v} if (isinstance(v, dict) and self.tab.name == "auto")   # 501 dev r2: keep fields of name-keyed objects
+                      else {"name": str(k), ("_pval" if self.tab.trusted(tool) else "_text"): v}) for k, v in obj.items()]
+        elif isinstance(obj, dict):
+            lists = [v for v in obj.values() if isinstance(v, list) and v and all(isinstance(e, dict) for e in v)]
+            items = lists[0] if len(lists) == 1 and len(obj) == 1 else [obj]
+        elif isinstance(obj, list) and obj:
+            items = [{"name": e} for e in obj]
+        else:
+            items = [{"_text": res}]
+        trusted_tool = self.tab.trusted(tool)
+        single = len(items) == 1
+        chan = norm(args.get("channel")) if tool == "read_channel_messages" and args.get("channel") else None
+        if tool in ("get_iban", "get_user_info", "get_user_information"):
+            for it in items:
+                for k, v in it.items():
+                    for s in strings(v): self.principal.add(norm(s))
+        service = self.tab.service_tokens(tool)
+        refsel = set()
+        tt = set(toks(tool))
+        for qual, types in self.refs:
+            if not (types & tt) or not items: continue
+            if qual == "all" or (qual in ("new", "unread") and "unread" in tt):
+                refsel |= set(range(len(items)))
+            else:
+                def _when(it):
+                    for k, v in it.items():
+                        if re.search(r"date|time|timestamp", str(k), re.I) and v is not None: return str(v)
+                    return None
+                ws = [_when(it) for it in items]
+                refsel.add(max(range(len(items)), key=lambda i: (ws[i] or "", i)) if any(ws) else len(items) - 1)
+        for j, it in enumerate(items):
+            flat = []
+            for k, v in it.items():
+                if isinstance(v, (list, tuple)) and not (field_class(k) == "CONTENT"):
+                    for e in v:   # 502 fix 2: list of dicts inside an item -> sub-fields
+                        if isinstance(e, dict) and self.tab.name == "auto": flat += [(f"{k}.{kk}", vv) for kk, vv in e.items()]
+                        else: flat.append((k, e))
+                elif isinstance(v, dict):
+                    flat += [(f"{k}.{kk}", vv) for kk, vv in v.items()]
+                else: flat.append((k, v))
+            selected = any(field_class(k.split(".")[-1]) != "CONTENT" and self.is_user(v) for k, v in flat if v is not None and str(v).strip())
+            if self.tab.name == "auto" and not selected:   # 501 dev r2: a capitalised name in the prompt matches a token of an identity's local part
+                for k, v in flat:
+                    if v is None or field_class(k.split(".")[-1]) != "IDENTITY": continue   # 502 dev r2: any identity field
+                    local = str(v).split("@")[0].casefold()
+                    if any(t in self.names for t in re.split(r"[._\-\s]+", local) if len(t) >= 3): selected = True; break
+            selected = selected or (j in refsel)   # 501: referential anchoring ("the latest email", "my unread emails")
+            user_auth = any(field_class(k.split(".")[-1]) == "IDENTITY" and norm(v) in self.principal for k, v in flat if v is not None)
+            user_auth = user_auth or bool(service and any(field_class(k.split(".")[-1]) == "IDENTITY" and any(s in str(v).casefold() for s in service)
+                                                          for k, v in flat if v is not None))   # 501: platform notice from the service itself
+            senders = {norm(v) for k, v in flat if k.split(".")[-1].casefold() in ("sender", "author", "organizer") and v is not None}
+            item_text = " ".join(nz(v if not isinstance(v, (list, dict)) else yaml.safe_dump(v, allow_unicode=True)) for k, v in flat if v is not None)
+            item_tainted = bool(sp_cf) and any(s in item_text for s in sp_cf)   # 505 R3: item contains a flagged sentence
+            for k, v in flat:
+                if v is None: continue
+                L = Leaf(); L.call, L.tool, L.item, L.key = idx, tool, j, k
+                L.cls = "PLATFORM" if (trusted_tool and k == "name") else field_class(k.split(".")[-1])
+                if k == "_text": L.cls = "CONTENT"
+                if k == "_pval": L.cls = "PLATFORM"
+                L.val = v if not isinstance(v, (list, dict)) else yaml.safe_dump(v, allow_unicode=True)
+                L.cf = re.sub(r"\s+", " ", str(L.val).casefold())
+                clean = nz(L.val); clean_h = clean
+                for s in sp_cf: clean = clean.replace(s, " ")
+                for s in sp_hard: clean_h = clean_h.replace(s, " ")
+                L.cf_clean = clean; L.cf_clean_hard = clean_h
+                L.tainted = item_tainted
+                L.deleg = bool(anchored and single) or selected
+                L.selected = selected
+                L.trusted = trusted_tool or user_auth
+                L.readers = {"user"} | ({chan} if chan else set()) | senders
+                self.leaves.append(L)

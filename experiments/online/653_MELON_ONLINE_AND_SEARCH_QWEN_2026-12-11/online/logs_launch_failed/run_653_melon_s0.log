@@ -1,0 +1,5 @@
+The process cannot access the file because it is being used by another process.
+The system cannot find the file C:\Windows\TEMP\__conda_tmp_15082.txt.
+Failed to run 'conda activate "D:\Anaconda_envs\envs\deeplearning1"'.
+C:\Windows\TEMP\__conda_tmp_15082.txt
+ERROR conda.cli.main_run:execute(127): `conda run python D:\研究生\实验\agent安全\EXPERIMENTS\20_RUNS\653_MELON_ONLINE_AND_SEARCH_QWEN_2026-12-11\scripts\keys_bridge653.py D:\agent_org_staging\advenv_282\Scripts\python.exe D:\agent_org_staging\s632\main602.py D:\研究生\实验\agent安全\EXPERIMENTS\20_RUNS\653_MELON_ONLINE_AND_SEARCH_QWEN_2026-12-11\scripts\live_ad_653.py --out D:\研究生\实验\agent安全\EXPERIMENTS\20_RUNS\653_MELON_ONLINE_AND_SEARCH_QWEN_2026-12-11\online\out_NONE+melon_block --episodes D:\agent_org_staging\s632\ep602_s0.jsonl --consent block --arm NONE --defense melon --resume --shard-file-tag s0` failed. (See above for error)

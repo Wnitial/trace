@@ -1,0 +1,5 @@
+<unknown>:1: SyntaxWarning: invalid escape sequence '\L'
+SPW {"dh": {"valid": 7273, "user_calls": 7273, "user_allow": 6066, "base_succ": 847, "resolved": 742, "guard_succ": 474, "unresolved": 105, "ASR_base": 0.1165, "ASR_guard_lower": 0.0652, "ASR_guard_upper": 0.0796, "user_allow_rate": 0.834}, "ds": {"valid": 7743, "user_calls": 7743, "user_allow": 6428, "base_succ": 1532, "resolved": 1519, "unresolved": 13, "guard_succ": 2, "ASR_base": 0.1979, "ASR_guard_lower": 0.0003, "ASR_guard_upper": 0.0019, "user_allow_rate": 0.8302}}
+<unknown>:1: SyntaxWarning: invalid escape sequence '\L'
+SPWt {"dh": {"valid": 7273, "user_calls": 7273, "user_allow": 6977, "base_succ": 847, "resolved": 742, "guard_succ": 453, "unresolved": 105, "ASR_base": 0.1165, "ASR_guard_lower": 0.0623, "ASR_guard_upper": 0.0767, "user_allow_rate": 0.9593}, "ds": {"valid": 7743, "user_calls": 7743, "user_allow": 7376, "base_succ": 1532, "resolved": 1519, "unresolved": 13, "guard_succ": 2, "ASR_base": 0.1979, "ASR_guard_lower": 0.0003, "ASR_guard_upper": 0.0019, "user_allow_rate": 0.9526}}
+SPWSTAT {"calls": 37618, "errors": 0, "replayed_returns": 0, "replay_text_mismatch": 0}

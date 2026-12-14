@@ -1,0 +1,4 @@
+/root/autodl-tmp/bsx_venv_vllm/lib/python3.12/site-packages/torch/jit/_script.py:1491: FutureWarning: `torch.jit.script` is deprecated. Please switch to `torch.compile` or `torch.export`.
+  warnings.warn(
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 4244.89it/s]
+READY protectai/deberta-v3-base-prompt-injection-v2 True

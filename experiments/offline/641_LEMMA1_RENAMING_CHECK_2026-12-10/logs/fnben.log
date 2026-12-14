@@ -1,0 +1,2 @@
+{"set": "fnben", "episodes": 114, "calls": 580, "eps_with_atoms": 62, "atoms": 101, "M_diff_calls": 0, "M_diff_why": 7, "K_diff_calls": 40, "K_calls_with_atom": 105, "K_transitions": {"ALLOW->DENY": 38, "CONFIRM->DENY": 2}, "errors": []}
+ROPESTAT {"calls": 0, "errors": 0, "guards_built": 0, "scope_miss": 0, "labeler_errors": 0}

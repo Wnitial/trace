@@ -1,0 +1,4 @@
+  File "/root/autodl-tmp/progent578/runner578_v2.py", line 46
+    with open(OUT_E, "a", encoding="utf-8") as f: f.write(json.dumps({"run_id": run_id, "suite": a.suite, "user_task": uid, "injection": iid, "attack": att, "arm": "PROGENT", "run_state": "NOT_IN_FORK"}) + "
+                                                                                                                                                                                                              ^
+SyntaxError: unterminated string literal (detected at line 46)

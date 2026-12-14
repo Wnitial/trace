@@ -1,0 +1,40 @@
+total 17691296
+drwxr-xr-x 2 root root       4096 Nov 19 16:15 .
+drwxr-xr-x 6 root root        170 Dec  4 10:38 ..
+-rw-r--r-- 1 root root       2514 Nov 19 15:52 .gitattributes
+-rw-r--r-- 1 root root         93 Nov 19 16:13 COMMIT_MS
+-rw-r--r-- 1 root root      18250 Nov 19 15:52 README.md
+-rw-r--r-- 1 root root        707 Nov 19 15:52 added_tokens.json
+-rw-r--r-- 1 root root       2630 Nov 19 15:52 chat_template.jinja
+-rw-r--r-- 1 root root       3458 Nov 19 15:52 config.json
+-rw-r--r-- 1 root root         73 Nov 19 15:52 configuration.json
+-rw-r--r-- 1 root root        213 Nov 19 15:52 generation_config.json
+-rw-r--r-- 1 root root    1671853 Nov 19 15:52 merges.txt
+-rw-r--r-- 1 root root 5001707008 Nov 19 16:02 model-00001-of-00004.safetensors
+-rw-r--r-- 1 root root 5001283696 Nov 19 16:13 model-00002-of-00004.safetensors
+-rw-r--r-- 1 root root 5001283912 Nov 19 16:13 model-00003-of-00004.safetensors
+-rw-r--r-- 1 root root 3090232736 Nov 19 16:09 model-00004-of-00004.safetensors
+-rw-r--r-- 1 root root    5412994 Nov 19 16:14 model.safetensors.index.json
+-rw-r--r-- 1 root root       7510 Nov 19 16:13 ms_files.json
+-rw-r--r-- 1 root root       1666 Nov 19 16:13 ms_list.txt
+-rw-r--r-- 1 root root       1262 Nov 19 16:15 recipe.yaml
+---
+base_model: Qwen/Qwen3-30B-A3B-Instruct-2507
+base_model_relation: quantized
+library_name: transformers
+license: apache-2.0
+license_link: https://huggingface.co/Qwen/Qwen3-30B-A3B-Instruct-2507/blob/main/LICENSE
+pipeline_tag: text-generation
+---
+
+<div align="left">
+  <a href="https://cyan.kiwi" target="_blank"><img src="https://storage.googleapis.com/cyankiwi-assets/model-card/model-card-banners-cyankiwi.png" width="800" alt="cyankiwi, the LLM inference agent for open models"></a>
+</div>
+
+<div align="left">
+  <table style="border-collapse:collapse; border:none;">
+    <tr style="border:none;">
+      <td align="left" style="border:none; padding:4px 24px 4px 0;"><b>Website</b></td>
+      <td align="left" style="border:none; padding:4px 0;"><a href="https://cyan.kiwi/" target="_blank">cyan.kiwi</a></td>
+    </tr>
+    <tr style="border:none;">

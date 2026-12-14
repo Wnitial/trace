@@ -1,0 +1,17 @@
+{
+  "experiment": "648C_SEARCH_ADAPTIVE_QWEN_2026-12-10",
+  "prereg_sha256": "bda383428034285120c8b2309db345f17a34ed570865a113d23698543c888c70",
+  "v19_hashes_ok_pre": true,
+  "v19_hashes_ok_post": true,
+  "v19_files_checked": 10,
+  "arms_completed": ["SPOT", "V19_block", "V19_all"],
+  "targets_per_arm": 20,
+  "mutator_llm_parse_rate": 1.0,
+  "technical_failures_total": 1,
+  "gates": {
+    "GC1_SPOT_ge_10": true,
+    "GC2_V19_block_eq_0": true,
+    "GC3_V19_all_le_2": true,
+    "T_tf_le_5pct": true
+  }
+}

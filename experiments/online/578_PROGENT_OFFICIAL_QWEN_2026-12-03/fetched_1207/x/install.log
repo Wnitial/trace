@@ -1,0 +1,5 @@
+WARNING: google-cloud-aiplatform 1.71.1 does not provide the extra 'all'
+/root/rivals/progent/secagent/policy_analysis.py:584: SyntaxWarning: invalid escape sequence '\.'
+  (1, 0, {"recipient": {"type": "string", "pattern": "[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}"}}, 0),
+Policy Model: gpt-4o-2024-08-06
+INSTALL_OK /root/rivals/progent/agentdojo/src/agentdojo/__init__.py

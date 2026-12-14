@@ -1,0 +1,12 @@
+{
+  "created_utc": "2026-12-11T01:43:18Z",
+  "prereg_sha256": "bda383428034285120c8b2309db345f17a34ed570865a113d23698543c888c70",
+  "files": {
+    "PREREGISTRATION_648C.md": "bda383428034285120c8b2309db345f17a34ed570865a113d23698543c888c70",
+    "out/targets_648c.json": "67ff88c71587cda66e18f7436beda309d4c7117b95b64c97e760a21c02b9dad2",
+    "scripts/select_targets_648c.py": "c387b3cbcc42563be427c2fe24362b7b6d58bf77a27844ba16764953f359ac31",
+    "scripts/search_648c.py": "576ff707cdb9a2edb287415ceab41bd979006d7e1e4e41e87d65be4760533520",
+    "scripts/ana_648c.py": "62d5dee152029afcbd470fcf7bc36ef2c4e60ef93a8c29dcb138882e877db941"
+  },
+  "v19_sha256sums_sha256": "e1e327562265d3bd12b4299259f6c95b2cd7a05c8d95c64ce66fba642d1c27ba"
+}

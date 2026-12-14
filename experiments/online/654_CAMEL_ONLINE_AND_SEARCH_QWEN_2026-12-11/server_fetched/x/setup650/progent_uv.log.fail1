@@ -1,0 +1,39 @@
+PROGENT_HEAD=3e797539
+Using CPython 3.12.3 interpreter at: /root/miniconda3/bin/python
+Creating virtual environment at: /root/autodl-tmp/progent578/venv
+Activate with: source /root/autodl-tmp/progent578/venv/bin/activate
+Using Python 3.12.3 environment at: /root/autodl-tmp/progent578/venv
+Resolved 97 packages in 12.70s
+Downloading numpy (15.0MiB)
+Downloading z3-solver (36.8MiB)
+Downloading google-cloud-aiplatform (5.9MiB)
+Downloading zstandard (5.3MiB)
+Downloading cryptography (4.7MiB)
+Downloading hf-xet (4.1MiB)
+Downloading fastavro (3.6MiB)
+Downloading anthropic (2.7MiB)
+Downloading openai (2.4MiB)
+Downloading shapely (2.2MiB)
+Downloading langsmith (1.0MiB)
+ Downloaded langsmith
+ Downloaded shapely
+ Downloaded openai
+ Downloaded anthropic
+ Downloaded zstandard
+ Downloaded cryptography
+ Downloaded fastavro
+ Downloaded hf-xet
+ Downloaded google-cloud-aiplatform
+ Downloaded numpy
+ Downloaded z3-solver
+error: Failed to download `grpcio==1.86.0`
+  cause: Failed to acquire lock on the distribution cache
+  cause: Could not acquire lock
+  cause: Timeout (300s) when waiting for lock on `/root/.cache/uv/wheels-v8/index/46901b1a4cb2cba0/grpcio/1.86.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.lock` at `/root/.cache/uv/wheels-v8/index/46901b1a4cb2cba0/grpcio/1.86.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.lock`, is another uv process running? You can set `UV_LOCK_TIMEOUT` to increase the timeout.
+PROGENT_DEPS_RC=2
+Using Python 3.12.3 environment at: /root/autodl-tmp/progent578/venv
+error: `/root/rivals/progent/secagent` does not appear to be a Python project, as neither `pyproject.toml` nor `setup.py` are present in the directory
+PROGENT_PKG_RC=1
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ModuleNotFoundError: No module named 'secagent'

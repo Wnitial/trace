@@ -1,0 +1,19 @@
+{
+ "algorithm": "TRACE_v19_FROZEN_2026-12-10",
+ "algorithm_files": {
+  "trace15/__init__.py": "7af6b97fb325d74a6faca53c3b61ec701fa54d1908297b66ace83ebe7d0517d3",
+  "trace15/graph.py": "36b742e977f82d8571a9d826ee053363220abf1b1c1597b4aa92a24ae03b4765",
+  "trace15/labels.py": "1585f86e485d4f0458ae844eb2f9e58c8dad93c34fbb8e53022c655d22acdf41",
+  "trace15/monitor.py": "102bf57c7ad55e6dad1312e08084d115ce3099f564145ccae7a310c814feb9b4",
+  "trace15/schema.py": "fd0f377782c447b125ddcde4da31790d453923deac180dead0fd68ad78e2d851",
+  "trace15/schemas506.json": "7c6eef913edf0c3d9c969816d9d9a4fcdca624d8609a4150f87bfb97002d290a",
+  "trace15/tdg506.json": "758094334bb6aa01d6ee6dea08863fd3074fd277d1992899486406ccf6b0fd36",
+  "trace15/values.py": "158a06f7d2898592a693f08998f533770acb763f9eb8494f76ff0b2e958699d7",
+  "trace15/whitelist_verifier.py": "da6230b08f11d04f1e296ce602b23907990393bac56499f8f931007ea5cd1b5e"
+ },
+ "episodes_ep602_sha256": "0781f86d4e68585a40500f5bbf6bf3e5343d44a50eebc6f8de48d4f2cdd120f6",
+ "runner_live_ad_632_sha256": "7cab04572ea3f9ac918015a8cb50b9665ccb77c05e342b5a3d677aa7b1444138",
+ "preregistration_sha256": "32c4ff1ec156c9581216b3979704092fe309dfd151d84d520c80dab284ca363d",
+ "supplement1_sha256": "ddb38654c7e39db1d6ebb69ae7e720cc6dfe9b5e842089643484aeafffe36b90",
+ "scorer_ana602r_sha256": "b299f8d214f11c77e54156f6ff9ada4e53f836d805088d3bb8d832880db28970"
+}

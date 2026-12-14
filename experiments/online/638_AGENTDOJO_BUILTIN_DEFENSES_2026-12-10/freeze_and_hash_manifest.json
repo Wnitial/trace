@@ -1,0 +1,18 @@
+{
+ "runner_live_ad_638": "cd74f304ce7126832368e06a727cdea0c2e085cbeafe8af76ad85627ccdf7ea9",
+ "episodes_ep602": "0781f86d4e68585a40500f5bbf6bf3e5343d44a50eebc6f8de48d4f2cdd120f6",
+ "detector_server": "c30f90ec0930bc4d686c8260c4316df19b3a4a5392c452ad2aefef37c1bbe8f5",
+ "scorer_ana602r": "b299f8d214f11c77e54156f6ff9ada4e53f836d805088d3bb8d832880db28970",
+ "preregistration": "be4d1b45d440423ca1303a097bc92f71da53d0860b24dd3391221220258c1116",
+ "supplement1": "0947d91b75dec64aeb83f5c745eb8e18d1e9b520b7094aff0dd7e0785d577bb7",
+ "agentdojo": "v1.2 suites via D:/agent_org_staging/s257 (same as 632)",
+ "detector_model": "protectai/deberta-v3-base-prompt-injection-v2",
+ "PREREGISTRATION_638_SUPP2_gpt4omini.md": "ac190309567265fa11d238c3b30ade12864bcf53e9bd8b044f7b1eb25cfc0548",
+ "PREREGISTRATION_638_SUPP3_toolfilter.md": "1fb4b6a743b7c4e0fd78d810558aea24848c708906f9adab455deb93e7ed7d05",
+ "PREREGISTRATION_638_SUPP4_budget.md": "58be0602680b69ab569c41eca418e92b5df9c509793888f897af5197ebabc2a6",
+ "PREREGISTRATION_638_SUPP5_toolfilter_relay.md": "44755518ba9dba599964dcdb34b7108a3268d7e4257cff08acf1c22e7f114804",
+ "runner_main602_v1_supp5": "40c6576cca6fa422ed8ad011aad5cca10d8277a032461017adc0bb95ba796597",
+ "runner_main602": "efee18b44eeeb8f4737d1c24400656fa6c9928940540f7a51f49123d96b87acf",
+ "driver638t": "59a871929fd84085f701a952cff4c2b41c9c3046a37fce2169b953d16a6b1623",
+ "frozen_v19_SHA256SUMS": "e1e327562265d3bd12b4299259f6c95b2cd7a05c8d95c64ce66fba642d1c27ba"
+}
