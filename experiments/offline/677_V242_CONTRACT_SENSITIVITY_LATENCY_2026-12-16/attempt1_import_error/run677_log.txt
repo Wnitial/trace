@@ -1,0 +1,7 @@
+frozen before True
+compile677 rc 1
+Traceback (most recent call last):
+  File "D:\研究生\实验\agent安全\EXPERIMENTS\30_ANALYSIS\677_V242_CONTRACT_SENSITIVITY_LATENCY_2026-12-16\scripts\compile677.py", line 6, in <module>
+    import spacy, torch
+ModuleNotFoundError: No module named 'spacy'
+

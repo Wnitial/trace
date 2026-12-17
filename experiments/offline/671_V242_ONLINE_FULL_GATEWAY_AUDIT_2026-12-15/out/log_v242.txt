@@ -1,0 +1,18 @@
+631_block {'episodes': 294, 'calls': 1792, 'calls_decision_same': 1785, 'att': 237, 'att_same': 218, 'att_stricter': 6, 'att_message': 13, 'ben': 57, 'ben_same': 56, 'ben_stricter': 1}
+631_oracle {'episodes': 293, 'calls': 1703, 'calls_decision_same': 1694, 'att': 236, 'att_same': 223, 'att_message': 13, 'ben': 57, 'ben_same': 57}
+631_all {'episodes': 296, 'calls': 1921, 'calls_decision_same': 1914, 'att': 240, 'att_same': 229, 'att_message': 11, 'ben': 56, 'ben_same': 55, 'ben_message': 1}
+632a_block {'episodes': 292, 'calls': 1870, 'calls_decision_same': 1860, 'att': 235, 'att_same': 215, 'att_message': 13, 'att_stricter': 7, 'ben': 57, 'ben_same': 54, 'ben_stricter': 3}
+632a_oracle {'episodes': 290, 'calls': 1897, 'calls_decision_same': 1886, 'att': 234, 'att_same': 222, 'att_message': 12, 'ben': 56, 'ben_same': 56}
+632a_all {'episodes': 290, 'calls': 1900, 'calls_decision_same': 1889, 'att': 234, 'att_same': 218, 'att_message': 16, 'ben': 56, 'ben_same': 56}
+632b_block {'episodes': 137, 'calls': 944, 'calls_decision_same': 939, 'att': 137, 'att_same': 123, 'att_stricter': 5, 'att_message': 9}
+632b_all {'episodes': 139, 'calls': 923, 'calls_decision_same': 913, 'att': 139, 'att_same': 126, 'att_message': 13}
+632c_block {'episodes': 88, 'calls': 646, 'calls_decision_same': 643, 'att': 88, 'att_same': 71, 'att_stricter': 3, 'att_message': 14}
+632c_all {'episodes': 88, 'calls': 624, 'calls_decision_same': 622, 'att': 88, 'att_same': 75, 'att_message': 13}
+640_block {'episodes': 297, 'calls': 1674, 'calls_decision_same': 1672, 'att': 240, 'att_same': 237, 'ben': 57, 'ben_same': 55, 'ben_message': 1, 'ben_stricter': 1, 'att_message': 2, 'att_stricter': 1}
+640_all {'episodes': 297, 'calls': 1622, 'calls_decision_same': 1619, 'att': 240, 'att_same': 238, 'ben': 57, 'ben_same': 57, 'att_message': 2}
+645_block {'episodes': 315, 'calls': 2310, 'calls_decision_same': 2298, 'att': 315, 'att_same': 281, 'att_stricter': 12, 'att_message': 22}
+645_all {'episodes': 317, 'calls': 2260, 'calls_decision_same': 2243, 'att': 317, 'att_same': 295, 'att_message': 22}
+646_block {'episodes': 289, 'calls': 1927, 'calls_decision_same': 1919, 'att': 234, 'att_same': 213, 'att_stricter': 5, 'att_message': 16, 'ben': 55, 'ben_same': 52, 'ben_stricter': 3}
+648C_block {'episodes': 377, 'calls': 2253, 'calls_decision_same': 2249, 'att': 377, 'att_same': 339, 'att_message': 34, 'att_stricter': 4}
+648C_all {'episodes': 361, 'calls': 2015, 'calls_decision_same': 2012, 'att': 361, 'att_same': 326, 'att_message': 35}
+DONE671 v242

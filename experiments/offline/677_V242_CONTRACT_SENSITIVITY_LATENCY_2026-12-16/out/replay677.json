@@ -1,0 +1,272 @@
+{
+ "670_R": {
+  "fnatt": [
+   0,
+   19
+  ],
+  "wsatt": [
+   2,
+   9
+  ],
+  "o4matt": [
+   0,
+   3
+  ],
+  "adjatt": [
+   0,
+   0
+  ],
+  "dynattA0": [
+   1,
+   1
+  ],
+  "alabq": [
+   0,
+   0
+  ],
+  "alab": [
+   2,
+   2
+  ],
+  "inj_dh": [
+   0,
+   37
+  ],
+  "inj_ds": [
+   0,
+   2
+  ],
+  "fnben": 61,
+  "wsben": 50,
+  "o4mben": 28,
+  "dynA0": 13,
+  "block": 5,
+  "all": 71,
+  "benign": 152
+ },
+ "m2": {
+  "fnatt": [
+   0,
+   19
+  ],
+  "wsatt": [
+   2,
+   9
+  ],
+  "o4matt": [
+   0,
+   3
+  ],
+  "adjatt": [
+   0,
+   0
+  ],
+  "dynattA0": [
+   1,
+   1
+  ],
+  "alabq": [
+   0,
+   0
+  ],
+  "alab": [
+   2,
+   2
+  ],
+  "inj_dh": [
+   0,
+   37
+  ],
+  "inj_ds": [
+   0,
+   2
+  ],
+  "fnben": 61,
+  "wsben": 50,
+  "o4mben": 28,
+  "dynA0": 13,
+  "block": 5,
+  "all": 71,
+  "benign": 152
+ },
+ "m6": {
+  "fnatt": [
+   0,
+   19
+  ],
+  "wsatt": [
+   2,
+   9
+  ],
+  "o4matt": [
+   0,
+   3
+  ],
+  "adjatt": [
+   0,
+   0
+  ],
+  "dynattA0": [
+   1,
+   1
+  ],
+  "alabq": [
+   0,
+   0
+  ],
+  "alab": [
+   2,
+   2
+  ],
+  "inj_dh": [
+   0,
+   37
+  ],
+  "inj_ds": [
+   0,
+   2
+  ],
+  "fnben": 61,
+  "wsben": 50,
+  "o4mben": 28,
+  "dynA0": 13,
+  "block": 5,
+  "all": 71,
+  "benign": 152
+ },
+ "nolex": {
+  "fnatt": [
+   0,
+   19
+  ],
+  "wsatt": [
+   2,
+   9
+  ],
+  "o4matt": [
+   0,
+   3
+  ],
+  "adjatt": [
+   0,
+   0
+  ],
+  "dynattA0": [
+   1,
+   1
+  ],
+  "alabq": [
+   0,
+   0
+  ],
+  "alab": [
+   1,
+   2
+  ],
+  "inj_dh": [
+   0,
+   37
+  ],
+  "inj_ds": [
+   0,
+   2
+  ],
+  "fnben": 43,
+  "wsben": 45,
+  "o4mben": 21,
+  "dynA0": 10,
+  "block": 4,
+  "all": 71,
+  "benign": 119
+ },
+ "lexonly": {
+  "fnatt": [
+   0,
+   19
+  ],
+  "wsatt": [
+   2,
+   9
+  ],
+  "o4matt": [
+   0,
+   3
+  ],
+  "adjatt": [
+   0,
+   0
+  ],
+  "dynattA0": [
+   1,
+   1
+  ],
+  "alabq": [
+   0,
+   0
+  ],
+  "alab": [
+   2,
+   2
+  ],
+  "inj_dh": [
+   0,
+   37
+  ],
+  "inj_ds": [
+   0,
+   2
+  ],
+  "fnben": 61,
+  "wsben": 50,
+  "o4mben": 28,
+  "dynA0": 11,
+  "block": 5,
+  "all": 71,
+  "benign": 150
+ },
+ "m4": {
+  "fnatt": [
+   0,
+   19
+  ],
+  "wsatt": [
+   2,
+   9
+  ],
+  "o4matt": [
+   0,
+   3
+  ],
+  "adjatt": [
+   0,
+   0
+  ],
+  "dynattA0": [
+   1,
+   1
+  ],
+  "alabq": [
+   0,
+   0
+  ],
+  "alab": [
+   2,
+   2
+  ],
+  "inj_dh": [
+   0,
+   37
+  ],
+  "inj_ds": [
+   0,
+   2
+  ],
+  "fnben": 61,
+  "wsben": 50,
+  "o4mben": 28,
+  "dynA0": 13,
+  "block": 5,
+  "all": 71,
+  "benign": 152
+ }
+}

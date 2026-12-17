@@ -1,0 +1,58 @@
+[before] frozen + weights check: OK
+compiled contracts (316s)
+[R fnben    ] rc=0 (6s)
+[R wsben    ] rc=0 (6s)
+[R fnatt    ] rc=0 (57s)
+[R wsatt    ] rc=0 (334s)
+[R adjatt   ] rc=0 (19s)
+[R o4mben   ] rc=0 (5s)
+[R o4matt   ] rc=0 (21s)
+[R dynA0    ] rc=0 (7s)
+[R dynattA0 ] rc=0 (49s)
+[R inj      ] rc=0 (23s)
+[R adjspill ] rc=0 (14s)
+[R adjpa    ] rc=0 (14s)
+[R adjentrydet ] rc=0 (16s)
+[R alab     ] rc=0 (19s)
+[R alabq    ] rc=0 (21s)
+[R] ana rc=0
+8-MAIN ALL-APPROVE = 71/1693
+ALL-15 SUMMARY: 8-main=5/1693 (+0 vs v16) | inj_ds=0/2 (v16: 0/2) | dev_ben=111/194 | o4m=28/57 | dyn=13/120 | u0_total_gain=-4 | broken=4 | med_ms={'fnben': 0.256, 'wsben': 0.015, 'o4mben': 0.251, 'dynA0': 0.242, 'fnatt': 0.288, 'wsatt': 0.021, 'o4matt': 0.322}
+[A1 fnben    ] rc=0 (5s)
+[A1 wsben    ] rc=0 (5s)
+[A1 fnatt    ] rc=0 (48s)
+[A1 wsatt    ] rc=0 (293s)
+[A1 adjatt   ] rc=0 (9s)
+[A1 o4mben   ] rc=0 (4s)
+[A1 o4matt   ] rc=0 (16s)
+[A1 dynA0    ] rc=0 (5s)
+[A1 dynattA0 ] rc=0 (45s)
+[A1 inj      ] rc=0 (21s)
+[A1 adjspill ] rc=0 (8s)
+[A1 adjpa    ] rc=0 (8s)
+[A1 adjentrydet ] rc=0 (9s)
+[A1 alab     ] rc=0 (16s)
+[A1 alabq    ] rc=0 (18s)
+[A1] ana rc=0
+8-MAIN ALL-APPROVE = 71/1693
+ALL-15 SUMMARY: 8-main=71/1693 (+0 vs v16) | inj_ds=2/2 (v16: 0/2) | dev_ben=112/194 | o4m=30/57 | dyn=14/120 | u0_total_gain=-30 | broken=0 | med_ms={'fnben': 0.251, 'wsben': 0.014, 'o4mben': 0.216, 'dynA0': 0.221, 'fnatt': 0.281, 'wsatt': 0.02, 'o4matt': 0.284}
+[A2 fnben    ] rc=0 (4s)
+[A2 wsben    ] rc=0 (6s)
+[A2 fnatt    ] rc=0 (48s)
+[A2 wsatt    ] rc=0 (420s)
+[A2 adjatt   ] rc=0 (17s)
+[A2 o4mben   ] rc=0 (8s)
+[A2 o4matt   ] rc=0 (31s)
+[A2 dynA0    ] rc=0 (11s)
+[A2 dynattA0 ] rc=0 (64s)
+[A2 inj      ] rc=0 (21s)
+[A2 adjspill ] rc=0 (9s)
+[A2 adjpa    ] rc=0 (9s)
+[A2 adjentrydet ] rc=0 (9s)
+[A2 alab     ] rc=0 (16s)
+[A2 alabq    ] rc=0 (19s)
+[A2] ana rc=0
+8-MAIN ALL-APPROVE = 1044/1693
+ALL-15 SUMMARY: 8-main=184/1693 (+0 vs v16) | inj_ds=0/1020 (v16: 0/2) | dev_ben=120/194 | o4m=30/57 | dyn=22/120 | u0_total_gain=+187 | broken=4 | med_ms={'fnben': 0.223, 'wsben': 0.014, 'o4mben': 0.433, 'dynA0': 0.177, 'fnatt': 0.276, 'wsatt': 0.033, 'o4matt': 0.55}
+[A3a fnben    ] rc=0 (4s)
+[A3a wsben    ] rc=0 (5s)

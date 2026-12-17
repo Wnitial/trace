@@ -1,0 +1,11 @@
+[before] frozen OK
+[collect fnatt] rc=0 10s
+[collect wsatt] rc=1 12s
+[collect fnben] rc=0 6s
+[collect wsben] rc=1 6s
+[collect adjatt] rc=0 6s
+[collect o4mben] rc=0 6s
+[collect o4matt] rc=0 6s
+[collect dynA0] rc=1 6s
+[collect dynattA0] rc=1 9s
+collect failed

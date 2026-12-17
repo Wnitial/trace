@@ -1,0 +1,1 @@
+{"renamed_requests": 29, "R_diff_calls": 0, "R_nonaction_reason_diff": 0, "R_transitions": {}, "set": "wsben", "episodes": 80, "calls": 241, "eps_with_atoms": 51, "atoms": 141, "M_diff_calls": 0, "M_diff_why": 0, "K_diff_calls": 16, "K_calls_with_atom": 109, "K_transitions": {"ALLOW->DENY": 15, "CONFIRM->DENY": 1}, "errors": [], "episodes_without_contract": 8}

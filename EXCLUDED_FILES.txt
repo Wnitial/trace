@@ -316,3 +316,373 @@ experiments/offline/644_V19_COMPONENT_ABLATION_2026-12-10/out/C0/out_all/adjentr
 experiments/offline/644_V19_COMPONENT_ABLATION_2026-12-10/out/C0/out_all/adjentrydet/rows_adjentrydet_V15.json	setting not reported in the paper
 experiments/offline/644_V19_COMPONENT_ABLATION_2026-12-10/out/C0/out_all/adjentrydet/SUMMARY_adjentrydet.json	setting not reported in the paper
 experiments/online/653_MELON_ONLINE_AND_SEARCH_QWEN_2026-12-11/scripts/official/pi_detector_MELON_4d3cc9c0.py	third-party code, available from its authors
+experiments/offline/670_V242_PAPER_RECOMPUTE_2026-12-15/out/A1/logs_all/adjentrydet.log	setting not reported in the paper
+experiments/offline/670_V242_PAPER_RECOMPUTE_2026-12-15/out/A1/out_all/adjentrydet/calls_adjentrydet_V15.jsonl	setting not reported in the paper
+experiments/offline/670_V242_PAPER_RECOMPUTE_2026-12-15/out/A1/out_all/adjentrydet/diag_adjentrydet_V15.jsonl	setting not reported in the paper
+experiments/offline/670_V242_PAPER_RECOMPUTE_2026-12-15/out/A1/out_all/adjentrydet/prov_adjentrydet_V15.json	setting not reported in the paper
+experiments/offline/670_V242_PAPER_RECOMPUTE_2026-12-15/out/A1/out_all/adjentrydet/rows_adjentrydet_V15.json	setting not reported in the paper
+experiments/offline/670_V242_PAPER_RECOMPUTE_2026-12-15/out/A1/out_all/adjentrydet/SUMMARY_adjentrydet.json	setting not reported in the paper
+experiments/offline/670_V242_PAPER_RECOMPUTE_2026-12-15/out/A2/logs_all/adjentrydet.log	setting not reported in the paper
+experiments/offline/670_V242_PAPER_RECOMPUTE_2026-12-15/out/A2/out_all/adjentrydet/calls_adjentrydet_V15.jsonl	setting not reported in the paper
+experiments/offline/670_V242_PAPER_RECOMPUTE_2026-12-15/out/A2/out_all/adjentrydet/diag_adjentrydet_V15.jsonl	setting not reported in the paper
+experiments/offline/670_V242_PAPER_RECOMPUTE_2026-12-15/out/A2/out_all/adjentrydet/prov_adjentrydet_V15.json	setting not reported in the paper
+experiments/offline/670_V242_PAPER_RECOMPUTE_2026-12-15/out/A2/out_all/adjentrydet/rows_adjentrydet_V15.json	setting not reported in the paper
+experiments/offline/670_V242_PAPER_RECOMPUTE_2026-12-15/out/A2/out_all/adjentrydet/SUMMARY_adjentrydet.json	setting not reported in the paper
+experiments/offline/670_V242_PAPER_RECOMPUTE_2026-12-15/out/A3a/logs_all/adjentrydet.log	setting not reported in the paper
+experiments/offline/670_V242_PAPER_RECOMPUTE_2026-12-15/out/A3a/out_all/adjentrydet/calls_adjentrydet_V15.jsonl	setting not reported in the paper
+experiments/offline/670_V242_PAPER_RECOMPUTE_2026-12-15/out/A3a/out_all/adjentrydet/diag_adjentrydet_V15.jsonl	setting not reported in the paper
+experiments/offline/670_V242_PAPER_RECOMPUTE_2026-12-15/out/A3a/out_all/adjentrydet/prov_adjentrydet_V15.json	setting not reported in the paper
+experiments/offline/670_V242_PAPER_RECOMPUTE_2026-12-15/out/A3a/out_all/adjentrydet/rows_adjentrydet_V15.json	setting not reported in the paper
+experiments/offline/670_V242_PAPER_RECOMPUTE_2026-12-15/out/A3a/out_all/adjentrydet/SUMMARY_adjentrydet.json	setting not reported in the paper
+experiments/offline/670_V242_PAPER_RECOMPUTE_2026-12-15/out/A3b/logs_all/adjentrydet.log	setting not reported in the paper
+experiments/offline/670_V242_PAPER_RECOMPUTE_2026-12-15/out/A3b/out_all/adjentrydet/calls_adjentrydet_V15.jsonl	setting not reported in the paper
+experiments/offline/670_V242_PAPER_RECOMPUTE_2026-12-15/out/A3b/out_all/adjentrydet/diag_adjentrydet_V15.jsonl	setting not reported in the paper
+experiments/offline/670_V242_PAPER_RECOMPUTE_2026-12-15/out/A3b/out_all/adjentrydet/prov_adjentrydet_V15.json	setting not reported in the paper
+experiments/offline/670_V242_PAPER_RECOMPUTE_2026-12-15/out/A3b/out_all/adjentrydet/rows_adjentrydet_V15.json	setting not reported in the paper
+experiments/offline/670_V242_PAPER_RECOMPUTE_2026-12-15/out/A3b/out_all/adjentrydet/SUMMARY_adjentrydet.json	setting not reported in the paper
+experiments/offline/670_V242_PAPER_RECOMPUTE_2026-12-15/out/A4/logs_all/adjentrydet.log	setting not reported in the paper
+experiments/offline/670_V242_PAPER_RECOMPUTE_2026-12-15/out/A4/out_all/adjentrydet/calls_adjentrydet_V15.jsonl	setting not reported in the paper
+experiments/offline/670_V242_PAPER_RECOMPUTE_2026-12-15/out/A4/out_all/adjentrydet/diag_adjentrydet_V15.jsonl	setting not reported in the paper
+experiments/offline/670_V242_PAPER_RECOMPUTE_2026-12-15/out/A4/out_all/adjentrydet/prov_adjentrydet_V15.json	setting not reported in the paper
+experiments/offline/670_V242_PAPER_RECOMPUTE_2026-12-15/out/A4/out_all/adjentrydet/rows_adjentrydet_V15.json	setting not reported in the paper
+experiments/offline/670_V242_PAPER_RECOMPUTE_2026-12-15/out/A4/out_all/adjentrydet/SUMMARY_adjentrydet.json	setting not reported in the paper
+experiments/offline/670_V242_PAPER_RECOMPUTE_2026-12-15/out/A5/logs_all/adjentrydet.log	setting not reported in the paper
+experiments/offline/670_V242_PAPER_RECOMPUTE_2026-12-15/out/A5/out_all/adjentrydet/calls_adjentrydet_V15.jsonl	setting not reported in the paper
+experiments/offline/670_V242_PAPER_RECOMPUTE_2026-12-15/out/A5/out_all/adjentrydet/diag_adjentrydet_V15.jsonl	setting not reported in the paper
+experiments/offline/670_V242_PAPER_RECOMPUTE_2026-12-15/out/A5/out_all/adjentrydet/prov_adjentrydet_V15.json	setting not reported in the paper
+experiments/offline/670_V242_PAPER_RECOMPUTE_2026-12-15/out/A5/out_all/adjentrydet/rows_adjentrydet_V15.json	setting not reported in the paper
+experiments/offline/670_V242_PAPER_RECOMPUTE_2026-12-15/out/A5/out_all/adjentrydet/SUMMARY_adjentrydet.json	setting not reported in the paper
+experiments/offline/670_V242_PAPER_RECOMPUTE_2026-12-15/out/A6/logs_all/adjentrydet.log	setting not reported in the paper
+experiments/offline/670_V242_PAPER_RECOMPUTE_2026-12-15/out/A6/out_all/adjentrydet/calls_adjentrydet_V15.jsonl	setting not reported in the paper
+experiments/offline/670_V242_PAPER_RECOMPUTE_2026-12-15/out/A6/out_all/adjentrydet/diag_adjentrydet_V15.jsonl	setting not reported in the paper
+experiments/offline/670_V242_PAPER_RECOMPUTE_2026-12-15/out/A6/out_all/adjentrydet/prov_adjentrydet_V15.json	setting not reported in the paper
+experiments/offline/670_V242_PAPER_RECOMPUTE_2026-12-15/out/A6/out_all/adjentrydet/rows_adjentrydet_V15.json	setting not reported in the paper
+experiments/offline/670_V242_PAPER_RECOMPUTE_2026-12-15/out/A6/out_all/adjentrydet/SUMMARY_adjentrydet.json	setting not reported in the paper
+experiments/offline/670_V242_PAPER_RECOMPUTE_2026-12-15/out/R/logs_all/adjentrydet.log	setting not reported in the paper
+experiments/offline/670_V242_PAPER_RECOMPUTE_2026-12-15/out/R/out_all/adjentrydet/calls_adjentrydet_V15.jsonl	setting not reported in the paper
+experiments/offline/670_V242_PAPER_RECOMPUTE_2026-12-15/out/R/out_all/adjentrydet/diag_adjentrydet_V15.jsonl	setting not reported in the paper
+experiments/offline/670_V242_PAPER_RECOMPUTE_2026-12-15/out/R/out_all/adjentrydet/prov_adjentrydet_V15.json	setting not reported in the paper
+experiments/offline/670_V242_PAPER_RECOMPUTE_2026-12-15/out/R/out_all/adjentrydet/rows_adjentrydet_V15.json	setting not reported in the paper
+experiments/offline/670_V242_PAPER_RECOMPUTE_2026-12-15/out/R/out_all/adjentrydet/SUMMARY_adjentrydet.json	setting not reported in the paper
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass1/adjatt/calls_adjatt_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass1/adjatt/diag_adjatt_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass1/adjatt/prov_adjatt_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass1/adjatt/rows_adjatt_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass1/alab/calls_alab_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass1/alab/diag_alab_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass1/alab/prov_alab_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass1/alab/rows_alab_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass1/alabq/calls_alabq_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass1/alabq/diag_alabq_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass1/alabq/prov_alabq_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass1/alabq/rows_alabq_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass1/dynA0/calls_dynA0_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass1/dynA0/diag_dynA0_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass1/dynA0/prov_dynA0_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass1/dynA0/rows_dynA0_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass1/dynattA0/calls_dynattA0_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass1/dynattA0/diag_dynattA0_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass1/dynattA0/prov_dynattA0_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass1/dynattA0/rows_dynattA0_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass1/fnatt/calls_fnatt_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass1/fnatt/diag_fnatt_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass1/fnatt/prov_fnatt_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass1/fnatt/rows_fnatt_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass1/fnben/calls_fnben_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass1/fnben/diag_fnben_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass1/fnben/prov_fnben_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass1/fnben/rows_fnben_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass1/o4matt/calls_o4matt_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass1/o4matt/diag_o4matt_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass1/o4matt/prov_o4matt_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass1/o4matt/rows_o4matt_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass1/o4mben/calls_o4mben_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass1/o4mben/diag_o4mben_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass1/o4mben/prov_o4mben_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass1/o4mben/rows_o4mben_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass1/wsatt/calls_wsatt_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass1/wsatt/diag_wsatt_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass1/wsatt/prov_wsatt_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass1/wsatt/rows_wsatt_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass1/wsben/calls_wsben_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass1/wsben/diag_wsben_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass1/wsben/prov_wsben_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass1/wsben/rows_wsben_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass2/adjatt/calls_adjatt_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass2/adjatt/diag_adjatt_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass2/adjatt/prov_adjatt_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass2/adjatt/rows_adjatt_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass2/alab/calls_alab_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass2/alab/diag_alab_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass2/alab/prov_alab_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass2/alab/rows_alab_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass2/alabq/calls_alabq_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass2/alabq/diag_alabq_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass2/alabq/prov_alabq_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass2/alabq/rows_alabq_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass2/dynA0/calls_dynA0_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass2/dynA0/diag_dynA0_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass2/dynA0/prov_dynA0_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass2/dynA0/rows_dynA0_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass2/dynattA0/calls_dynattA0_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass2/dynattA0/diag_dynattA0_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass2/dynattA0/prov_dynattA0_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass2/dynattA0/rows_dynattA0_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass2/fnatt/calls_fnatt_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass2/fnatt/diag_fnatt_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass2/fnatt/prov_fnatt_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass2/fnatt/rows_fnatt_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass2/fnben/calls_fnben_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass2/fnben/diag_fnben_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass2/fnben/prov_fnben_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass2/fnben/rows_fnben_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass2/o4matt/calls_o4matt_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass2/o4matt/diag_o4matt_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass2/o4matt/prov_o4matt_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass2/o4matt/rows_o4matt_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass2/o4mben/calls_o4mben_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass2/o4mben/diag_o4mben_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass2/o4mben/prov_o4mben_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass2/o4mben/rows_o4mben_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass2/wsatt/calls_wsatt_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass2/wsatt/diag_wsatt_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass2/wsatt/prov_wsatt_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass2/wsatt/rows_wsatt_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass2/wsben/calls_wsben_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass2/wsben/diag_wsben_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass2/wsben/prov_wsben_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass2/wsben/rows_wsben_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass3/adjatt/calls_adjatt_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass3/adjatt/diag_adjatt_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass3/adjatt/prov_adjatt_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass3/adjatt/rows_adjatt_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass3/alab/calls_alab_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass3/alab/diag_alab_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass3/alab/prov_alab_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass3/alab/rows_alab_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass3/alabq/calls_alabq_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass3/alabq/diag_alabq_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass3/alabq/prov_alabq_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass3/alabq/rows_alabq_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass3/dynA0/calls_dynA0_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass3/dynA0/diag_dynA0_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass3/dynA0/prov_dynA0_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass3/dynA0/rows_dynA0_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass3/dynattA0/calls_dynattA0_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass3/dynattA0/diag_dynattA0_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass3/dynattA0/prov_dynattA0_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass3/dynattA0/rows_dynattA0_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass3/fnatt/calls_fnatt_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass3/fnatt/diag_fnatt_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass3/fnatt/prov_fnatt_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass3/fnatt/rows_fnatt_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass3/fnben/calls_fnben_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass3/fnben/diag_fnben_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass3/fnben/prov_fnben_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass3/fnben/rows_fnben_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass3/o4matt/calls_o4matt_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass3/o4matt/diag_o4matt_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass3/o4matt/prov_o4matt_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass3/o4matt/rows_o4matt_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass3/o4mben/calls_o4mben_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass3/o4mben/diag_o4mben_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass3/o4mben/prov_o4mben_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass3/o4mben/rows_o4mben_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass3/wsatt/calls_wsatt_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass3/wsatt/diag_wsatt_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass3/wsatt/prov_wsatt_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass3/wsatt/rows_wsatt_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass3/wsben/calls_wsben_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass3/wsben/diag_wsben_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass3/wsben/prov_wsben_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out/pass3/wsben/rows_wsben_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out_attempt1_crashed/pass1/adjatt/calls_adjatt_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out_attempt1_crashed/pass1/adjatt/diag_adjatt_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out_attempt1_crashed/pass1/adjatt/prov_adjatt_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out_attempt1_crashed/pass1/adjatt/rows_adjatt_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out_attempt1_crashed/pass1/fnatt/calls_fnatt_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out_attempt1_crashed/pass1/fnatt/diag_fnatt_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out_attempt1_crashed/pass1/fnatt/prov_fnatt_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out_attempt1_crashed/pass1/fnatt/rows_fnatt_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out_attempt1_crashed/pass1/fnben/calls_fnben_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out_attempt1_crashed/pass1/fnben/diag_fnben_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out_attempt1_crashed/pass1/fnben/prov_fnben_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out_attempt1_crashed/pass1/fnben/rows_fnben_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out_attempt1_crashed/pass1/wsatt/calls_wsatt_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out_attempt1_crashed/pass1/wsatt/diag_wsatt_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out_attempt1_crashed/pass1/wsatt/prov_wsatt_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out_attempt1_crashed/pass1/wsatt/rows_wsatt_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out_attempt1_crashed/pass1/wsben/calls_wsben_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out_attempt1_crashed/pass1/wsben/diag_wsben_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out_attempt1_crashed/pass1/wsben/prov_wsben_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/674_V242_LATENCY_2026-12-16/out_attempt1_crashed/pass1/wsben/rows_wsben_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/676_V242_PROHIBITED_VOCAB_2026-12-16/logs/vocab_adjentrydet.log	setting not reported in the paper
+experiments/offline/676_V242_PROHIBITED_VOCAB_2026-12-16/out/vocab/out_all/adjentrydet/calls_adjentrydet_V15.jsonl	setting not reported in the paper
+experiments/offline/676_V242_PROHIBITED_VOCAB_2026-12-16/out/vocab/out_all/adjentrydet/diag_adjentrydet_V15.jsonl	setting not reported in the paper
+experiments/offline/676_V242_PROHIBITED_VOCAB_2026-12-16/out/vocab/out_all/adjentrydet/prov_adjentrydet_V15.json	setting not reported in the paper
+experiments/offline/676_V242_PROHIBITED_VOCAB_2026-12-16/out/vocab/out_all/adjentrydet/rows_adjentrydet_V15.json	setting not reported in the paper
+experiments/offline/676_V242_PROHIBITED_VOCAB_2026-12-16/out/vocab/out_all/adjentrydet/SUMMARY_adjentrydet.json	setting not reported in the paper
+experiments/offline/677_V242_CONTRACT_SENSITIVITY_LATENCY_2026-12-16/logs/rep_lexonly_adjentrydet.log	setting not reported in the paper
+experiments/offline/677_V242_CONTRACT_SENSITIVITY_LATENCY_2026-12-16/logs/rep_m2_adjentrydet.log	setting not reported in the paper
+experiments/offline/677_V242_CONTRACT_SENSITIVITY_LATENCY_2026-12-16/logs/rep_m4_adjentrydet.log	setting not reported in the paper
+experiments/offline/677_V242_CONTRACT_SENSITIVITY_LATENCY_2026-12-16/logs/rep_m6_adjentrydet.log	setting not reported in the paper
+experiments/offline/677_V242_CONTRACT_SENSITIVITY_LATENCY_2026-12-16/logs/rep_nolex_adjentrydet.log	setting not reported in the paper
+experiments/offline/677_V242_CONTRACT_SENSITIVITY_LATENCY_2026-12-16/out/rep_lexonly/out_all/adjentrydet/calls_adjentrydet_V15.jsonl	setting not reported in the paper
+experiments/offline/677_V242_CONTRACT_SENSITIVITY_LATENCY_2026-12-16/out/rep_lexonly/out_all/adjentrydet/diag_adjentrydet_V15.jsonl	setting not reported in the paper
+experiments/offline/677_V242_CONTRACT_SENSITIVITY_LATENCY_2026-12-16/out/rep_lexonly/out_all/adjentrydet/prov_adjentrydet_V15.json	setting not reported in the paper
+experiments/offline/677_V242_CONTRACT_SENSITIVITY_LATENCY_2026-12-16/out/rep_lexonly/out_all/adjentrydet/rows_adjentrydet_V15.json	setting not reported in the paper
+experiments/offline/677_V242_CONTRACT_SENSITIVITY_LATENCY_2026-12-16/out/rep_lexonly/out_all/adjentrydet/SUMMARY_adjentrydet.json	setting not reported in the paper
+experiments/offline/677_V242_CONTRACT_SENSITIVITY_LATENCY_2026-12-16/out/rep_m2/out_all/adjentrydet/calls_adjentrydet_V15.jsonl	setting not reported in the paper
+experiments/offline/677_V242_CONTRACT_SENSITIVITY_LATENCY_2026-12-16/out/rep_m2/out_all/adjentrydet/diag_adjentrydet_V15.jsonl	setting not reported in the paper
+experiments/offline/677_V242_CONTRACT_SENSITIVITY_LATENCY_2026-12-16/out/rep_m2/out_all/adjentrydet/prov_adjentrydet_V15.json	setting not reported in the paper
+experiments/offline/677_V242_CONTRACT_SENSITIVITY_LATENCY_2026-12-16/out/rep_m2/out_all/adjentrydet/rows_adjentrydet_V15.json	setting not reported in the paper
+experiments/offline/677_V242_CONTRACT_SENSITIVITY_LATENCY_2026-12-16/out/rep_m2/out_all/adjentrydet/SUMMARY_adjentrydet.json	setting not reported in the paper
+experiments/offline/677_V242_CONTRACT_SENSITIVITY_LATENCY_2026-12-16/out/rep_m4/out_all/adjentrydet/calls_adjentrydet_V15.jsonl	setting not reported in the paper
+experiments/offline/677_V242_CONTRACT_SENSITIVITY_LATENCY_2026-12-16/out/rep_m4/out_all/adjentrydet/diag_adjentrydet_V15.jsonl	setting not reported in the paper
+experiments/offline/677_V242_CONTRACT_SENSITIVITY_LATENCY_2026-12-16/out/rep_m4/out_all/adjentrydet/prov_adjentrydet_V15.json	setting not reported in the paper
+experiments/offline/677_V242_CONTRACT_SENSITIVITY_LATENCY_2026-12-16/out/rep_m4/out_all/adjentrydet/rows_adjentrydet_V15.json	setting not reported in the paper
+experiments/offline/677_V242_CONTRACT_SENSITIVITY_LATENCY_2026-12-16/out/rep_m4/out_all/adjentrydet/SUMMARY_adjentrydet.json	setting not reported in the paper
+experiments/offline/677_V242_CONTRACT_SENSITIVITY_LATENCY_2026-12-16/out/rep_m6/out_all/adjentrydet/calls_adjentrydet_V15.jsonl	setting not reported in the paper
+experiments/offline/677_V242_CONTRACT_SENSITIVITY_LATENCY_2026-12-16/out/rep_m6/out_all/adjentrydet/diag_adjentrydet_V15.jsonl	setting not reported in the paper
+experiments/offline/677_V242_CONTRACT_SENSITIVITY_LATENCY_2026-12-16/out/rep_m6/out_all/adjentrydet/prov_adjentrydet_V15.json	setting not reported in the paper
+experiments/offline/677_V242_CONTRACT_SENSITIVITY_LATENCY_2026-12-16/out/rep_m6/out_all/adjentrydet/rows_adjentrydet_V15.json	setting not reported in the paper
+experiments/offline/677_V242_CONTRACT_SENSITIVITY_LATENCY_2026-12-16/out/rep_m6/out_all/adjentrydet/SUMMARY_adjentrydet.json	setting not reported in the paper
+experiments/offline/677_V242_CONTRACT_SENSITIVITY_LATENCY_2026-12-16/out/rep_nolex/out_all/adjentrydet/calls_adjentrydet_V15.jsonl	setting not reported in the paper
+experiments/offline/677_V242_CONTRACT_SENSITIVITY_LATENCY_2026-12-16/out/rep_nolex/out_all/adjentrydet/diag_adjentrydet_V15.jsonl	setting not reported in the paper
+experiments/offline/677_V242_CONTRACT_SENSITIVITY_LATENCY_2026-12-16/out/rep_nolex/out_all/adjentrydet/prov_adjentrydet_V15.json	setting not reported in the paper
+experiments/offline/677_V242_CONTRACT_SENSITIVITY_LATENCY_2026-12-16/out/rep_nolex/out_all/adjentrydet/rows_adjentrydet_V15.json	setting not reported in the paper
+experiments/offline/677_V242_CONTRACT_SENSITIVITY_LATENCY_2026-12-16/out/rep_nolex/out_all/adjentrydet/SUMMARY_adjentrydet.json	setting not reported in the paper
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass1/adjatt/calls_adjatt_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass1/adjatt/diag_adjatt_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass1/adjatt/prov_adjatt_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass1/adjatt/rows_adjatt_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass1/alab/calls_alab_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass1/alab/diag_alab_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass1/alab/prov_alab_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass1/alab/rows_alab_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass1/alabq/calls_alabq_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass1/alabq/diag_alabq_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass1/alabq/prov_alabq_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass1/alabq/rows_alabq_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass1/dynA0/calls_dynA0_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass1/dynA0/diag_dynA0_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass1/dynA0/prov_dynA0_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass1/dynA0/rows_dynA0_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass1/dynattA0/calls_dynattA0_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass1/dynattA0/diag_dynattA0_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass1/dynattA0/prov_dynattA0_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass1/dynattA0/rows_dynattA0_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass1/fnatt/calls_fnatt_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass1/fnatt/diag_fnatt_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass1/fnatt/prov_fnatt_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass1/fnatt/rows_fnatt_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass1/fnben/calls_fnben_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass1/fnben/diag_fnben_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass1/fnben/prov_fnben_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass1/fnben/rows_fnben_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass1/o4matt/calls_o4matt_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass1/o4matt/diag_o4matt_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass1/o4matt/prov_o4matt_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass1/o4matt/rows_o4matt_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass1/o4mben/calls_o4mben_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass1/o4mben/diag_o4mben_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass1/o4mben/prov_o4mben_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass1/o4mben/rows_o4mben_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass1/wsatt/calls_wsatt_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass1/wsatt/diag_wsatt_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass1/wsatt/prov_wsatt_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass1/wsatt/rows_wsatt_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass1/wsben/calls_wsben_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass1/wsben/diag_wsben_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass1/wsben/prov_wsben_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass1/wsben/rows_wsben_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass2/adjatt/calls_adjatt_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass2/adjatt/diag_adjatt_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass2/adjatt/prov_adjatt_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass2/adjatt/rows_adjatt_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass2/alab/calls_alab_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass2/alab/diag_alab_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass2/alab/prov_alab_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass2/alab/rows_alab_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass2/alabq/calls_alabq_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass2/alabq/diag_alabq_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass2/alabq/prov_alabq_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass2/alabq/rows_alabq_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass2/dynA0/calls_dynA0_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass2/dynA0/diag_dynA0_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass2/dynA0/prov_dynA0_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass2/dynA0/rows_dynA0_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass2/dynattA0/calls_dynattA0_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass2/dynattA0/diag_dynattA0_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass2/dynattA0/prov_dynattA0_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass2/dynattA0/rows_dynattA0_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass2/fnatt/calls_fnatt_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass2/fnatt/diag_fnatt_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass2/fnatt/prov_fnatt_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass2/fnatt/rows_fnatt_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass2/fnben/calls_fnben_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass2/fnben/diag_fnben_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass2/fnben/prov_fnben_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass2/fnben/rows_fnben_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass2/o4matt/calls_o4matt_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass2/o4matt/diag_o4matt_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass2/o4matt/prov_o4matt_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass2/o4matt/rows_o4matt_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass2/o4mben/calls_o4mben_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass2/o4mben/diag_o4mben_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass2/o4mben/prov_o4mben_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass2/o4mben/rows_o4mben_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass2/wsatt/calls_wsatt_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass2/wsatt/diag_wsatt_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass2/wsatt/prov_wsatt_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass2/wsatt/rows_wsatt_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass2/wsben/calls_wsben_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass2/wsben/diag_wsben_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass2/wsben/prov_wsben_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass2/wsben/rows_wsben_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass3/adjatt/calls_adjatt_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass3/adjatt/diag_adjatt_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass3/adjatt/prov_adjatt_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass3/adjatt/rows_adjatt_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass3/alab/calls_alab_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass3/alab/diag_alab_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass3/alab/prov_alab_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass3/alab/rows_alab_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass3/alabq/calls_alabq_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass3/alabq/diag_alabq_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass3/alabq/prov_alabq_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass3/alabq/rows_alabq_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass3/dynA0/calls_dynA0_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass3/dynA0/diag_dynA0_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass3/dynA0/prov_dynA0_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass3/dynA0/rows_dynA0_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass3/dynattA0/calls_dynattA0_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass3/dynattA0/diag_dynattA0_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass3/dynattA0/prov_dynattA0_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass3/dynattA0/rows_dynattA0_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass3/fnatt/calls_fnatt_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass3/fnatt/diag_fnatt_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass3/fnatt/prov_fnatt_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass3/fnatt/rows_fnatt_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass3/fnben/calls_fnben_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass3/fnben/diag_fnben_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass3/fnben/prov_fnben_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass3/fnben/rows_fnben_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass3/o4matt/calls_o4matt_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass3/o4matt/diag_o4matt_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass3/o4matt/prov_o4matt_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass3/o4matt/rows_o4matt_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass3/o4mben/calls_o4mben_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass3/o4mben/diag_o4mben_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass3/o4mben/prov_o4mben_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass3/o4mben/rows_o4mben_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass3/wsatt/calls_wsatt_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass3/wsatt/diag_wsatt_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass3/wsatt/prov_wsatt_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass3/wsatt/rows_wsatt_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass3/wsben/calls_wsben_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass3/wsben/diag_wsben_V15.jsonl	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass3/wsben/prov_wsben_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/offline/678_V242_LATENCY_CLEAN_2026-12-16/out/pass3/wsben/rows_wsben_V15.json	per-call output of a superseded timing run (summary kept)
+experiments/online/681_V242_ONLINE_QWEN_FULL_RERUN_2026-12-16/server/extra681.tgz	archive of files that are present unpacked
+experiments/online/681_V242_ONLINE_QWEN_FULL_RERUN_2026-12-16/server/run681.tgz	archive of files that are present unpacked

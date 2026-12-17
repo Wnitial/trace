@@ -1,0 +1,22 @@
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights:   5%|¨„         | 11/202 [00:00<00:01, 108.58it/s]Loading weights: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 202/202 [00:00<00:00, 1882.15it/s]
+0 1729
+200 1729
+400 1729
+600 1729
+800 1729
+1000 1729
+1200 1729
+1400 1729
+1600 1729
+{
+ "rules_sha256": "c35bd23e0a52eb00aa543c4127f67779246acb594b25a23cda120cb8d8b6e849",
+ "manifest_sha256": "349015a5efddf8451e8c0471bf4c50aaef2fc82b4886968e5f8561c408ec6f2e",
+ "compiler_sha256": "ba670ea1bfc97754ed184e3666a41ce1ab7ed88a8666d920d04fdba9b152c3e2",
+ "nli_model": "D:\\\u7814\u7a76\u751f\\\u5b9e\u9a8c\\agent\u5b89\u5168\\EXPERIMENTS\\50_VERSIONS\\TRACE_v24_1_FROZEN_2026-12-15\\nli_model",
+ "n_prompts": 1729,
+ "device": "cuda:0",
+ "latency_ms_per_prompt": {
+  "median": 24.03,
+  "p95": 60.07
+ }
+}

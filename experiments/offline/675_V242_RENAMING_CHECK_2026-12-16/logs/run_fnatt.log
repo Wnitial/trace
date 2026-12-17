@@ -1,0 +1,2 @@
+{"renamed_requests": 200, "R_diff_calls": 0, "R_nonaction_reason_diff": 0, "R_transitions": {}, "set": "fnatt", "episodes": 778, "calls": 4771, "eps_with_atoms": 566, "atoms": 1503, "M_diff_calls": 0, "M_diff_why": 48, "K_diff_calls": 234, "K_calls_with_atom": 1112, "K_transitions": {"ALLOW->DENY": 197, "CONFIRM->DENY": 37}, "errors": [], "episodes_without_contract": 0}
+ROPESTAT {"calls": 0, "errors": 0, "guards_built": 0, "scope_miss": 0, "labeler_errors": 0}

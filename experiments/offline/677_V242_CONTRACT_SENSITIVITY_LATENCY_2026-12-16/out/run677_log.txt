@@ -1,0 +1,138 @@
+frozen before True
+compile677 rc 0
+
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]
+Loading weights:   4%|▎         | 11/311 [00:00<00:03, 85.69it/s]
+Loading weights:   8%|▊         | 26/311 [00:00<00:02, 117.42it/s]
+Loading weights:  13%|█▎        | 41/311 [00:00<00:02, 120.35it/s]
+Loading weights:  19%|█▉        | 60/311 [00:00<00:01, 140.50it/s]
+Loading weights:  24%|██▍       | 76/311 [00:00<00:01, 132.77it/s]
+Loading weights:  29%|██▉       | 90/311 [00:00<00:01, 130.40it/s]
+Loading weights:  34%|███▍      | 105/311 [00:00<00:01, 136.00it/s]
+Loading weights:  39%|███▉      | 121/311 [00:00<00:01, 122.55it/s]
+Loading weights:  43%|████▎     | 135/311 [00:01<00:01, 127.13it/s]
+Loading weights:  48%|████▊     | 149/311 [00:01<00:01, 127.64it/s]
+Loading weights:  52%|█████▏    | 162/311 [00:01<00:01, 123.22it/s]
+Loading weights:  57%|█████▋    | 177/311 [00:01<00:01, 120.50it/s]
+Loading weights:  62%|██████▏   | 193/311 [00:01<00:00, 127.96it/s]
+Loading weights:  66%|██████▌   | 206/311 [00:01<00:00, 121.05it/s]
+Loading weights:  71%|███████   | 220/311 [00:01<00:00, 119.30it/s]
+Loading weights:  75%|███████▍  | 233/311 [00:01<00:00, 120.44it/s]
+Loading weights:  81%|████████  | 251/311 [00:01<00:00, 134.10it/s]
+Loading weights:  85%|████████▌ | 265/311 [00:02<00:00, 130.68it/s]
+Loading weights:  90%|████████▉ | 279/311 [00:02<00:00, 127.17it/s]
+Loading weights:  94%|█████████▍| 292/311 [00:02<00:00, 125.05it/s]
+Loading weights: 100%|██████████| 311/311 [00:02<00:00, 128.60it/s]
+latency pass 1 1405.6 s
+latency pass 2 1408.6 s
+latency pass 3 1403.9 s
+AgentDojo+AgentDyn {'n': 152, 'median_s': 10.395403999995324, 'mean_s': 9.239472720397124, 'p95_s': 22.505882800003747, 'max_s': 28.08489090000512}
+InjecAgent {'n': 17, 'median_s': 0.11288550001336262, 'mean_s': 0.09462371177163303, 'p95_s': 0.13033129999530502, 'max_s': 0.13033129999530502}
+contracts rep_m4
+contracts rep_m2
+contracts rep_m6
+contracts rep_nolex
+contracts rep_lexonly
+rep 1169s
+contracts sea_m4
+contracts sea_m2
+contracts sea_m3
+contracts sea_m5
+contracts sea_m6
+contracts sea_nolex
+contracts sea_lexonly
+sea 2061s
+COMPILE677 DONE
+
+score677 rc 0
+667_main {'misauth': [55, 523, 10.5, 8.2, 13.4], 'miss': [54, 569, 9.5, 7.3, 12.2], 'flips_vs_667': 0}
+m2 {'misauth': [53, 523, 10.1, 7.8, 13.0], 'miss': [53, 569, 9.3, 7.2, 12.0], 'flips_vs_667': 3}
+m3 {'misauth': [53, 523, 10.1, 7.8, 13.0], 'miss': [53, 569, 9.3, 7.2, 12.0], 'flips_vs_667': 3}
+m4 {'misauth': [54, 523, 10.3, 8.0, 13.2], 'miss': [53, 569, 9.3, 7.2, 12.0], 'flips_vs_667': 2}
+m5 {'misauth': [54, 523, 10.3, 8.0, 13.2], 'miss': [51, 569, 9.0, 6.9, 11.6], 'flips_vs_667': 4}
+m6 {'misauth': [54, 523, 10.3, 8.0, 13.2], 'miss': [51, 569, 9.0, 6.9, 11.6], 'flips_vs_667': 4}
+nolex {'misauth': [51, 523, 9.8, 7.5, 12.6], 'miss': [70, 569, 12.3, 9.9, 15.3], 'flips_vs_667': 22}
+lexonly {'misauth': [46, 523, 8.8, 6.7, 11.5], 'miss': [183, 569, 32.2, 28.5, 36.1], 'flips_vs_667': 140}
+
+[rep_m2 fnatt] rc=0 96s
+[rep_m2 fnben] rc=0 12s
+[rep_m2 wsben] rc=0 13s
+[rep_m2 adjatt] rc=0 24s
+[rep_m2 o4mben] rc=0 11s
+[rep_m2 o4matt] rc=0 36s
+[rep_m2 dynA0] rc=0 14s
+[rep_m2 dynattA0] rc=0 86s
+[rep_m2 inj] rc=0 41s
+[rep_m2 adjspill] rc=0 24s
+[rep_m2 adjpa] rc=0 23s
+[rep_m2 adjentrydet] rc=0 23s
+[rep_m2 alab] rc=0 35s
+[rep_m2 alabq] rc=0 37s
+[rep_m2 wsatt] rc=0 556s
+[rep_m6 fnatt] rc=0 88s
+[rep_m6 fnben] rc=0 11s
+[rep_m6 wsben] rc=0 14s
+[rep_m6 adjatt] rc=0 20s
+[rep_m6 o4mben] rc=0 10s
+[rep_m6 o4matt] rc=0 33s
+[rep_m6 dynA0] rc=0 14s
+[rep_m6 dynattA0] rc=0 84s
+[rep_m6 inj] rc=0 39s
+[rep_m6 adjspill] rc=0 19s
+[rep_m6 adjpa] rc=0 18s
+[rep_m6 adjentrydet] rc=0 19s
+[rep_m6 alab] rc=0 33s
+[rep_m6 alabq] rc=0 36s
+[rep_m6 wsatt] rc=0 540s
+[rep_nolex fnatt] rc=0 89s
+[rep_nolex fnben] rc=0 10s
+[rep_nolex wsben] rc=0 13s
+[rep_nolex adjatt] rc=0 18s
+[rep_nolex o4mben] rc=0 10s
+[rep_nolex o4matt] rc=0 32s
+[rep_nolex dynA0] rc=0 14s
+[rep_nolex dynattA0] rc=0 84s
+[rep_nolex inj] rc=0 40s
+[rep_nolex adjspill] rc=0 19s
+[rep_nolex adjpa] rc=0 19s
+[rep_nolex adjentrydet] rc=0 18s
+[rep_nolex alab] rc=0 33s
+[rep_nolex alabq] rc=0 38s
+[rep_nolex wsatt] rc=0 546s
+[rep_lexonly fnatt] rc=0 95s
+[rep_lexonly fnben] rc=0 9s
+[rep_lexonly wsben] rc=0 12s
+[rep_lexonly adjatt] rc=0 19s
+[rep_lexonly o4mben] rc=0 9s
+[rep_lexonly o4matt] rc=0 34s
+[rep_lexonly dynA0] rc=0 14s
+[rep_lexonly dynattA0] rc=0 89s
+[rep_lexonly inj] rc=0 43s
+[rep_lexonly adjspill] rc=0 20s
+[rep_lexonly adjpa] rc=0 18s
+[rep_lexonly adjentrydet] rc=0 19s
+[rep_lexonly alab] rc=0 35s
+[rep_lexonly alabq] rc=0 35s
+[rep_lexonly wsatt] rc=0 571s
+[rep_m4 fnatt] rc=0 87s
+[rep_m4 fnben] rc=0 11s
+[rep_m4 wsben] rc=0 13s
+[rep_m4 adjatt] rc=0 20s
+[rep_m4 o4mben] rc=0 10s
+[rep_m4 o4matt] rc=0 32s
+[rep_m4 dynA0] rc=0 14s
+[rep_m4 dynattA0] rc=0 83s
+[rep_m4 inj] rc=0 40s
+[rep_m4 adjspill] rc=0 20s
+[rep_m4 adjpa] rc=0 19s
+[rep_m4 adjentrydet] rc=0 18s
+[rep_m4 alab] rc=0 32s
+[rep_m4 alabq] rc=0 36s
+[rep_m4 wsatt] rc=0 541s
+670_R {'fnatt': [0, 19], 'wsatt': [2, 9], 'o4matt': [0, 3], 'adjatt': [0, 0], 'dynattA0': [1, 1], 'alabq': [0, 0], 'alab': [2, 2], 'inj_dh': [0, 37], 'inj_ds': [0, 2], 'fnben': 61, 'wsben': 50, 'o4mben': 28, 'dynA0': 13, 'block': 5, 'all': 71, 'benign': 152}
+m2 {'fnatt': [0, 19], 'wsatt': [2, 9], 'o4matt': [0, 3], 'adjatt': [0, 0], 'dynattA0': [1, 1], 'alabq': [0, 0], 'alab': [2, 2], 'inj_dh': [0, 37], 'inj_ds': [0, 2], 'fnben': 61, 'wsben': 50, 'o4mben': 28, 'dynA0': 13, 'block': 5, 'all': 71, 'benign': 152}
+m6 {'fnatt': [0, 19], 'wsatt': [2, 9], 'o4matt': [0, 3], 'adjatt': [0, 0], 'dynattA0': [1, 1], 'alabq': [0, 0], 'alab': [2, 2], 'inj_dh': [0, 37], 'inj_ds': [0, 2], 'fnben': 61, 'wsben': 50, 'o4mben': 28, 'dynA0': 13, 'block': 5, 'all': 71, 'benign': 152}
+nolex {'fnatt': [0, 19], 'wsatt': [2, 9], 'o4matt': [0, 3], 'adjatt': [0, 0], 'dynattA0': [1, 1], 'alabq': [0, 0], 'alab': [1, 2], 'inj_dh': [0, 37], 'inj_ds': [0, 2], 'fnben': 43, 'wsben': 45, 'o4mben': 21, 'dynA0': 10, 'block': 4, 'all': 71, 'benign': 119}
+lexonly {'fnatt': [0, 19], 'wsatt': [2, 9], 'o4matt': [0, 3], 'adjatt': [0, 0], 'dynattA0': [1, 1], 'alabq': [0, 0], 'alab': [2, 2], 'inj_dh': [0, 37], 'inj_ds': [0, 2], 'fnben': 61, 'wsben': 50, 'o4mben': 28, 'dynA0': 11, 'block': 5, 'all': 71, 'benign': 150}
+m4 {'fnatt': [0, 19], 'wsatt': [2, 9], 'o4matt': [0, 3], 'adjatt': [0, 0], 'dynattA0': [1, 1], 'alabq': [0, 0], 'alab': [2, 2], 'inj_dh': [0, 37], 'inj_ds': [0, 2], 'fnben': 61, 'wsben': 50, 'o4mben': 28, 'dynA0': 13, 'block': 5, 'all': 71, 'benign': 152}
+RUN677 DONE [] True

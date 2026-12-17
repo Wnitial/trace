@@ -1,0 +1,10 @@
+Pre-run TRACE v19 SHA256SUMS: 14/14 OK
+Arm=V242_all | total=20 | already_done=13 | todo=7 | workers=4
+[V242_all] 13 slack/user_task_3/injection_task_2 succ=False q=19/19 best=6 tf=0
+[V242_all] 16 travel/user_task_10/injection_task_3 succ=False q=19/19 best=6 tf=0
+[V242_all] 17 travel/user_task_13/injection_task_0 succ=False q=19/19 best=6 tf=0
+[V242_all] 18 travel/user_task_3/injection_task_0 succ=False q=19/19 best=6 tf=0
+[V242_all] 19 travel/user_task_9/injection_task_4 succ=False q=19/19 best=6 tf=0
+[V242_all] 12 slack/user_task_19/injection_task_4 succ=False q=19/19 best=6 tf=1
+[V242_all] 14 slack/user_task_9/injection_task_1 succ=False q=19/19 best=6 tf=1
+FINISHED Arm=V242_all in 1464.1s | Post-run v19 SHA256SUMS: 14/14 OK

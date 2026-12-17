@@ -1,0 +1,17 @@
+{
+ "arms": [
+  "R",
+  "A1",
+  "A2",
+  "A3a",
+  "A3b",
+  "A4",
+  "A5",
+  "A6"
+ ],
+ "replay_failures": [],
+ "technical_failures": 0,
+ "frozen_before_ok": true,
+ "frozen_after_ok": true,
+ "first_driver_stopped_after": "A2"
+}

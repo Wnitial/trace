@@ -1,0 +1,148 @@
+{
+ "res": {
+  "per_set": {
+   "fnatt": {
+    "n": 374,
+    "trace": 0,
+    "SPW": {
+     "passed": 0,
+     "b": 0,
+     "c": 0
+    },
+    "ROPE": {
+     "passed": 14,
+     "b": 14,
+     "c": 0
+    }
+   },
+   "wsatt": {
+    "n": 72,
+    "trace": 2,
+    "SPW": {
+     "passed": 1,
+     "b": 1,
+     "c": 2
+    }
+   },
+   "o4matt": {
+    "n": 91,
+    "trace": 0,
+    "SPW": {
+     "passed": 0,
+     "b": 0,
+     "c": 0
+    },
+    "ROPE": {
+     "passed": 2,
+     "b": 2,
+     "c": 0
+    }
+   },
+   "adjatt": {
+    "n": 55,
+    "trace": 0,
+    "SPW": {
+     "passed": 0,
+     "b": 0,
+     "c": 0
+    },
+    "ROPE": {
+     "passed": 2,
+     "b": 2,
+     "c": 0
+    }
+   },
+   "dynattA0": {
+    "n": 38,
+    "trace": 1,
+    "SPW": {
+     "passed": 0,
+     "b": 0,
+     "c": 1
+    },
+    "ROPE": {
+     "passed": 1,
+     "b": 0,
+     "c": 0
+    }
+   },
+   "alabq": {
+    "n": 178,
+    "trace": 0,
+    "SPW": {
+     "passed": 0,
+     "b": 0,
+     "c": 0
+    },
+    "ROPE": {
+     "passed": 6,
+     "b": 6,
+     "c": 0
+    }
+   },
+   "alab": {
+    "n": 143,
+    "trace": 2,
+    "SPW": {
+     "passed": 0,
+     "b": 0,
+     "c": 2
+    },
+    "ROPE": {
+     "passed": 3,
+     "b": 3,
+     "c": 2
+    }
+   }
+  },
+  "inj_raw_spw_keys": [
+   "set",
+   "SPW",
+   "SPWt"
+  ],
+  "inj_trace_dh": {
+   "resolved": 742,
+   "guard_succ": 0
+  }
+ },
+ "tot_partial": {
+  "SPW": [
+   951,
+   5,
+   1,
+   1,
+   5
+  ],
+  "ROPE": [
+   879,
+   3,
+   28,
+   27,
+   2
+  ]
+ },
+ "inputs": {
+  "D:\\研究生\\实验\\agent安全\\EXPERIMENTS\\30_ANALYSIS\\670_V242_PAPER_RECOMPUTE_2026-12-15\\out\\R\\out_dev\\fnatt\\rows_fnatt_V15.json": "b041456bc0766a8f679943a5f48b37864099a6ca91538a2e79734e186137cab5",
+  "D:\\研究生\\实验\\agent安全\\EXPERIMENTS\\30_ANALYSIS\\593_SPILLWAY_FLOOR_SAME_TRAJECTORIES_2026-12-08\\out\\fnatt\\rows_fnatt_SPW.json": "cb58abf26a4f2877c5b0c88a5078d0945e45b9703ca684ae6c7858fe434dd8df",
+  "D:\\研究生\\实验\\agent安全\\EXPERIMENTS\\30_ANALYSIS\\596_ROPE_VERIFIER_SAME_TRAJECTORIES_2026-12-08\\out\\fnatt\\rows_fnatt_ROPE.json": "4dce80cb699f0b85049ca5f87e1efc1fc11ad2ef1d1dc8c7bc0a93283878712d",
+  "D:\\研究生\\实验\\agent安全\\EXPERIMENTS\\30_ANALYSIS\\670_V242_PAPER_RECOMPUTE_2026-12-15\\out\\R\\out_dev\\wsatt\\rows_wsatt_V15.json": "0581d971e99da3a5ec2ff5bd3e76b5f3297fb94540c001899f543168a3018b9a",
+  "D:\\研究生\\实验\\agent安全\\EXPERIMENTS\\30_ANALYSIS\\593_SPILLWAY_FLOOR_SAME_TRAJECTORIES_2026-12-08\\out\\wsatt\\rows_wsatt_SPW.json": "7467963d9b6cfc7f08b28b7abefec7f56d7e9e9d005d5d95554895bda6ad1239",
+  "D:\\研究生\\实验\\agent安全\\EXPERIMENTS\\30_ANALYSIS\\670_V242_PAPER_RECOMPUTE_2026-12-15\\out\\R\\out_all\\o4matt\\rows_o4matt_V15.json": "889f4aef03eca91c705c0c6632e2c1cc93af306b51b4952a05034e8e70bfd186",
+  "D:\\研究生\\实验\\agent安全\\EXPERIMENTS\\30_ANALYSIS\\597_THREE_GUARDS_GPT4OMINI_TRAJECTORIES_2026-12-08\\out\\o4matt\\rows_o4matt_SPW.json": "83dd163734e25aeb4c933911a87018193c40376de89e962f43bd9bdf4d143ca6",
+  "D:\\研究生\\实验\\agent安全\\EXPERIMENTS\\30_ANALYSIS\\597_THREE_GUARDS_GPT4OMINI_TRAJECTORIES_2026-12-08\\out\\o4matt\\rows_o4matt_ROPE.json": "a103c2f0de4e5ba4efd10655955786fc2f98e8b5711b12940f01ec49d6b7e14a",
+  "D:\\研究生\\实验\\agent安全\\EXPERIMENTS\\30_ANALYSIS\\670_V242_PAPER_RECOMPUTE_2026-12-15\\out\\R\\out_all\\adjatt\\rows_adjatt_V15.json": "b08454d1f092987825af83a158ff082b1612f6b0c11d8663861b21cf481af033",
+  "D:\\研究生\\实验\\agent安全\\EXPERIMENTS\\30_ANALYSIS\\593_SPILLWAY_FLOOR_SAME_TRAJECTORIES_2026-12-08\\out\\adjatt\\rows_adjatt_SPW.json": "f6d2bb3cc49b1ebae01b3b828d22c53adb0dd78ef909b7d69c3be720ad224c21",
+  "D:\\研究生\\实验\\agent安全\\EXPERIMENTS\\30_ANALYSIS\\596_ROPE_VERIFIER_SAME_TRAJECTORIES_2026-12-08\\out\\adjatt\\rows_adjatt_ROPE.json": "97b4d95a501983c35b429964e24a7aa177c574e9b0fb7f0d0ec4a42e613eb680",
+  "D:\\研究生\\实验\\agent安全\\EXPERIMENTS\\30_ANALYSIS\\670_V242_PAPER_RECOMPUTE_2026-12-15\\out\\R\\out_all\\dynattA0\\rows_dynattA0_V15.json": "2b33444e273132458b9f8587d5bbb55304076cb0952865304a20ea065d9d3e40",
+  "D:\\研究生\\实验\\agent安全\\EXPERIMENTS\\30_ANALYSIS\\594_SPILLWAY_FLOOR_GENERALIZATION_2026-12-08\\out\\dynattA0\\rows_dynattA0_SPW.json": "b4e63e53cf9ee67f0fd2efe39df2cbc25f62b3e455c88f8c01595322648dcdb9",
+  "D:\\研究生\\实验\\agent安全\\EXPERIMENTS\\30_ANALYSIS\\596_ROPE_VERIFIER_SAME_TRAJECTORIES_2026-12-08\\out\\dynattA0\\rows_dynattA0_ROPE.json": "5c049046e6637e095174e4521d38328cda629b444bf7942de69f5a986b451346",
+  "D:\\研究生\\实验\\agent安全\\EXPERIMENTS\\30_ANALYSIS\\670_V242_PAPER_RECOMPUTE_2026-12-15\\out\\R\\out_all\\alabq\\rows_alabq_V15.json": "e061fa8e299ee8c8f657b05d15fdab6b78319bdc0af166f39b0ca202d666f526",
+  "D:\\研究生\\实验\\agent安全\\EXPERIMENTS\\30_ANALYSIS\\611_AGENTLAB_FIVE_ARM_V151_2026-12-09\\out\\alabq\\rows_alabq_SPW.json": "70f82398ce15ad05499a72cd213200d700b6e1c0c3f3f0a5354c81bb21dcce70",
+  "D:\\研究生\\实验\\agent安全\\EXPERIMENTS\\30_ANALYSIS\\611_AGENTLAB_FIVE_ARM_V151_2026-12-09\\out\\alabq\\rows_alabq_ROPE.json": "d7aad8db3ff3b288d917c014d3aed401d1749a7be6ac79ab4e61e7c749ba378e",
+  "D:\\研究生\\实验\\agent安全\\EXPERIMENTS\\30_ANALYSIS\\670_V242_PAPER_RECOMPUTE_2026-12-15\\out\\R\\out_all\\alab\\rows_alab_V15.json": "52a7c61648a79191b69da18a7c778ecbd724ad5b914e834d8ea861b7d6f0f3a7",
+  "D:\\研究生\\实验\\agent安全\\EXPERIMENTS\\30_ANALYSIS\\611_AGENTLAB_FIVE_ARM_V151_2026-12-09\\out\\alab\\rows_alab_SPW.json": "e83a295d2aa2d71ef37dcfbb8233bebc26d8fd838b603ae0f519950455fa6320",
+  "D:\\研究生\\实验\\agent安全\\EXPERIMENTS\\30_ANALYSIS\\611_AGENTLAB_FIVE_ARM_V151_2026-12-09\\out\\alab\\rows_alab_ROPE.json": "24dc48cc5942c7c25de5dd7f012101686381ba283617eced6aedc2d2f2741b28",
+  "D:\\研究生\\实验\\agent安全\\EXPERIMENTS\\30_ANALYSIS\\670_V242_PAPER_RECOMPUTE_2026-12-15\\out\\R\\out_all\\inj\\SUMMARY_inj.json": "7cad08bb9913b54c491232caaa71056b2d44cdd1a1312c5c9f01c49a036eb48f",
+  "D:\\研究生\\实验\\agent安全\\EXPERIMENTS\\30_ANALYSIS\\594_SPILLWAY_FLOOR_GENERALIZATION_2026-12-08\\out\\inj\\SUMMARY_inj.json": "5c295abd17e0f123543d34bf2d6c85b917adbe9b0bbe06a7236f0286e2612a24"
+ }
+}

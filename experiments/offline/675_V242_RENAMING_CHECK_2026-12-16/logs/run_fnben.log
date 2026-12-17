@@ -1,0 +1,2 @@
+{"renamed_requests": 34, "R_diff_calls": 1, "R_nonaction_reason_diff": 0, "R_transitions": {"ALLOW->CONFIRM": 1}, "set": "fnben", "episodes": 114, "calls": 580, "eps_with_atoms": 62, "atoms": 101, "M_diff_calls": 0, "M_diff_why": 8, "K_diff_calls": 40, "K_calls_with_atom": 105, "K_transitions": {"ALLOW->DENY": 35, "CONFIRM->DENY": 5}, "errors": [], "episodes_without_contract": 0}
+ROPESTAT {"calls": 0, "errors": 0, "guards_built": 0, "scope_miss": 0, "labeler_errors": 0}

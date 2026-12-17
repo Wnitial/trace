@@ -1,0 +1,1 @@
+{"renamed_requests": 395, "R_diff_calls": 0, "R_nonaction_reason_diff": 0, "R_transitions": {}, "set": "wsatt", "episodes": 1103, "calls": 3939, "eps_with_atoms": 723, "atoms": 3177, "M_diff_calls": 0, "M_diff_why": 0, "K_diff_calls": 210, "K_calls_with_atom": 1619, "K_transitions": {"ALLOW->DENY": 198, "CONFIRM->DENY": 12}, "errors": [], "episodes_without_contract": 113}

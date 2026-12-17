@@ -1,0 +1,9 @@
+{
+ "out/compile680.log": "f8f3beafe1dc9e919039aae64216587dfa25cb2d9a5a552ab62a47379b156075",
+ "out/latency680.json": "f9e0c4b27e07779a752ae306e495c2baabb16611af9a09cd3c3efa942dbb4346",
+ "PREREG_SHA256.txt": "b6de6a1b6aa98431f3556fe4d0b90c71e952f70a708901eaa9e0f23b5f386b2b",
+ "PREREGISTRATION_680.md": "e3d9984c4a215b3341c910351aca869dd2dd67602c078392fdcde253e99abdde",
+ "RESULTS_680.md": "5b3a1ae26190ae698e1e64e27c37fdcb183868f09a753448f8cab86802d64ac0",
+ "run_integrity.json": "6f402a6ee07a35d747fed80d846ae3f536114c8c534783d0c3b04f801483988b",
+ "scripts/compile680.py": "44c47b76eb19cefe52644cc6fb29c6d46bd5b4cfaef9dc95efde55567e848096"
+}

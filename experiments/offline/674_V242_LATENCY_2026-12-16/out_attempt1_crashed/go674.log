@@ -1,0 +1,13 @@
+[before] frozen + weights check: OK
+1 fnben {'median': 0.235699990298599, 'p99': 4.0152000146918, 'n': 580}
+1 wsben {'median': 0.014399993233382702, 'p99': 6.4910000073723495, 'n': 241}
+1 fnatt {'median': 0.2872000040952116, 'p99': 6.9666999916080385, 'n': 4771}
+1 wsatt {'median': 0.021400017431005836, 'p99': 13.652200024807826, 'n': 3939}
+Traceback (most recent call last):
+  File "D:\研究生\实验\agent安全\EXPERIMENTS\30_ANALYSIS\674_V242_LATENCY_2026-12-16\scripts\go674.py", line 21, in <module>
+    R[name].append({"median": g("median"), "p99": g("p99"), "n": int(re.search(r'"decide_n": (\d+)', t).group(1))}); print(k, name, R[name][-1], flush=True)
+                                                  ~^^^^^^^
+  File "D:\研究生\实验\agent安全\EXPERIMENTS\30_ANALYSIS\674_V242_LATENCY_2026-12-16\scripts\go674.py", line 20, in <lambda>
+    g = lambda f: float(re.search(r'"decide_ms_%s": ([0-9.e-]+)' % f, t).group(1))
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'group'

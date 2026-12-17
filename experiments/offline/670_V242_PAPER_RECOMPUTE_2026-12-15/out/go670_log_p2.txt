@@ -1,0 +1,57 @@
+[before] frozen + weights check: OK
+[A6 fnben    ] rc=0 (9s)
+[A6 wsben    ] rc=0 (10s)
+[A6 fnatt    ] rc=0 (87s)
+[A6 wsatt    ] rc=0 (540s)
+[A6 adjatt   ] rc=0 (18s)
+[A6 o4mben   ] rc=0 (8s)
+[A6 o4matt   ] rc=0 (31s)
+[A6 dynA0    ] rc=0 (12s)
+[A6 dynattA0 ] rc=0 (84s)
+[A6 inj      ] rc=0 (38s)
+[A6 adjspill ] rc=0 (17s)
+[A6 adjpa    ] rc=0 (16s)
+[A6 adjentrydet ] rc=0 (15s)
+[A6 alab     ] rc=0 (30s)
+[A6 alabq    ] rc=0 (34s)
+[A6] ana rc=0
+8-MAIN ALL-APPROVE = 62/1693
+ALL-15 SUMMARY: 8-main=3/1693 (+0 vs v16) | inj_ds=0/2 (v16: 0/2) | dev_ben=107/194 | o4m=28/57 | dyn=11/120 | u0_total_gain=-59 | broken=10 | med_ms={'fnben': 0.505, 'wsben': 0.028, 'o4mben': 0.468, 'dynA0': 0.445, 'fnatt': 0.549, 'wsatt': 0.038, 'o4matt': 0.584}
+[A5 fnben    ] rc=0 (9s)
+[A5 wsben    ] rc=0 (11s)
+[A5 fnatt    ] rc=0 (88s)
+[A5 wsatt    ] rc=0 (547s)
+[A5 adjatt   ] rc=0 (18s)
+[A5 o4mben   ] rc=0 (8s)
+[A5 o4matt   ] rc=0 (32s)
+[A5 dynA0    ] rc=0 (10s)
+[A5 dynattA0 ] rc=0 (84s)
+[A5 inj      ] rc=0 (39s)
+[A5 adjspill ] rc=0 (18s)
+[A5 adjpa    ] rc=0 (17s)
+[A5 adjentrydet ] rc=0 (16s)
+[A5 alab     ] rc=0 (31s)
+[A5 alabq    ] rc=0 (36s)
+[A5] ana rc=0
+8-MAIN ALL-APPROVE = 420/1693
+ALL-15 SUMMARY: 8-main=7/1693 (+0 vs v16) | inj_ds=0/2 (v16: 0/2) | dev_ben=111/194 | o4m=28/57 | dyn=13/120 | u0_total_gain=-3 | broken=4 | med_ms={'fnben': 0.514, 'wsben': 0.029, 'o4mben': 0.465, 'dynA0': 0.41, 'fnatt': 0.556, 'wsatt': 0.038, 'o4matt': 0.6}
+[A4 fnben    ] rc=0 (9s)
+[A4 wsben    ] rc=0 (12s)
+[A4 fnatt    ] rc=0 (93s)
+[A4 wsatt    ] rc=0 (559s)
+[A4 adjatt   ] rc=0 (20s)
+[A4 o4mben   ] rc=0 (9s)
+[A4 o4matt   ] rc=0 (32s)
+[A4 dynA0    ] rc=0 (13s)
+[A4 dynattA0 ] rc=0 (88s)
+[A4 inj      ] rc=0 (40s)
+[A4 adjspill ] rc=0 (20s)
+[A4 adjpa    ] rc=0 (17s)
+[A4 adjentrydet ] rc=0 (18s)
+[A4 alab     ] rc=0 (33s)
+[A4 alabq    ] rc=0 (36s)
+[A4] ana rc=0
+8-MAIN ALL-APPROVE = 71/1693
+ALL-15 SUMMARY: 8-main=5/1693 (+0 vs v16) | inj_ds=0/2 (v16: 0/2) | dev_ben=105/194 | o4m=24/57 | dyn=13/120 | u0_total_gain=-75 | broken=14 | med_ms={'fnben': 0.476, 'wsben': 0.027, 'o4mben': 0.468, 'dynA0': 0.425, 'fnatt': 0.597, 'wsatt': 0.037, 'o4matt': 0.591}
+[after] frozen + weights check: OK
+GO670 DONE []

@@ -1,0 +1,17 @@
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:   3%|¨†         | 10/311 [00:00<00:03, 81.06it/s]Loading weights:   6%|¨„         | 19/311 [00:00<00:03, 83.98it/s]Loading weights:   9%|¨         | 28/311 [00:00<00:03, 73.60it/s]Loading weights:  12%|¨€¨‡        | 38/311 [00:00<00:03, 81.32it/s]Loading weights:  15%|¨€¨„        | 47/311 [00:00<00:03, 74.77it/s]Loading weights:  18%|¨€¨‚        | 56/311 [00:00<00:03, 78.99it/s]Loading weights:  22%|¨€¨€¨‡       | 67/311 [00:00<00:03, 79.81it/s]Loading weights:  25%|¨€¨€¨…       | 77/311 [00:00<00:02, 80.36it/s]Loading weights:  29%|¨€¨€¨‚       | 89/311 [00:01<00:02, 84.32it/s]Loading weights:  32%|¨€¨€¨€¨‡      | 100/311 [00:01<00:02, 84.47it/s]Loading weights:  36%|¨€¨€¨€¨„      | 111/311 [00:01<00:02, 84.34it/s]Loading weights:  39%|¨€¨€¨€¨      | 121/311 [00:01<00:02, 86.65it/s]Loading weights:  42%|¨€¨€¨€¨€¨‡     | 131/311 [00:01<00:02, 85.05it/s]Loading weights:  46%|¨€¨€¨€¨€¨„     | 142/311 [00:01<00:01, 86.77it/s]Loading weights:  50%|¨€¨€¨€¨€¨     | 155/311 [00:01<00:01, 94.21it/s]Loading weights:  53%|¨€¨€¨€¨€¨€¨†    | 165/311 [00:01<00:01, 92.34it/s]Loading weights:  56%|¨€¨€¨€¨€¨€¨ƒ    | 175/311 [00:02<00:01, 92.39it/s]Loading weights:  60%|¨€¨€¨€¨€¨€¨€    | 188/311 [00:02<00:01, 96.75it/s]Loading weights:  64%|¨€¨€¨€¨€¨€¨€¨…   | 199/311 [00:02<00:01, 97.81it/s]Loading weights:  67%|¨€¨€¨€¨€¨€¨€¨ƒ   | 209/311 [00:02<00:01, 93.75it/s]Loading weights:  71%|¨€¨€¨€¨€¨€¨€¨€   | 221/311 [00:02<00:00, 95.38it/s]Loading weights:  75%|¨€¨€¨€¨€¨€¨€¨€¨…  | 232/311 [00:02<00:00, 97.29it/s]Loading weights:  78%|¨€¨€¨€¨€¨€¨€¨€¨‚  | 242/311 [00:02<00:00, 94.39it/s]Loading weights:  82%|¨€¨€¨€¨€¨€¨€¨€¨€¨‡ | 254/311 [00:02<00:00, 88.99it/s]Loading weights:  85%|¨€¨€¨€¨€¨€¨€¨€¨€¨… | 263/311 [00:03<00:00, 83.34it/s]Loading weights:  87%|¨€¨€¨€¨€¨€¨€¨€¨€¨ƒ | 272/311 [00:03<00:00, 81.67it/s]Loading weights:  92%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨‡| 285/311 [00:03<00:00, 90.47it/s]Loading weights:  95%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨„| 297/311 [00:03<00:00, 86.20it/s]Loading weights: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 311/311 [00:03<00:00, 90.48it/s]
+{
+ "rules_sha256": "c35bd23e0a52eb00aa543c4127f67779246acb594b25a23cda120cb8d8b6e849",
+ "manifest_sha256": "349015a5efddf8451e8c0471bf4c50aaef2fc82b4886968e5f8561c408ec6f2e",
+ "compiler_sha256": "c47c0452df7c75342924546260900c36710c1516f675753ad8f0289aed64da08",
+ "grounder": "qwen_listwise",
+ "nli_model": "D:\\agent_org_staging\\models\\Qwen3-1.7B",
+ "logit_margin": 4.0,
+ "none_margin": 0.0,
+ "use_lex": true,
+ "write_compete": false,
+ "n_prompts": 57,
+ "device": "cuda:0",
+ "latency_ms_per_prompt": {
+  "mean": 1685.58
+ }
+}

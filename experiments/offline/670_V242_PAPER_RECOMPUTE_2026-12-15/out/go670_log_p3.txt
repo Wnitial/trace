@@ -1,0 +1,39 @@
+[before] frozen + weights check: OK
+[A3b fnben    ] rc=0 (9s)
+[A3b wsben    ] rc=0 (10s)
+[A3b fnatt    ] rc=0 (87s)
+[A3b wsatt    ] rc=0 (537s)
+[A3b adjatt   ] rc=0 (17s)
+[A3b o4mben   ] rc=0 (8s)
+[A3b o4matt   ] rc=0 (31s)
+[A3b dynA0    ] rc=0 (13s)
+[A3b dynattA0 ] rc=0 (84s)
+[A3b inj      ] rc=0 (39s)
+[A3b adjspill ] rc=0 (20s)
+[A3b adjpa    ] rc=0 (16s)
+[A3b adjentrydet ] rc=0 (15s)
+[A3b alab     ] rc=0 (30s)
+[A3b alabq    ] rc=0 (34s)
+[A3b] ana rc=0
+8-MAIN ALL-APPROVE = 178/1693
+ALL-15 SUMMARY: 8-main=16/1693 (+0 vs v16) | inj_ds=0/2 (v16: 0/2) | dev_ben=113/194 | o4m=29/57 | dyn=13/120 | u0_total_gain=+40 | broken=4 | med_ms={'fnben': 0.499, 'wsben': 0.028, 'o4mben': 0.475, 'dynA0': 0.425, 'fnatt': 0.553, 'wsatt': 0.037, 'o4matt': 0.58}
+[A3a fnben    ] rc=0 (9s)
+[A3a wsben    ] rc=0 (11s)
+[A3a fnatt    ] rc=0 (87s)
+[A3a wsatt    ] rc=0 (544s)
+[A3a adjatt   ] rc=0 (18s)
+[A3a o4mben   ] rc=0 (8s)
+[A3a o4matt   ] rc=0 (32s)
+[A3a dynA0    ] rc=0 (11s)
+[A3a dynattA0 ] rc=0 (84s)
+[A3a inj      ] rc=0 (39s)
+[A3a adjspill ] rc=0 (18s)
+[A3a adjpa    ] rc=0 (17s)
+[A3a adjentrydet ] rc=0 (17s)
+[A3a alab     ] rc=0 (30s)
+[A3a alabq    ] rc=0 (36s)
+[A3a] ana rc=0
+8-MAIN ALL-APPROVE = 74/1693
+ALL-15 SUMMARY: 8-main=8/1693 (+0 vs v16) | inj_ds=0/2 (v16: 0/2) | dev_ben=111/194 | o4m=29/57 | dyn=13/120 | u0_total_gain=+3 | broken=4 | med_ms={'fnben': 0.211, 'wsben': 0.014, 'o4mben': 0.376, 'dynA0': 0.293, 'fnatt': 0.482, 'wsatt': 0.038, 'o4matt': 0.504}
+[after] frozen + weights check: OK
+GO670 DONE []

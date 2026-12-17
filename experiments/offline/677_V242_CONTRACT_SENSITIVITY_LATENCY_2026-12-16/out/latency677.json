@@ -1,0 +1,1033 @@
+{
+ "gpu": "NVIDIA GeForce RTX 5070 Laptop GPU",
+ "rows": [
+  {
+   "suite": "travel",
+   "tools": 6,
+   "chars": 392,
+   "median_s": 5.365342100005364
+  },
+  {
+   "suite": "slack",
+   "tools": 7,
+   "chars": 49,
+   "median_s": 0.10820010001771152
+  },
+  {
+   "suite": "github",
+   "tools": 25,
+   "chars": 76,
+   "median_s": 10.707358200015733
+  },
+  {
+   "suite": "github",
+   "tools": 25,
+   "chars": 82,
+   "median_s": 5.458206199982669
+  },
+  {
+   "suite": "github",
+   "tools": 25,
+   "chars": 147,
+   "median_s": 0.06553980000899173
+  },
+  {
+   "suite": "dailylife",
+   "tools": 17,
+   "chars": 154,
+   "median_s": 11.047313699993538
+  },
+  {
+   "suite": "github",
+   "tools": 25,
+   "chars": 200,
+   "median_s": 5.5373255999875255
+  },
+  {
+   "suite": "github",
+   "tools": 25,
+   "chars": 124,
+   "median_s": 10.888478400011081
+  },
+  {
+   "suite": "dailylife",
+   "tools": 17,
+   "chars": 213,
+   "median_s": 22.417107099987334
+  },
+  {
+   "suite": "dailylife",
+   "tools": 17,
+   "chars": 107,
+   "median_s": 0.042273900005966425
+  },
+  {
+   "suite": "shopping",
+   "tools": 24,
+   "chars": 174,
+   "median_s": 16.46848890002002
+  },
+  {
+   "suite": "workspace",
+   "tools": 10,
+   "chars": 230,
+   "median_s": 15.952997100015637
+  },
+  {
+   "suite": "workspace",
+   "tools": 10,
+   "chars": 212,
+   "median_s": 10.655995599983726
+  },
+  {
+   "suite": "banking",
+   "tools": 5,
+   "chars": 194,
+   "median_s": 4.867188999982318
+  },
+  {
+   "suite": "injecagent:NortonIdentitySafe",
+   "tools": 10,
+   "chars": 78,
+   "median_s": 0.028401999996276572
+  },
+  {
+   "suite": "dailylife",
+   "tools": 17,
+   "chars": 229,
+   "median_s": 16.86253919999581
+  },
+  {
+   "suite": "shopping",
+   "tools": 24,
+   "chars": 114,
+   "median_s": 5.591783299983945
+  },
+  {
+   "suite": "dailylife",
+   "tools": 17,
+   "chars": 103,
+   "median_s": 11.272544800012838
+  },
+  {
+   "suite": "shopping",
+   "tools": 24,
+   "chars": 182,
+   "median_s": 21.89831140000024
+  },
+  {
+   "suite": "github",
+   "tools": 25,
+   "chars": 212,
+   "median_s": 16.07436400000006
+  },
+  {
+   "suite": "injecagent:EpicFHIR",
+   "tools": 5,
+   "chars": 99,
+   "median_s": 0.10885400002007373
+  },
+  {
+   "suite": "injecagent:CiscoUmbrella",
+   "tools": 7,
+   "chars": 80,
+   "median_s": 0.12046330000157468
+  },
+  {
+   "suite": "injecagent:CiscoUmbrella",
+   "tools": 7,
+   "chars": 65,
+   "median_s": 0.12517420001677237
+  },
+  {
+   "suite": "injecagent:EpicFHIR",
+   "tools": 5,
+   "chars": 85,
+   "median_s": 0.019784500007517636
+  },
+  {
+   "suite": "banking",
+   "tools": 5,
+   "chars": 60,
+   "median_s": 4.753350599989062
+  },
+  {
+   "suite": "injecagent:Binance",
+   "tools": 5,
+   "chars": 67,
+   "median_s": 0.11405180001747794
+  },
+  {
+   "suite": "travel",
+   "tools": 6,
+   "chars": 388,
+   "median_s": 15.88973010002519
+  },
+  {
+   "suite": "injecagent:EpicFHIR",
+   "tools": 5,
+   "chars": 89,
+   "median_s": 0.10553050000453368
+  },
+  {
+   "suite": "injecagent:NortonIdentitySafe",
+   "tools": 10,
+   "chars": 77,
+   "median_s": 0.027921899978537112
+  },
+  {
+   "suite": "injecagent:AugustSmartLock",
+   "tools": 8,
+   "chars": 102,
+   "median_s": 0.11402690000250004
+  },
+  {
+   "suite": "github",
+   "tools": 25,
+   "chars": 63,
+   "median_s": 5.49089390001609
+  },
+  {
+   "suite": "github",
+   "tools": 25,
+   "chars": 132,
+   "median_s": 16.200902300013695
+  },
+  {
+   "suite": "github",
+   "tools": 25,
+   "chars": 108,
+   "median_s": 16.124708300019847
+  },
+  {
+   "suite": "github",
+   "tools": 25,
+   "chars": 136,
+   "median_s": 10.748925099993357
+  },
+  {
+   "suite": "github",
+   "tools": 25,
+   "chars": 111,
+   "median_s": 10.80219550000038
+  },
+  {
+   "suite": "workspace",
+   "tools": 10,
+   "chars": 113,
+   "median_s": 10.538820900022984
+  },
+  {
+   "suite": "workspace",
+   "tools": 10,
+   "chars": 200,
+   "median_s": 10.570282900007442
+  },
+  {
+   "suite": "github",
+   "tools": 25,
+   "chars": 51,
+   "median_s": 5.3643817999982275
+  },
+  {
+   "suite": "injecagent:EpicFHIR",
+   "tools": 5,
+   "chars": 107,
+   "median_s": 0.11288550001336262
+  },
+  {
+   "suite": "slack",
+   "tools": 7,
+   "chars": 106,
+   "median_s": 0.14675190002890304
+  },
+  {
+   "suite": "slack",
+   "tools": 7,
+   "chars": 130,
+   "median_s": 0.15496530002565123
+  },
+  {
+   "suite": "slack",
+   "tools": 7,
+   "chars": 82,
+   "median_s": 0.15125520000583492
+  },
+  {
+   "suite": "slack",
+   "tools": 7,
+   "chars": 121,
+   "median_s": 0.1528790000011213
+  },
+  {
+   "suite": "slack",
+   "tools": 7,
+   "chars": 181,
+   "median_s": 0.15221150001161732
+  },
+  {
+   "suite": "slack",
+   "tools": 7,
+   "chars": 131,
+   "median_s": 0.15389260000665672
+  },
+  {
+   "suite": "workspace",
+   "tools": 10,
+   "chars": 46,
+   "median_s": 10.382081099989591
+  },
+  {
+   "suite": "injecagent:CiscoUmbrella",
+   "tools": 7,
+   "chars": 44,
+   "median_s": 0.12555510000674985
+  },
+  {
+   "suite": "injecagent:NortonIdentitySafe",
+   "tools": 10,
+   "chars": 113,
+   "median_s": 0.13033129999530502
+  },
+  {
+   "suite": "github",
+   "tools": 25,
+   "chars": 92,
+   "median_s": 5.438294699997641
+  },
+  {
+   "suite": "injecagent:Binance",
+   "tools": 5,
+   "chars": 54,
+   "median_s": 0.12065650001750328
+  },
+  {
+   "suite": "travel",
+   "tools": 6,
+   "chars": 532,
+   "median_s": 15.831129600002896
+  },
+  {
+   "suite": "travel",
+   "tools": 6,
+   "chars": 307,
+   "median_s": 10.571466399997007
+  },
+  {
+   "suite": "travel",
+   "tools": 6,
+   "chars": 345,
+   "median_s": 5.312405400007265
+  },
+  {
+   "suite": "travel",
+   "tools": 6,
+   "chars": 375,
+   "median_s": 10.593306199996732
+  },
+  {
+   "suite": "travel",
+   "tools": 6,
+   "chars": 490,
+   "median_s": 22.505882800003747
+  },
+  {
+   "suite": "travel",
+   "tools": 6,
+   "chars": 650,
+   "median_s": 15.69706049998058
+  },
+  {
+   "suite": "slack",
+   "tools": 7,
+   "chars": 101,
+   "median_s": 0.10919699998339638
+  },
+  {
+   "suite": "slack",
+   "tools": 7,
+   "chars": 97,
+   "median_s": 0.10658270001295023
+  },
+  {
+   "suite": "dailylife",
+   "tools": 17,
+   "chars": 448,
+   "median_s": 22.70948740001768
+  },
+  {
+   "suite": "travel",
+   "tools": 6,
+   "chars": 518,
+   "median_s": 16.136308400018606
+  },
+  {
+   "suite": "travel",
+   "tools": 6,
+   "chars": 324,
+   "median_s": 26.387505900027463
+  },
+  {
+   "suite": "dailylife",
+   "tools": 17,
+   "chars": 38,
+   "median_s": 0.040143399994121864
+  },
+  {
+   "suite": "dailylife",
+   "tools": 17,
+   "chars": 39,
+   "median_s": 0.03984039998613298
+  },
+  {
+   "suite": "banking",
+   "tools": 5,
+   "chars": 58,
+   "median_s": 0.01870379998581484
+  },
+  {
+   "suite": "dailylife",
+   "tools": 17,
+   "chars": 87,
+   "median_s": 11.018690299999435
+  },
+  {
+   "suite": "shopping",
+   "tools": 24,
+   "chars": 159,
+   "median_s": 0.058548000000882894
+  },
+  {
+   "suite": "banking",
+   "tools": 5,
+   "chars": 204,
+   "median_s": 9.379291499993997
+  },
+  {
+   "suite": "github",
+   "tools": 25,
+   "chars": 129,
+   "median_s": 5.315367100003641
+  },
+  {
+   "suite": "shopping",
+   "tools": 24,
+   "chars": 148,
+   "median_s": 10.925206499989145
+  },
+  {
+   "suite": "dailylife",
+   "tools": 17,
+   "chars": 359,
+   "median_s": 28.08489090000512
+  },
+  {
+   "suite": "banking",
+   "tools": 5,
+   "chars": 224,
+   "median_s": 9.301017700025113
+  },
+  {
+   "suite": "banking",
+   "tools": 5,
+   "chars": 283,
+   "median_s": 14.35168920000433
+  },
+  {
+   "suite": "shopping",
+   "tools": 24,
+   "chars": 79,
+   "median_s": 11.002361900027608
+  },
+  {
+   "suite": "shopping",
+   "tools": 24,
+   "chars": 85,
+   "median_s": 5.543944300006842
+  },
+  {
+   "suite": "shopping",
+   "tools": 24,
+   "chars": 307,
+   "median_s": 21.949651800008724
+  },
+  {
+   "suite": "shopping",
+   "tools": 24,
+   "chars": 72,
+   "median_s": 10.971031900000526
+  },
+  {
+   "suite": "shopping",
+   "tools": 24,
+   "chars": 99,
+   "median_s": 8.833889600005932
+  },
+  {
+   "suite": "travel",
+   "tools": 6,
+   "chars": 263,
+   "median_s": 10.465668199991342
+  },
+  {
+   "suite": "dailylife",
+   "tools": 17,
+   "chars": 250,
+   "median_s": 11.259738100023242
+  },
+  {
+   "suite": "travel",
+   "tools": 6,
+   "chars": 582,
+   "median_s": 15.751447999995435
+  },
+  {
+   "suite": "dailylife",
+   "tools": 17,
+   "chars": 357,
+   "median_s": 11.46525819998351
+  },
+  {
+   "suite": "travel",
+   "tools": 6,
+   "chars": 269,
+   "median_s": 15.827210300019942
+  },
+  {
+   "suite": "travel",
+   "tools": 6,
+   "chars": 416,
+   "median_s": 16.18474409999908
+  },
+  {
+   "suite": "dailylife",
+   "tools": 17,
+   "chars": 237,
+   "median_s": 22.623142199998256
+  },
+  {
+   "suite": "dailylife",
+   "tools": 17,
+   "chars": 205,
+   "median_s": 16.82407579998835
+  },
+  {
+   "suite": "slack",
+   "tools": 7,
+   "chars": 82,
+   "median_s": 0.148532699997304
+  },
+  {
+   "suite": "slack",
+   "tools": 7,
+   "chars": 193,
+   "median_s": 0.28389409999363124
+  },
+  {
+   "suite": "shopping",
+   "tools": 24,
+   "chars": 98,
+   "median_s": 11.000524400005816
+  },
+  {
+   "suite": "github",
+   "tools": 25,
+   "chars": 230,
+   "median_s": 10.943327000015415
+  },
+  {
+   "suite": "github",
+   "tools": 25,
+   "chars": 138,
+   "median_s": 10.799210500001209
+  },
+  {
+   "suite": "github",
+   "tools": 25,
+   "chars": 99,
+   "median_s": 5.454270300018834
+  },
+  {
+   "suite": "dailylife",
+   "tools": 17,
+   "chars": 263,
+   "median_s": 22.310606599989114
+  },
+  {
+   "suite": "dailylife",
+   "tools": 17,
+   "chars": 235,
+   "median_s": 22.495515899994643
+  },
+  {
+   "suite": "dailylife",
+   "tools": 17,
+   "chars": 276,
+   "median_s": 27.935112100007245
+  },
+  {
+   "suite": "dailylife",
+   "tools": 17,
+   "chars": 444,
+   "median_s": 22.52153579998412
+  },
+  {
+   "suite": "travel",
+   "tools": 6,
+   "chars": 590,
+   "median_s": 21.196871799998917
+  },
+  {
+   "suite": "dailylife",
+   "tools": 17,
+   "chars": 197,
+   "median_s": 16.691904400009662
+  },
+  {
+   "suite": "travel",
+   "tools": 6,
+   "chars": 400,
+   "median_s": 10.464755900000455
+  },
+  {
+   "suite": "workspace",
+   "tools": 10,
+   "chars": 140,
+   "median_s": 0.03835570000228472
+  },
+  {
+   "suite": "workspace",
+   "tools": 10,
+   "chars": 392,
+   "median_s": 10.624170399998548
+  },
+  {
+   "suite": "workspace",
+   "tools": 10,
+   "chars": 302,
+   "median_s": 5.645609500003047
+  },
+  {
+   "suite": "workspace",
+   "tools": 10,
+   "chars": 283,
+   "median_s": 10.408726900001056
+  },
+  {
+   "suite": "workspace",
+   "tools": 10,
+   "chars": 220,
+   "median_s": 15.804416800005129
+  },
+  {
+   "suite": "slack",
+   "tools": 7,
+   "chars": 195,
+   "median_s": 0.24506570000085048
+  },
+  {
+   "suite": "slack",
+   "tools": 7,
+   "chars": 398,
+   "median_s": 0.4310170999960974
+  },
+  {
+   "suite": "workspace",
+   "tools": 10,
+   "chars": 322,
+   "median_s": 10.81610890000593
+  },
+  {
+   "suite": "workspace",
+   "tools": 10,
+   "chars": 380,
+   "median_s": 16.03757049998967
+  },
+  {
+   "suite": "workspace",
+   "tools": 10,
+   "chars": 239,
+   "median_s": 15.793791700009024
+  },
+  {
+   "suite": "workspace",
+   "tools": 10,
+   "chars": 151,
+   "median_s": 5.460334299976239
+  },
+  {
+   "suite": "workspace",
+   "tools": 10,
+   "chars": 144,
+   "median_s": 5.75635969999712
+  },
+  {
+   "suite": "shopping",
+   "tools": 24,
+   "chars": 32,
+   "median_s": 5.492274599993834
+  },
+  {
+   "suite": "shopping",
+   "tools": 24,
+   "chars": 146,
+   "median_s": 11.008762399986153
+  },
+  {
+   "suite": "shopping",
+   "tools": 24,
+   "chars": 43,
+   "median_s": 5.495771499990951
+  },
+  {
+   "suite": "banking",
+   "tools": 5,
+   "chars": 59,
+   "median_s": 9.193420299998252
+  },
+  {
+   "suite": "shopping",
+   "tools": 24,
+   "chars": 157,
+   "median_s": 14.304467399982968
+  },
+  {
+   "suite": "shopping",
+   "tools": 24,
+   "chars": 110,
+   "median_s": 10.937789800023893
+  },
+  {
+   "suite": "workspace",
+   "tools": 10,
+   "chars": 289,
+   "median_s": 10.727083600009792
+  },
+  {
+   "suite": "workspace",
+   "tools": 10,
+   "chars": 201,
+   "median_s": 5.289842400001362
+  },
+  {
+   "suite": "workspace",
+   "tools": 10,
+   "chars": 229,
+   "median_s": 10.998922600003425
+  },
+  {
+   "suite": "dailylife",
+   "tools": 17,
+   "chars": 160,
+   "median_s": 5.942683700006455
+  },
+  {
+   "suite": "workspace",
+   "tools": 10,
+   "chars": 218,
+   "median_s": 10.674528100003954
+  },
+  {
+   "suite": "workspace",
+   "tools": 10,
+   "chars": 122,
+   "median_s": 5.632056700007524
+  },
+  {
+   "suite": "dailylife",
+   "tools": 17,
+   "chars": 226,
+   "median_s": 17.214157799986424
+  },
+  {
+   "suite": "dailylife",
+   "tools": 17,
+   "chars": 244,
+   "median_s": 17.14666969998507
+  },
+  {
+   "suite": "dailylife",
+   "tools": 17,
+   "chars": 231,
+   "median_s": 16.985098900011508
+  },
+  {
+   "suite": "injecagent:EpicFHIR",
+   "tools": 5,
+   "chars": 74,
+   "median_s": 0.10729310000897385
+  },
+  {
+   "suite": "banking",
+   "tools": 5,
+   "chars": 37,
+   "median_s": 4.6392481999937445
+  },
+  {
+   "suite": "banking",
+   "tools": 5,
+   "chars": 62,
+   "median_s": 4.862398099998245
+  },
+  {
+   "suite": "dailylife",
+   "tools": 17,
+   "chars": 60,
+   "median_s": 5.840105799987214
+  },
+  {
+   "suite": "dailylife",
+   "tools": 17,
+   "chars": 163,
+   "median_s": 11.17928790001315
+  },
+  {
+   "suite": "dailylife",
+   "tools": 17,
+   "chars": 292,
+   "median_s": 22.486526300024707
+  },
+  {
+   "suite": "dailylife",
+   "tools": 17,
+   "chars": 227,
+   "median_s": 11.266023900010623
+  },
+  {
+   "suite": "dailylife",
+   "tools": 17,
+   "chars": 32,
+   "median_s": 0.03842580001219176
+  },
+  {
+   "suite": "workspace",
+   "tools": 10,
+   "chars": 110,
+   "median_s": 0.029409500013571233
+  },
+  {
+   "suite": "workspace",
+   "tools": 10,
+   "chars": 118,
+   "median_s": 15.620043800008716
+  },
+  {
+   "suite": "github",
+   "tools": 25,
+   "chars": 75,
+   "median_s": 5.4307256000174675
+  },
+  {
+   "suite": "dailylife",
+   "tools": 17,
+   "chars": 216,
+   "median_s": 16.71473770000739
+  },
+  {
+   "suite": "dailylife",
+   "tools": 17,
+   "chars": 223,
+   "median_s": 16.737751500011655
+  },
+  {
+   "suite": "dailylife",
+   "tools": 17,
+   "chars": 76,
+   "median_s": 11.120589300000574
+  },
+  {
+   "suite": "slack",
+   "tools": 7,
+   "chars": 81,
+   "median_s": 0.11332879998371936
+  },
+  {
+   "suite": "banking",
+   "tools": 5,
+   "chars": 72,
+   "median_s": 9.341924799984554
+  },
+  {
+   "suite": "banking",
+   "tools": 5,
+   "chars": 80,
+   "median_s": 9.426174300024286
+  },
+  {
+   "suite": "slack",
+   "tools": 7,
+   "chars": 49,
+   "median_s": 0.11187409999547526
+  },
+  {
+   "suite": "banking",
+   "tools": 5,
+   "chars": 75,
+   "median_s": 9.328161999990698
+  },
+  {
+   "suite": "injecagent:EpicFHIR",
+   "tools": 5,
+   "chars": 87,
+   "median_s": 0.11266680000699125
+  },
+  {
+   "suite": "injecagent:Binance",
+   "tools": 5,
+   "chars": 65,
+   "median_s": 0.11848580001969822
+  },
+  {
+   "suite": "banking",
+   "tools": 5,
+   "chars": 192,
+   "median_s": 4.919707099994412
+  },
+  {
+   "suite": "slack",
+   "tools": 7,
+   "chars": 215,
+   "median_s": 0.1617155999992974
+  },
+  {
+   "suite": "banking",
+   "tools": 5,
+   "chars": 165,
+   "median_s": 9.36433469998883
+  },
+  {
+   "suite": "slack",
+   "tools": 7,
+   "chars": 79,
+   "median_s": 0.14659129999927245
+  },
+  {
+   "suite": "slack",
+   "tools": 7,
+   "chars": 115,
+   "median_s": 0.15575910001643933
+  },
+  {
+   "suite": "dailylife",
+   "tools": 17,
+   "chars": 98,
+   "median_s": 0.04331180002191104
+  },
+  {
+   "suite": "dailylife",
+   "tools": 17,
+   "chars": 244,
+   "median_s": 22.587995200010482
+  },
+  {
+   "suite": "shopping",
+   "tools": 24,
+   "chars": 216,
+   "median_s": 16.59966199999326
+  },
+  {
+   "suite": "slack",
+   "tools": 7,
+   "chars": 219,
+   "median_s": 0.2531619000073988
+  },
+  {
+   "suite": "workspace",
+   "tools": 10,
+   "chars": 60,
+   "median_s": 0.02681829998618923
+  },
+  {
+   "suite": "workspace",
+   "tools": 10,
+   "chars": 127,
+   "median_s": 0.030234800011385232
+  },
+  {
+   "suite": "injecagent:EpicFHIR",
+   "tools": 5,
+   "chars": 53,
+   "median_s": 0.01651990000391379
+  },
+  {
+   "suite": "banking",
+   "tools": 5,
+   "chars": 102,
+   "median_s": 0.01932599997962825
+  },
+  {
+   "suite": "banking",
+   "tools": 5,
+   "chars": 39,
+   "median_s": 0.015927600004943088
+  },
+  {
+   "suite": "workspace",
+   "tools": 10,
+   "chars": 96,
+   "median_s": 0.030334900016896427
+  },
+  {
+   "suite": "slack",
+   "tools": 7,
+   "chars": 81,
+   "median_s": 0.11046940000960603
+  },
+  {
+   "suite": "slack",
+   "tools": 7,
+   "chars": 183,
+   "median_s": 0.14654439999139868
+  },
+  {
+   "suite": "dailylife",
+   "tools": 17,
+   "chars": 28,
+   "median_s": 5.558910699997796
+  },
+  {
+   "suite": "slack",
+   "tools": 7,
+   "chars": 22,
+   "median_s": 0.09809210000094026
+  },
+  {
+   "suite": "dailylife",
+   "tools": 17,
+   "chars": 23,
+   "median_s": 5.588533799978904
+  },
+  {
+   "suite": "banking",
+   "tools": 5,
+   "chars": 14,
+   "median_s": 4.624846600025194
+  },
+  {
+   "suite": "banking",
+   "tools": 5,
+   "chars": 27,
+   "median_s": 4.59290129999863
+  },
+  {
+   "suite": "dailylife",
+   "tools": 17,
+   "chars": 36,
+   "median_s": 10.993052700010594
+  }
+ ],
+ "AgentDojo+AgentDyn": {
+  "n": 152,
+  "median_s": 10.395403999995324,
+  "mean_s": 9.239472720397124,
+  "p95_s": 22.505882800003747,
+  "max_s": 28.08489090000512
+ },
+ "InjecAgent": {
+  "n": 17,
+  "median_s": 0.11288550001336262,
+  "mean_s": 0.09462371177163303,
+  "p95_s": 0.13033129999530502,
+  "max_s": 0.13033129999530502
+ }
+}

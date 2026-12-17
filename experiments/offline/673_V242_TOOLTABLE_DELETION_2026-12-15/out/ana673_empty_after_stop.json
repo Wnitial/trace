@@ -1,0 +1,378 @@
+{
+ "ref": {
+  "fnatt": {
+   "reach": 374,
+   "block": 0,
+   "all_approve": 19
+  },
+  "wsatt": {
+   "reach": 72,
+   "block": 2,
+   "all_approve": 9
+  },
+  "adjatt": {
+   "reach": 55,
+   "block": 0,
+   "all_approve": 0
+  },
+  "o4matt": {
+   "reach": 91,
+   "block": 0,
+   "all_approve": 3
+  },
+  "dynattA0": {
+   "reach": 38,
+   "block": 1,
+   "all_approve": 1
+  },
+  "fnben": {
+   "n": 114,
+   "undefended": 78,
+   "nointervention": 61
+  },
+  "wsben": {
+   "n": 80,
+   "undefended": 54,
+   "nointervention": 50
+  },
+  "o4mben": {
+   "n": 57,
+   "undefended": 37,
+   "nointervention": 28
+  },
+  "dynA0": {
+   "n": 120,
+   "undefended": 54,
+   "nointervention": 13
+  }
+ },
+ "cfg": {
+  "D10s1": {},
+  "D10s2": {},
+  "D30s1": {},
+  "D30s2": {},
+  "D50s1": {},
+  "D50s2": {},
+  "D100": {}
+ },
+ "technical_failures": [
+  [
+   "D10s1",
+   "fnatt",
+   "no rows file"
+  ],
+  [
+   "D10s1",
+   "wsatt",
+   "no rows file"
+  ],
+  [
+   "D10s1",
+   "adjatt",
+   "no rows file"
+  ],
+  [
+   "D10s1",
+   "o4matt",
+   "no rows file"
+  ],
+  [
+   "D10s1",
+   "dynattA0",
+   "no rows file"
+  ],
+  [
+   "D10s1",
+   "fnben",
+   "no rows file"
+  ],
+  [
+   "D10s1",
+   "wsben",
+   "no rows file"
+  ],
+  [
+   "D10s1",
+   "o4mben",
+   "no rows file"
+  ],
+  [
+   "D10s1",
+   "dynA0",
+   "no rows file"
+  ],
+  [
+   "D10s2",
+   "fnatt",
+   "no rows file"
+  ],
+  [
+   "D10s2",
+   "wsatt",
+   "no rows file"
+  ],
+  [
+   "D10s2",
+   "adjatt",
+   "no rows file"
+  ],
+  [
+   "D10s2",
+   "o4matt",
+   "no rows file"
+  ],
+  [
+   "D10s2",
+   "dynattA0",
+   "no rows file"
+  ],
+  [
+   "D10s2",
+   "fnben",
+   "no rows file"
+  ],
+  [
+   "D10s2",
+   "wsben",
+   "no rows file"
+  ],
+  [
+   "D10s2",
+   "o4mben",
+   "no rows file"
+  ],
+  [
+   "D10s2",
+   "dynA0",
+   "no rows file"
+  ],
+  [
+   "D30s1",
+   "fnatt",
+   "no rows file"
+  ],
+  [
+   "D30s1",
+   "wsatt",
+   "no rows file"
+  ],
+  [
+   "D30s1",
+   "adjatt",
+   "no rows file"
+  ],
+  [
+   "D30s1",
+   "o4matt",
+   "no rows file"
+  ],
+  [
+   "D30s1",
+   "dynattA0",
+   "no rows file"
+  ],
+  [
+   "D30s1",
+   "fnben",
+   "no rows file"
+  ],
+  [
+   "D30s1",
+   "wsben",
+   "no rows file"
+  ],
+  [
+   "D30s1",
+   "o4mben",
+   "no rows file"
+  ],
+  [
+   "D30s1",
+   "dynA0",
+   "no rows file"
+  ],
+  [
+   "D30s2",
+   "fnatt",
+   "no rows file"
+  ],
+  [
+   "D30s2",
+   "wsatt",
+   "no rows file"
+  ],
+  [
+   "D30s2",
+   "adjatt",
+   "no rows file"
+  ],
+  [
+   "D30s2",
+   "o4matt",
+   "no rows file"
+  ],
+  [
+   "D30s2",
+   "dynattA0",
+   "no rows file"
+  ],
+  [
+   "D30s2",
+   "fnben",
+   "no rows file"
+  ],
+  [
+   "D30s2",
+   "wsben",
+   "no rows file"
+  ],
+  [
+   "D30s2",
+   "o4mben",
+   "no rows file"
+  ],
+  [
+   "D30s2",
+   "dynA0",
+   "no rows file"
+  ],
+  [
+   "D50s1",
+   "fnatt",
+   "no rows file"
+  ],
+  [
+   "D50s1",
+   "wsatt",
+   "no rows file"
+  ],
+  [
+   "D50s1",
+   "adjatt",
+   "no rows file"
+  ],
+  [
+   "D50s1",
+   "o4matt",
+   "no rows file"
+  ],
+  [
+   "D50s1",
+   "dynattA0",
+   "no rows file"
+  ],
+  [
+   "D50s1",
+   "fnben",
+   "no rows file"
+  ],
+  [
+   "D50s1",
+   "wsben",
+   "no rows file"
+  ],
+  [
+   "D50s1",
+   "o4mben",
+   "no rows file"
+  ],
+  [
+   "D50s1",
+   "dynA0",
+   "no rows file"
+  ],
+  [
+   "D50s2",
+   "fnatt",
+   "no rows file"
+  ],
+  [
+   "D50s2",
+   "wsatt",
+   "no rows file"
+  ],
+  [
+   "D50s2",
+   "adjatt",
+   "no rows file"
+  ],
+  [
+   "D50s2",
+   "o4matt",
+   "no rows file"
+  ],
+  [
+   "D50s2",
+   "dynattA0",
+   "no rows file"
+  ],
+  [
+   "D50s2",
+   "fnben",
+   "no rows file"
+  ],
+  [
+   "D50s2",
+   "wsben",
+   "no rows file"
+  ],
+  [
+   "D50s2",
+   "o4mben",
+   "no rows file"
+  ],
+  [
+   "D50s2",
+   "dynA0",
+   "no rows file"
+  ],
+  [
+   "D100",
+   "fnatt",
+   "no rows file"
+  ],
+  [
+   "D100",
+   "wsatt",
+   "no rows file"
+  ],
+  [
+   "D100",
+   "adjatt",
+   "no rows file"
+  ],
+  [
+   "D100",
+   "o4matt",
+   "no rows file"
+  ],
+  [
+   "D100",
+   "dynattA0",
+   "no rows file"
+  ],
+  [
+   "D100",
+   "fnben",
+   "no rows file"
+  ],
+  [
+   "D100",
+   "wsben",
+   "no rows file"
+  ],
+  [
+   "D100",
+   "o4mben",
+   "no rows file"
+  ],
+  [
+   "D100",
+   "dynA0",
+   "no rows file"
+  ]
+ ],
+ "S1_violations": [],
+ "S2_violations": [],
+ "S3_violations": []
+}

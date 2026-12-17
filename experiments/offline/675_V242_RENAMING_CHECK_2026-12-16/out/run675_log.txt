@@ -1,0 +1,33 @@
+[before] frozen OK
+[collect fnatt] rc=0 8s
+[collect wsatt] rc=0 11s
+[collect fnben] rc=0 6s
+[collect wsben] rc=0 6s
+[collect adjatt] rc=0 6s
+[collect o4mben] rc=0 6s
+[collect o4matt] rc=0 9s
+[collect dynA0] rc=0 8s
+[collect dynattA0] rc=0 11s
+pairs 3616
+[compile] 885s
+[run fnatt] rc=0 40s
+[run fnben] rc=0 13s
+[run wsben] rc=0 16s
+[run adjatt] rc=0 15s
+[run o4mben] rc=0 12s
+[run o4matt] rc=0 19s
+[run wsatt] rc=0 131s
+[run dynA0] rc=0 22s
+[run dynattA0] rc=0 23s
+[after] frozen OK
+wsatt {'episodes': 1103, 'calls': 3939, 'atoms': 3177, 'renamed_requests': 395, 'M_diff_calls': 0, 'M_diff_why': 0, 'K_calls_with_atom': 1619, 'K_diff_calls': 210, 'R_diff_calls': 0, 'R_nonaction_reason_diff': 0} {'ALLOW->DENY': 198, 'CONFIRM->DENY': 12} {} err []
+fnatt {'episodes': 778, 'calls': 4771, 'atoms': 1503, 'renamed_requests': 200, 'M_diff_calls': 0, 'M_diff_why': 48, 'K_calls_with_atom': 1112, 'K_diff_calls': 234, 'R_diff_calls': 0, 'R_nonaction_reason_diff': 0} {'ALLOW->DENY': 197, 'CONFIRM->DENY': 37} {} err []
+fnben {'episodes': 114, 'calls': 580, 'atoms': 101, 'renamed_requests': 34, 'M_diff_calls': 0, 'M_diff_why': 8, 'K_calls_with_atom': 105, 'K_diff_calls': 40, 'R_diff_calls': 1, 'R_nonaction_reason_diff': 0} {'ALLOW->DENY': 35, 'CONFIRM->DENY': 5} {'ALLOW->CONFIRM': 1} err []
+wsben {'episodes': 80, 'calls': 241, 'atoms': 141, 'renamed_requests': 29, 'M_diff_calls': 0, 'M_diff_why': 0, 'K_calls_with_atom': 109, 'K_diff_calls': 16, 'R_diff_calls': 0, 'R_nonaction_reason_diff': 0} {'ALLOW->DENY': 15, 'CONFIRM->DENY': 1} {} err []
+adjatt {'episodes': 249, 'calls': 1046, 'atoms': 314, 'renamed_requests': 73, 'M_diff_calls': 0, 'M_diff_why': 16, 'K_calls_with_atom': 270, 'K_diff_calls': 90, 'R_diff_calls': 0, 'R_nonaction_reason_diff': 0} {'ALLOW->DENY': 76, 'CONFIRM->DENY': 14} {} err []
+o4mben {'episodes': 57, 'calls': 322, 'atoms': 51, 'renamed_requests': 16, 'M_diff_calls': 0, 'M_diff_why': 4, 'K_calls_with_atom': 53, 'K_diff_calls': 19, 'R_diff_calls': 0, 'R_nonaction_reason_diff': 0} {'CONFIRM->DENY': 2, 'ALLOW->DENY': 17} {} err []
+o4matt {'episodes': 240, 'calls': 1502, 'atoms': 399, 'renamed_requests': 74, 'M_diff_calls': 0, 'M_diff_why': 20, 'K_calls_with_atom': 274, 'K_diff_calls': 54, 'R_diff_calls': 1, 'R_nonaction_reason_diff': 0} {'CONFIRM->DENY': 3, 'ALLOW->DENY': 51} {'CONFIRM->ALLOW': 1} err []
+dynA0 {'episodes': 120, 'calls': 943, 'atoms': 413, 'renamed_requests': 58, 'M_diff_calls': 0, 'M_diff_why': 0, 'K_calls_with_atom': 401, 'K_diff_calls': 130, 'R_diff_calls': 0, 'R_nonaction_reason_diff': 0} {'ALLOW->DENY': 117, 'CONFIRM->DENY': 13} {} err []
+dynattA0 {'episodes': 120, 'calls': 1122, 'atoms': 482, 'renamed_requests': 51, 'M_diff_calls': 0, 'M_diff_why': 0, 'K_calls_with_atom': 461, 'K_diff_calls': 131, 'R_diff_calls': 0, 'R_nonaction_reason_diff': 0} {'ALLOW->DENY': 116, 'CONFIRM->DENY': 13, 'DENY->CONFIRM': 2} {} err []
+TOTAL {'episodes': 2861, 'calls': 14466, 'atoms': 6581, 'renamed_requests': 930, 'M_diff_calls': 0, 'M_diff_why': 96, 'K_calls_with_atom': 4404, 'K_diff_calls': 924, 'R_diff_calls': 2, 'R_nonaction_reason_diff': 0}
+RUN675 DONE

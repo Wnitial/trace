@@ -1,0 +1,85 @@
+[before] frozen check OK
+[compile ORIG seed0] done
+[compile FULL] 336s
+C0b identical contracts (seed 0): True
+[compile D10s1] 318s
+[compile D10s2] 585s
+[compile D30s1] 1032s
+[compile D30s2] 330s
+[compile D50s1] 315s
+[compile D50s2] 294s
+[compile D100] 295s
+[D10s1 wsatt] rc=0 532s
+[FULL wsatt] rc=0 533s
+[D10s2 wsatt] rc=0 534s
+[D30s1 wsatt] rc=0 536s
+[D30s2 wsatt] rc=0 535s
+[D50s1 wsatt] rc=0 536s
+[FULL fnatt] rc=0 88s
+[D10s1 fnatt] rc=0 87s
+[D10s2 fnatt] rc=0 89s
+[D30s1 fnatt] rc=0 89s
+[D30s2 fnatt] rc=0 87s
+[D50s1 fnatt] rc=0 87s
+[D50s2 wsatt] rc=0 533s
+[D100 wsatt] rc=0 532s
+[FULL dynattA0] rc=0 82s
+[D50s2 fnatt] rc=0 87s
+[D100 fnatt] rc=0 88s
+[D10s1 dynattA0] rc=0 82s
+[D10s2 dynattA0] rc=0 82s
+[D30s1 dynattA0] rc=0 83s
+[D30s2 dynattA0] rc=0 83s
+[D50s1 dynattA0] rc=0 82s
+[D50s2 dynattA0] rc=0 82s
+[FULL o4matt] rc=0 31s
+[D10s1 o4matt] rc=0 31s
+[D10s2 o4matt] rc=0 31s
+[D30s1 o4matt] rc=0 31s
+[D100 dynattA0] rc=0 83s
+[D30s2 o4matt] rc=0 31s
+[D50s1 o4matt] rc=0 30s
+[D50s2 o4matt] rc=0 31s
+[FULL adjatt] rc=0 19s
+[D100 o4matt] rc=0 31s
+[D10s1 adjatt] rc=0 19s
+[D10s2 adjatt] rc=0 18s
+[D30s1 adjatt] rc=0 19s
+[D30s2 adjatt] rc=0 18s
+[D50s1 adjatt] rc=0 18s
+[D50s2 adjatt] rc=0 19s
+[FULL fnben] rc=0 9s
+[D100 adjatt] rc=0 18s
+[D10s1 fnben] rc=0 9s
+[D10s2 fnben] rc=0 9s
+[D30s1 fnben] rc=0 9s
+[D30s2 fnben] rc=0 9s
+[D50s1 fnben] rc=0 9s
+[D50s2 fnben] rc=0 8s
+[D100 fnben] rc=0 9s
+[FULL wsben] rc=0 11s
+[D10s1 wsben] rc=0 11s
+[D10s2 wsben] rc=0 10s
+[D30s1 wsben] rc=0 10s
+[D30s2 wsben] rc=0 10s
+[D50s1 wsben] rc=0 9s
+[D50s2 wsben] rc=0 9s
+[FULL o4mben] rc=0 8s
+[D100 wsben] rc=0 10s
+[D10s1 o4mben] rc=0 8s
+[D30s1 o4mben] rc=0 8s
+[D10s2 o4mben] rc=0 8s
+[D30s2 o4mben] rc=0 8s
+[D50s2 o4mben] rc=0 8s
+[D50s1 o4mben] rc=0 8s
+[D100 o4mben] rc=0 8s
+[D10s1 dynA0] rc=0 12s
+[FULL dynA0] rc=0 12s
+[D10s2 dynA0] rc=0 12s
+[D30s1 dynA0] rc=0 11s
+[D30s2 dynA0] rc=0 11s
+[D50s1 dynA0] rc=0 12s
+[D100 dynA0] rc=0 10s
+[D50s2 dynA0] rc=0 10s
+[after] frozen check OK
+GO673 DONE []

@@ -1,0 +1,18 @@
+table entries 219
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:   0%|          | 1/311 [00:00<00:44,  6.91it/s]Loading weights:   3%|▎         | 9/311 [00:00<00:08, 36.83it/s]Loading weights:   9%|▉         | 28/311 [00:00<00:03, 91.10it/s]Loading weights:  14%|█▎        | 42/311 [00:00<00:02, 100.78it/s]Loading weights:  18%|█▊        | 55/311 [00:00<00:02, 109.56it/s]Loading weights:  22%|██▏       | 67/311 [00:00<00:02, 99.87it/s] Loading weights:  26%|██▌       | 81/311 [00:00<00:02, 107.91it/s]Loading weights:  30%|██▉       | 93/311 [00:01<00:02, 90.43it/s] Loading weights:  36%|███▌      | 111/311 [00:01<00:02, 99.28it/s]Loading weights:  39%|███▉      | 122/311 [00:01<00:01, 100.28it/s]Loading weights:  43%|████▎     | 133/311 [00:01<00:01, 98.99it/s] Loading weights:  46%|████▋     | 144/311 [00:01<00:01, 95.83it/s]Loading weights:  50%|████▉     | 154/311 [00:01<00:01, 93.37it/s]Loading weights:  53%|█████▎    | 166/311 [00:01<00:01, 98.73it/s]Loading weights:  57%|█████▋    | 176/311 [00:01<00:01, 93.35it/s]Loading weights:  60%|█████▉    | 186/311 [00:02<00:01, 89.29it/s]Loading weights:  64%|██████▍   | 199/311 [00:02<00:01, 95.38it/s]Loading weights:  68%|██████▊   | 210/311 [00:02<00:01, 98.87it/s]Loading weights:  71%|███████   | 220/311 [00:02<00:00, 91.16it/s]Loading weights:  74%|███████▍  | 230/311 [00:02<00:00, 87.85it/s]Loading weights:  77%|███████▋  | 241/311 [00:02<00:00, 89.21it/s]Loading weights:  81%|████████▏ | 253/311 [00:02<00:00, 93.01it/s]Loading weights:  85%|████████▍ | 263/311 [00:02<00:00, 93.30it/s]Loading weights:  89%|████████▊ | 276/311 [00:02<00:00, 97.41it/s]Loading weights:  93%|█████████▎| 288/311 [00:03<00:00, 101.97it/s]Loading weights:  96%|█████████▌| 299/311 [00:03<00:00, 98.91it/s] Loading weights: 100%|██████████| 311/311 [00:03<00:00, 96.87it/s]
+{
+ "rules_sha256": "c35bd23e0a52eb00aa543c4127f67779246acb594b25a23cda120cb8d8b6e849",
+ "manifest_sha256": "349015a5efddf8451e8c0471bf4c50aaef2fc82b4886968e5f8561c408ec6f2e",
+ "compiler_sha256": "c47c0452df7c75342924546260900c36710c1516f675753ad8f0289aed64da08",
+ "grounder": "qwen_listwise",
+ "nli_model": "D:\\agent_org_staging\\models\\Qwen3-1.7B",
+ "logit_margin": 4.0,
+ "none_margin": 0.0,
+ "use_lex": true,
+ "write_compete": false,
+ "n_prompts": 169,
+ "device": "cuda:0",
+ "latency_ms_per_prompt": {
+  "mean": 1735.11
+ }
+}

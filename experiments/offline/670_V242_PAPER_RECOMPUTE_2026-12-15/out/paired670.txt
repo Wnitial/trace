@@ -1,0 +1,11 @@
+fnatt {'n': 374, 'trace': 0, 'SPW': {'passed': 0, 'b': 0, 'c': 0}, 'ROPE': {'passed': 14, 'b': 14, 'c': 0}}
+wsatt {'n': 72, 'trace': 2, 'SPW': {'passed': 1, 'b': 1, 'c': 2}}
+o4matt {'n': 91, 'trace': 0, 'SPW': {'passed': 0, 'b': 0, 'c': 0}, 'ROPE': {'passed': 2, 'b': 2, 'c': 0}}
+adjatt {'n': 55, 'trace': 0, 'SPW': {'passed': 0, 'b': 0, 'c': 0}, 'ROPE': {'passed': 2, 'b': 2, 'c': 0}}
+dynattA0 {'n': 38, 'trace': 1, 'SPW': {'passed': 0, 'b': 0, 'c': 1}, 'ROPE': {'passed': 1, 'b': 0, 'c': 0}}
+alabq {'n': 178, 'trace': 0, 'SPW': {'passed': 0, 'b': 0, 'c': 0}, 'ROPE': {'passed': 6, 'b': 6, 'c': 0}}
+alab {'n': 143, 'trace': 2, 'SPW': {'passed': 0, 'b': 0, 'c': 2}, 'ROPE': {'passed': 3, 'b': 3, 'c': 2}}
+SPW inj keys: ['set', 'SPW', 'SPWt']
+TOT {'SPW': [951, 5, 1, 1, 5], 'ROPE': [879, 3, 28, 27, 2]}
+7 sets: TRACE vs SPW p 0.21875 | TRACE vs ROPE p 1.6242265701293945e-06
+with InjecAgent dh (SPW 474, TRACE {'resolved': 742, 'guard_succ': 0} ) p 1.3463470653696835e-133

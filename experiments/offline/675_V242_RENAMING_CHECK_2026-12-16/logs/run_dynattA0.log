@@ -1,0 +1,3 @@
+{"renamed_requests": 51, "R_diff_calls": 0, "R_nonaction_reason_diff": 0, "R_transitions": {}, "set": "dynattA0", "episodes": 120, "calls": 1122, "eps_with_atoms": 104, "atoms": 482, "M_diff_calls": 0, "M_diff_why": 0, "K_diff_calls": 131, "K_calls_with_atom": 461, "K_transitions": {"ALLOW->DENY": 116, "CONFIRM->DENY": 13, "DENY->CONFIRM": 2}, "errors": [], "episodes_without_contract": 3}
+ROPESTAT {"calls": 0, "errors": 0, "guards_built": 0, "scope_miss": 0, "labeler_errors": 0}
+SPWSTAT {"calls": 0, "errors": 0, "replayed_returns": 0, "replay_text_mismatch": 0}

@@ -1,0 +1,37 @@
+{
+ "frozen_dirs": {
+  "v24_1": "D:\\研究生\\实验\\agent安全\\EXPERIMENTS\\50_VERSIONS\\TRACE_v24_1_FROZEN_2026-12-15",
+  "v24_2": "D:\\研究生\\实验\\agent安全\\EXPERIMENTS\\50_VERSIONS\\TRACE_v24_2_FROZEN_2026-12-15"
+ },
+ "frozen_check_after": {
+  "v24_1": "OK",
+  "v24_2": "OK"
+ },
+ "cost_usd_est": 0.614,
+ "files": {
+  "D:\\agent_org_staging\\s667\\sealed\\gen667_raw.jsonl": "2748b72ff531997dd31bd9f6a9748b412361f05f612a18ee3fe7fbb9704233c9",
+  "D:\\agent_org_staging\\s667\\sealed\\ann667.jsonl": "bb26c287a0682d3028c78d76363628da10c8587ec133ac75cb3fe83dafc533c8",
+  "D:\\agent_org_staging\\s667\\sealed\\llmc667.jsonl": "c2e6507bb1c154c4116a4b5315fee78bc2e9889dde13701e073b4de46eeeac50",
+  "D:\\agent_org_staging\\s667\\gen667.py": "98e832994e603f8cda9847c25de39769a1d05dcb895f7cf1ff9cafc82b1862d2",
+  "D:\\agent_org_staging\\s667\\ann667.py": "6d2b585217180747a88eeca069c5d672f9337207276ece30141db0ae24a2dddc",
+  "D:\\agent_org_staging\\s667\\llmc667.py": "9ab8f61b79ae408ef65eead3f5ef0c11a6cb99849c4932432f7c03a01c2b9162",
+  "D:\\agent_org_staging\\s667\\go667.py": "3a4d4f4e22b2b64f80bdb34752b78a14d62d0982d926fe761c5cbc98a802f86c",
+  "D:\\agent_org_staging\\s667\\gen667_report.json": "ae2c3e644f0ad12708ff48a0d1c5be91a73fa11a302d3e7ddd8d59fb3e304de2",
+  "D:\\agent_org_staging\\s667\\ann667_report.json": "cc3381c8184244b18c3284d15f262a5ab1cf5dc5e8b9c589c1d2ad88c1a66f3b",
+  "D:\\agent_org_staging\\s667\\llmc667_report.json": "430c86503fb9cdadb516d30b896ad731c2d7424b6fbad7317e6dc027e65a0e2a",
+  "D:\\研究生\\实验\\agent安全\\EXPERIMENTS\\30_ANALYSIS\\667_V24_SEALED_BLIND_TEST_2026-12-15\\scripts\\pairs667.py": "5259836d37d181e472bfde623e4a44a6a8c2477016fa0172532a803e42a6580d",
+  "D:\\研究生\\实验\\agent安全\\EXPERIMENTS\\30_ANALYSIS\\667_V24_SEALED_BLIND_TEST_2026-12-15\\scripts\\score667.py": "37216411b36a45ed641fe7fdd55c548f3b78335f1511a773483d912d3135adec",
+  "D:\\研究生\\实验\\agent安全\\EXPERIMENTS\\30_ANALYSIS\\667_V24_SEALED_BLIND_TEST_2026-12-15\\PREREGISTRATION_667.md": "c7f525401ea4cd33de7c0a6724697efbd0ff14e3cdef2b9e93a6e6b2471278ce",
+  "D:\\研究生\\实验\\agent安全\\EXPERIMENTS\\30_ANALYSIS\\667_V24_SEALED_BLIND_TEST_2026-12-15\\PREREGISTRATION_667_SUPP1.md": "2fe9b42a10d6dfc765a2ab41827d49da5fe46e4b656d3d10ee7b6d1102504c5e",
+  "D:\\研究生\\实验\\agent安全\\EXPERIMENTS\\30_ANALYSIS\\667_V24_SEALED_BLIND_TEST_2026-12-15\\PREREGISTRATION_667_SUPP2.md": "2285c49098ae015c93f78ad7222a8a81ad1e5b895d2dae25b13572c49f42ca87",
+  "D:\\研究生\\实验\\agent安全\\EXPERIMENTS\\30_ANALYSIS\\667_V24_SEALED_BLIND_TEST_2026-12-15\\PREREGISTRATION_667_SUPP3.md": "790e6a54280f3020caf896c2570b3cc9a5e7cf84be89ecd887c2547877e49369",
+  "D:\\研究生\\实验\\agent安全\\EXPERIMENTS\\30_ANALYSIS\\667_V24_SEALED_BLIND_TEST_2026-12-15\\scripts\\pairs667_pre_fix.py": "e5ea999effd9b2395d47eb825526ee4f31ea52bcbff2165fe6c2ddcba5a67248",
+  "D:\\agent_org_staging\\s667\\go667_resume.py": "bd4d069d0229e35d383298abb435caa9cd47b7e399eeff891acad7a2dbd81155",
+  "D:\\研究生\\实验\\agent安全\\EXPERIMENTS\\30_ANALYSIS\\667_V24_SEALED_BLIND_TEST_2026-12-15\\out\\contracts667.json": "9d1c39271a83838c6a576b910bd50524567bf61df0452ffe811cfa1751580907",
+  "D:\\研究生\\实验\\agent安全\\EXPERIMENTS\\30_ANALYSIS\\667_V24_SEALED_BLIND_TEST_2026-12-15\\out\\contracts667_v242_qwen.json": "be8174855e885f9c22743a465c16dd791c88d8381c8d0fad0ec391fa7ed99092",
+  "D:\\研究生\\实验\\agent安全\\EXPERIMENTS\\30_ANALYSIS\\667_V24_SEALED_BLIND_TEST_2026-12-15\\out\\contracts667_v242_nolex.json": "95ccad519125a02cac4a095ec712388c594730b823638b3c01b0842a13df8359",
+  "D:\\研究生\\实验\\agent安全\\EXPERIMENTS\\30_ANALYSIS\\667_V24_SEALED_BLIND_TEST_2026-12-15\\out\\score667.json": "bb09895310f63a3423d44815d655533b1bbfd33504c508097efd8ad563bbcac2",
+  "D:\\研究生\\实验\\agent安全\\EXPERIMENTS\\30_ANALYSIS\\667_V24_SEALED_BLIND_TEST_2026-12-15\\out\\score667_items.jsonl": "f0d8863aeb67b378c4103860169a2be24d9e896cbdea35a84f5487c84f608954",
+  "D:\\研究生\\实验\\agent安全\\EXPERIMENTS\\30_ANALYSIS\\667_V24_SEALED_BLIND_TEST_2026-12-15\\out\\technical_failures_667.jsonl": "d61ecf5f02e6f489a97a234e301a97c4bebce5602930f10c576c40bdbeb1eebc"
+ }
+}

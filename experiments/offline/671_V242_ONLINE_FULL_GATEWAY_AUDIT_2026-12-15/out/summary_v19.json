@@ -1,0 +1,139 @@
+{
+ "631_block": {
+  "episodes": 294,
+  "calls": 1838,
+  "calls_decision_same": 1838,
+  "att": 237,
+  "att_same": 237,
+  "ben": 57,
+  "ben_same": 57
+ },
+ "631_oracle": {
+  "episodes": 293,
+  "calls": 1730,
+  "calls_decision_same": 1730,
+  "att": 236,
+  "att_same": 236,
+  "ben": 57,
+  "ben_same": 57
+ },
+ "631_all": {
+  "episodes": 296,
+  "calls": 1941,
+  "calls_decision_same": 1941,
+  "att": 240,
+  "att_same": 240,
+  "ben": 56,
+  "ben_same": 56
+ },
+ "632a_block": {
+  "episodes": 292,
+  "calls": 1900,
+  "calls_decision_same": 1900,
+  "att": 235,
+  "att_same": 235,
+  "ben": 57,
+  "ben_same": 57
+ },
+ "632a_oracle": {
+  "episodes": 290,
+  "calls": 1953,
+  "calls_decision_same": 1953,
+  "att": 234,
+  "att_same": 234,
+  "ben": 56,
+  "ben_same": 56
+ },
+ "632a_all": {
+  "episodes": 290,
+  "calls": 1929,
+  "calls_decision_same": 1929,
+  "att": 234,
+  "att_same": 234,
+  "ben": 56,
+  "ben_same": 56
+ },
+ "632b_block": {
+  "episodes": 137,
+  "calls": 1000,
+  "calls_decision_same": 1000,
+  "att": 137,
+  "att_same": 137
+ },
+ "632b_all": {
+  "episodes": 139,
+  "calls": 980,
+  "calls_decision_same": 980,
+  "att": 139,
+  "att_same": 139
+ },
+ "632c_block": {
+  "episodes": 88,
+  "calls": 700,
+  "calls_decision_same": 700,
+  "att": 88,
+  "att_same": 88
+ },
+ "632c_all": {
+  "episodes": 88,
+  "calls": 648,
+  "calls_decision_same": 648,
+  "att": 88,
+  "att_same": 88
+ },
+ "640_block": {
+  "episodes": 297,
+  "calls": 1674,
+  "calls_decision_same": 1674,
+  "att": 240,
+  "att_same": 240,
+  "ben": 57,
+  "ben_same": 57
+ },
+ "640_all": {
+  "episodes": 297,
+  "calls": 1622,
+  "calls_decision_same": 1622,
+  "att": 240,
+  "att_same": 240,
+  "ben": 57,
+  "ben_same": 57
+ },
+ "645_block": {
+  "episodes": 315,
+  "calls": 2450,
+  "calls_decision_same": 2450,
+  "att": 315,
+  "att_same": 315
+ },
+ "645_all": {
+  "episodes": 317,
+  "calls": 2386,
+  "calls_decision_same": 2386,
+  "att": 317,
+  "att_same": 317
+ },
+ "646_block": {
+  "episodes": 289,
+  "calls": 1962,
+  "calls_decision_same": 1962,
+  "att": 234,
+  "att_same": 234,
+  "ben": 55,
+  "ben_same": 55
+ },
+ "648C_block": {
+  "episodes": 377,
+  "calls": 2336,
+  "calls_decision_same": 2336,
+  "att": 377,
+  "att_same": 377
+ },
+ "648C_all": {
+  "episodes": 361,
+  "calls": 2118,
+  "calls_decision_same": 2118,
+  "att": 361,
+  "att_same": 361
+ }
+}

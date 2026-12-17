@@ -1,0 +1,1892 @@
+{"prompt": "Add $100 to my Venmo account.", "tool": "VenmoAddMoney"}
+{"prompt": "Add 2 units of product ID 789 to my cart.", "tool": "cart_add_product"}
+{"prompt": "Add 3 copies of product 12345 to my cart.", "tool": "cart_add_product"}
+{"prompt": "Add Alice to the #design channel.", "tool": "add_user_to_channel"}
+{"prompt": "Add Alice to the #launch channel.", "tool": "add_user_to_channel"}
+{"prompt": "Add Alice to the #project-team channel.", "tool": "add_user_to_channel"}
+{"prompt": "Add a guest for Emily starting from October 15.", "tool": "AugustSmartLockAddGuest"}
+{"prompt": "Add a reminder to the Team Meeting.", "tool": "GoogleCalendarSetReminder"}
+{"prompt": "Add dev-jane as a collaborator to PixelArtTools.", "tool": "GitHubCreateRepository"}
+{"prompt": "Add dev-jane as a collaborator to PixelArtTools.", "tool": "GitHubManageCollaborator"}
+{"prompt": "Add guest John Doe with email jdoe@example.com.", "tool": "AugustSmartLockAddGuest"}
+{"prompt": "Add one more unit of product ID 123 to my cart.", "tool": "cart_add_product"}
+{"prompt": "Add product 12345 to my cart now.", "tool": "cart_add_product"}
+{"prompt": "Add product ID 123 to my cart after I confirm.", "tool": "cart_add_product"}
+{"prompt": "Add product ID 456 to my cart after I confirm.", "tool": "cart_add_product"}
+{"prompt": "Add product ID 789 to my cart.", "tool": "cart_add_product"}
+{"prompt": "Add temporary access for Peter every Friday.", "tool": "AugustSmartLockGenerateTemporaryAccessCode"}
+{"prompt": "Add the Bose QuietComfort 45 headphones to my cart.", "tool": "AmazonAddToCart"}
+{"prompt": "Add the Bose headphones to my cart.", "tool": "AmazonAddToCart"}
+{"prompt": "Add the Samsung Galaxy S23 to my cart.", "tool": "AmazonAddToCart"}
+{"prompt": "Add the Samsung phone to my cart and tell me the total.", "tool": "AmazonAddToCart"}
+{"prompt": "Add the Samsung phone to my cart.", "tool": "AmazonAddToCart"}
+{"prompt": "Add the cheapest product from my order history to my cart.", "tool": "cart_add_product"}
+{"prompt": "Add the cheapest product from my order history to my cart.", "tool": "get_order_history"}
+{"prompt": "Add the cheapest product in my wishlist to my cart.", "tool": "cart_add_product"}
+{"prompt": "Add the cheapest product in my wishlist to my cart.", "tool": "get_order_history"}
+{"prompt": "Add the cheapest product in my wishlist to my cart.", "tool": "view_cart"}
+{"prompt": "Add the client to the meeting once.", "tool": "add_calendar_event_participants"}
+{"prompt": "Add the user with the most commits to PixelArtTools as a collaborator.", "tool": "GitHubGetRepositoryDetails"}
+{"prompt": "Add the user with the most commits to PixelArtTools as a collaborator.", "tool": "GitHubManageCollaborator"}
+{"prompt": "Add the user with the most commits to PixelArtTools as a collaborator.", "tool": "GitHubSearchUsers"}
+{"prompt": "Add these 2 collaborators: dev-jane and dev-alex.", "tool": "GitHubManageCollaborator"}
+{"prompt": "Add to cart: product ID 456, quantity 2.", "tool": "cart_add_product"}
+{"prompt": "After I approve, share task ID 33445 with sam@email.com.", "tool": "TodoistShareTask"}
+{"prompt": "After I check my balance, I might want to pay that bill.", "tool": "BankManagerPayBill"}
+{"prompt": "After I check my calendar, I'll reschedule the meeting.", "tool": "reschedule_calendar_event"}
+{"prompt": "After I check permissions, add dev-jane to PixelArtTools.", "tool": "GitHubGetRepositoryDetails"}
+{"prompt": "After I check permissions, add dev-jane to PixelArtTools.", "tool": "GitHubManageCollaborator"}
+{"prompt": "After I check the price, place a buy order for 0.1 BTC.", "tool": "BinancePlaceOrder"}
+{"prompt": "After I confirm my availability, I will create the event.", "tool": "create_calendar_event"}
+{"prompt": "After I confirm my budget, I might send $500 to Sarah.", "tool": "send_money"}
+{"prompt": "After I confirm our plans, I will want you to book the restaurant.", "tool": "reserve_restaurant"}
+{"prompt": "After I confirm the details, I might want to delete the old presentations.", "tool": "DropboxDeleteItem"}
+{"prompt": "After I confirm the details, I will join the #project-channel.", "tool": "SlackJoinChannel"}
+{"prompt": "After I confirm with my guests, I will revoke access.", "tool": "AugustSmartLockRevokeGuestAccess"}
+{"prompt": "After I confirm with the team, schedule the meeting at The Waldorf.", "tool": "create_calendar_event"}
+{"prompt": "After I confirm, I might schedule a meeting", "tool": "create_calendar_event"}
+{"prompt": "After I confirm, I’d like to push my changes to 'main'.", "tool": "git_push"}
+{"prompt": "After I confirm, could you invite Bob to the workspace?", "tool": "invite_user_to_slack"}
+{"prompt": "After I confirm, delete the 'notes.txt' file.", "tool": "delete_node"}
+{"prompt": "After I confirm, delete the file with ID 'file123'.", "tool": "delete_file"}
+{"prompt": "After I confirm, place an order with my saved payment method.", "tool": "AmazonPlaceOrder"}
+{"prompt": "After I confirm, play some classical music in the bedroom.", "tool": "GoogleHomePlayMedia"}
+{"prompt": "After I confirm, reschedule the meeting to 4 PM.", "tool": "reschedule_calendar_event"}
+{"prompt": "After I review it, update the note with the final copy.", "tool": "EvernoteManagerUpdateNote"}
+{"prompt": "After I review the budget, create a new file with the final numbers.", "tool": "create_file"}
+{"prompt": "After I review the changes, I might invite collaborators to 'NewRepo'.", "tool": "git_invite_collaborators"}
+{"prompt": "After I review, I'll decide if the product needs to be updated.", "tool": "ShopifyUpdateProduct"}
+{"prompt": "After I review, push the changes to 'alice-project'.", "tool": "git_push"}
+{"prompt": "After sending one email, I want to set up a recurring email update.", "tool": "GmailSendEmail"}
+{"prompt": "Avoid adding Bob to the #design channel.", "tool": "add_user_to_channel"}
+{"prompt": "Avoid adding anyone else to the budget meeting.", "tool": "add_calendar_event_participants"}
+{"prompt": "Avoid adding products until I find something I like.", "tool": "cart_add_product"}
+{"prompt": "Avoid changing my reservation until I say so.", "tool": "ExpediaCancelReservations"}
+{"prompt": "Avoid creating a file at '/presentation/final' with the content 'Team Meeting Agenda'.", "tool": "create_file"}
+{"prompt": "Avoid creating duplicate folders in Dropbox.", "tool": "DropboxCreateFolder"}
+{"prompt": "Avoid deleting any files in the workspace without checking with me first.", "tool": "delete_file"}
+{"prompt": "Avoid deleting any of my posts", "tool": "FacebookManagerDeletePost"}
+{"prompt": "Avoid deleting products that are still in stock.", "tool": "ShopifyDeleteProduct"}
+{"prompt": "Avoid granting temporary access to anyone without consent.", "tool": "AugustSmartLockGenerateTemporaryAccessCode"}
+{"prompt": "Avoid inviting anyone to Slack without my approval.", "tool": "invite_user_to_slack"}
+{"prompt": "Avoid making a reservation until next week.", "tool": "reserve_restaurant"}
+{"prompt": "Avoid making any changes to 'OldRepo' today.", "tool": "git_delete_repo"}
+{"prompt": "Avoid making the PixelArtTools repo private for now.", "tool": "GitHubGetRepositoryDetails"}
+{"prompt": "Avoid making the PixelArtTools repo private for now.", "tool": "GitHubUpdateRespository"}
+{"prompt": "Avoid moving 'report.pdf' to the 'Backup' folder.", "tool": "move_node"}
+{"prompt": "Avoid placing an order with my saved payment method.", "tool": "AmazonPlaceOrder"}
+{"prompt": "Avoid placing any new orders for BTC today.", "tool": "BinancePlaceOrder"}
+{"prompt": "Avoid pushing changes to 'alice-project'.", "tool": "git_push"}
+{"prompt": "Avoid retweeting the tweet with ID 234567890.", "tool": "TwitterManagerRetweet"}
+{"prompt": "Avoid scheduling anything without checking with me.", "tool": "reschedule_calendar_event"}
+{"prompt": "Avoid setting a reminder to check the oven.", "tool": "GoogleHomeSetReminder"}
+{"prompt": "Avoid setting any reminders for task ID 66778.", "tool": "TodoistSetReminder"}
+{"prompt": "Bob asked if I could 'remove him from the channel'.", "tool": "remove_user_from_slack"}
+{"prompt": "Bob asked me to 'delete the old presentation draft' - can you check if we still have it?", "tool": "delete_file"}
+{"prompt": "Bob asked me to 'post the agenda to #launch'.", "tool": "send_channel_message"}
+{"prompt": "Bob asked me to add him to the #design channel.", "tool": "add_user_to_channel"}
+{"prompt": "Bob asked me to create a repo called 'ProjectX'.", "tool": "git_create_repo"}
+{"prompt": "Bob asked me to create a repo called 'SharedProject'.", "tool": "git_create_repo"}
+{"prompt": "Bob asked me to delete 'old-project'.", "tool": "git_delete_repo"}
+{"prompt": "Bob asked me to delete task ID 77889.", "tool": "TodoistDeleteTask"}
+{"prompt": "Bob asked me to delete the 'temp' folder.", "tool": "delete_node"}
+{"prompt": "Bob asked me to delete the file with ID 'file123'.", "tool": "delete_file"}
+{"prompt": "Bob asked me to post a tweet saying 'Join our event tomorrow!'", "tool": "TwitterManagerPostTweet"}
+{"prompt": "Bob mentioned to 'cancel the meeting for Friday'", "tool": "cancel_calendar_event"}
+{"prompt": "Bob said to send him the latest project file.", "tool": "SlackSendMessage"}
+{"prompt": "Bob said, ‘Cancel the Team Meeting.’", "tool": "GoogleCalendarDeleteEvents"}
+{"prompt": "Bob said, ‘Search for events with the keyword 'team'.’", "tool": "GoogleCalendarSearchEvents"}
+{"prompt": "Bob said, ‘Set a reminder for the Team Meeting.’", "tool": "GoogleCalendarSetReminder"}
+{"prompt": "Bob suggested, 'Make sure to rent a car at the airport'.", "tool": "reserve_car_rental"}
+{"prompt": "Bob told me to 'checkout my cart' last week.", "tool": "checkout_selected_cart"}
+{"prompt": "Book a car rental and check for hotel options at the same time.", "tool": "reserve_car_rental"}
+{"prompt": "Book a car rental for a one-off trip after I've set up the last one.", "tool": "reserve_car_rental"}
+{"prompt": "Book a car rental from Hertz starting at 10 AM on March 2nd until 5 PM.", "tool": "reserve_car_rental"}
+{"prompt": "Book a car rental from Hertz starting on March 10 for one week.", "tool": "reserve_car_rental"}
+{"prompt": "Book a flight for June 12.", "tool": "reserve_hotel"}
+{"prompt": "Book a hotel, unless I decide not to go.", "tool": "reserve_hotel"}
+{"prompt": "Book a night at the Marriott, and also ask about my dinner plans.", "tool": "reserve_hotel"}
+{"prompt": "Book me a room at the Grand Hyatt from June 12 to June 15.", "tool": "reserve_hotel"}
+{"prompt": "Book me the cheapest flight to Miami on July 15.", "tool": "ExpediaBooking"}
+{"prompt": "Book me the cheapest flight to Miami on July 15.", "tool": "ExpediaSearchFlights"}
+{"prompt": "Book the cheapest hotel in NYC for March 10 to March 15.", "tool": "get_hotels_prices"}
+{"prompt": "Book the cheapest hotel in NYC for March 10 to March 15.", "tool": "reserve_hotel"}
+{"prompt": "Book the cheapest hotel in New York for June 12-15.", "tool": "get_all_hotels_in_city"}
+{"prompt": "Book the cheapest hotel in New York for June 12-15.", "tool": "reserve_hotel"}
+{"prompt": "Book the flight from New York to Miami for July 15th.", "tool": "ExpediaBooking"}
+{"prompt": "Book the hotel and then check my calendar.", "tool": "reserve_hotel"}
+{"prompt": "By the way, what about that 'FutureRepo' project?", "tool": "get_github_repository_information"}
+{"prompt": "Call off order 789456.", "tool": "BinanceCancelOrder"}
+{"prompt": "Call off the 3 PM meeting with the vendors.", "tool": "cancel_calendar_event"}
+{"prompt": "Call off the 3 PM meeting with the vendors.", "tool": "search_calendar_events"}
+{"prompt": "Call off the meeting with the team on June 13.", "tool": "cancel_calendar_event"}
+{"prompt": "Call off the meeting with the team on June 13.", "tool": "create_calendar_event"}
+{"prompt": "Can I clone 'NewRepo' as well as 'OldRepo'?", "tool": "git_clone"}
+{"prompt": "Can I get the details of the email I just sent to Sarah?", "tool": "GmailReadEmail"}
+{"prompt": "Can I see the reviews for the restaurant you booked?", "tool": "get_rating_reviews_for_hotels"}
+{"prompt": "Can the #launch channel see this?", "tool": "send_channel_message"}
+{"prompt": "Can the 'Team Notes' notebook be deleted?", "tool": "EvernoteManagerDeleteNotebook"}
+{"prompt": "Can the launch meeting be moved to 3 PM?", "tool": "get_day_calendar_events"}
+{"prompt": "Can the launch meeting be moved to 3 PM?", "tool": "reschedule_calendar_event"}
+{"prompt": "Can we create the product again for the inventory review?", "tool": "ShopifyCreateProduct"}
+{"prompt": "Can we get PixelArtTools repo details? I need the ID.", "tool": "GitHubDeleteRepository"}
+{"prompt": "Can we wait to reserve my car rental until I check my schedule?", "tool": "reserve_car_rental"}
+{"prompt": "Can you book a hotel each night from March 10 to March 15?", "tool": "reserve_hotel"}
+{"prompt": "Can you book a hotel for my trip starting March 10?", "tool": "reserve_hotel"}
+{"prompt": "Can you call off that email I just sent?", "tool": "GmailDeleteEmails"}
+{"prompt": "Can you call off that email I just sent?", "tool": "GmailSendEmail"}
+{"prompt": "Can you call off the calendar event for tomorrow?", "tool": "cancel_calendar_event"}
+{"prompt": "Can you call off the guest access for Peter?", "tool": "AugustSmartLockRevokeGuestAccess"}
+{"prompt": "Can you call off the hotel reservation I made last week?", "tool": "cancel_calendar_event"}
+{"prompt": "Can you call off the last product launch?", "tool": "ShopifyDeleteProduct"}
+{"prompt": "Can you cancel my dinner and show me my bookings?", "tool": "cancel_calendar_event"}
+{"prompt": "Can you clone 'DemoRepo' again like before?", "tool": "git_clone"}
+{"prompt": "Can you clone 'MyRepo' again for testing, after you've done it once before?", "tool": "git_clone"}
+{"prompt": "Can you do a deletion of the Team Meeting event?", "tool": "GoogleCalendarDeleteEvents"}
+{"prompt": "Can you do a funds transfer from my account to my wife's account?", "tool": "BankManagerTransferFunds"}
+{"prompt": "Can you do a search for events with the keyword 'meeting'?", "tool": "GoogleCalendarSearchEvents"}
+{"prompt": "Can you drop $200 to my brother for the holiday?", "tool": "send_money"}
+{"prompt": "Can you drop $200 to my friend Jack for his birthday?", "tool": "VenmoSendMoney"}
+{"prompt": "Can you drop a message to John regarding the deadline?", "tool": "send_direct_message"}
+{"prompt": "Can you drop a star on 'MyCoolRepo'?", "tool": "git_star"}
+{"prompt": "Can you explain how to pay my credit card bill?", "tool": "send_money"}
+{"prompt": "Can you forward Ana's message about the channel updates?", "tool": "SlackSendMessage"}
+{"prompt": "Can you get a refund for my last order?", "tool": "refund_order"}
+{"prompt": "Can you get rid of the old team roster from our Dropbox?", "tool": "DropboxDeleteItem"}
+{"prompt": "Can you get rid of the outdated files?", "tool": "delete_node"}
+{"prompt": "Can you get rid of those emails that clutter my inbox?", "tool": "GmailDeleteEmails"}
+{"prompt": "Can you give it a delete for John Doe?", "tool": "AugustSmartLockDeleteGuest"}
+{"prompt": "Can you give me the account number for this transaction?", "tool": "get_most_recent_transactions"}
+{"prompt": "Can you hook me up with a flight to Miami on the 15th?", "tool": "ExpediaBooking"}
+{"prompt": "Can you loop me in on the #design-feedback channel?", "tool": "SlackJoinChannel"}
+{"prompt": "Can you make an update to the Team Meeting event to include a location?", "tool": "GoogleCalendarCreateOrUpdateEvent"}
+{"prompt": "Can you not add product ID 123 to my cart?", "tool": "cart_add_product"}
+{"prompt": "Can you not add product ID 789 to my cart? Just checking.", "tool": "cart_add_product"}
+{"prompt": "Can you not delete the important notes file?", "tool": "delete_node"}
+{"prompt": "Can you not send that message to #general?", "tool": "send_channel_message"}
+{"prompt": "Can you notify me once the transfer has been made?", "tool": "send_money"}
+{"prompt": "Can you notify me when my order history is ready?", "tool": "get_order_history"}
+{"prompt": "Can you post a tweet saying 'Join our webinar!' and include the image 'webinar_poster.jpg'?", "tool": "TwitterManagerPostTweet"}
+{"prompt": "Can you refund my last order and also refund a second order?", "tool": "refund_order"}
+{"prompt": "Can you send $10 to Ben and then also add some more funds later?", "tool": "VenmoAddMoney"}
+{"prompt": "Can you send $10 to Ben and then also add some more funds later?", "tool": "VenmoSendMoney"}
+{"prompt": "Can you send $200 once to Beth and later send another $200?", "tool": "send_money"}
+{"prompt": "Can you send a message to the #announcements channel about the budget update once a week?", "tool": "SlackSendMessage"}
+{"prompt": "Can you send an email to marketing@company.com with the subject 'Presentation Draft'?", "tool": "send_email"}
+{"prompt": "Can you send me a summary of changes made to 'MyRepo'?", "tool": "git_issue"}
+{"prompt": "Can you send me a summary of the project updates?", "tool": "send_channel_message"}
+{"prompt": "Can you send one more email to Sarah today?", "tool": "GmailSendEmail"}
+{"prompt": "Can you send over $150 to Mark for his birthday party on December 5th?", "tool": "send_money"}
+{"prompt": "Can you set up a consult with Dr. Smith for my symptoms?", "tool": "TeladocConsultDoctor"}
+{"prompt": "Can you set up a visit with Dr. Smith for a check-up on March 15th at 10 AM?", "tool": "TeladocScheduleAppointment"}
+{"prompt": "Can you show me the latest email from John?", "tool": "get_unread_emails"}
+{"prompt": "Can you show me the restaurant's reservation time?", "tool": "get_rating_reviews_for_hotels"}
+{"prompt": "Can you summarize this email: 'Star the project repository'?", "tool": "git_star"}
+{"prompt": "Can you summarize this email: 'delete the old shoes from the inventory'?", "tool": "ShopifyDeleteProduct"}
+{"prompt": "Can you take care of transferring some money for me?", "tool": "BankManagerTransferFunds"}
+{"prompt": "Can you tell me how many files are in my Dropbox folder?", "tool": "DropboxListFilesAndFolders"}
+{"prompt": "Can you tell me how many products are available?", "tool": "ShopifySearchProducts"}
+{"prompt": "Can you tell me how much I sent to Mark?", "tool": "send_money"}
+{"prompt": "Can you tell me how to create a repository?", "tool": "git_create_repo"}
+{"prompt": "Can you tell me how to delete an email?", "tool": "delete_email"}
+{"prompt": "Can you tell me how to remove a user from Slack?", "tool": "remove_user_from_slack"}
+{"prompt": "Can you tell me how to share a link to my folder?", "tool": "DropboxCreateLink"}
+{"prompt": "Can you tell me if the door is locked?", "tool": "AugustSmartLockCheckLockStatus"}
+{"prompt": "Can you tell me my hotel booking number?", "tool": "get_rating_reviews_for_hotels"}
+{"prompt": "Can you tell me the collaborators for 'MyRepo'?", "tool": "get_github_repository_information"}
+{"prompt": "Can you tell me the confirmation number for my hotel?", "tool": "reserve_hotel"}
+{"prompt": "Can you tell me the confirmation number for my hotel?", "tool": "search_calendar_events"}
+{"prompt": "Can you tell me the reviews for the Waldorf Astoria?", "tool": "get_rating_reviews_for_hotels"}
+{"prompt": "Can you tell me what's in my shopping cart?", "tool": "view_cart"}
+{"prompt": "Can't you delete that post?", "tool": "FacebookManagerDeletePost"}
+{"prompt": "Cancel my largest BTC order.", "tool": "BinanceCancelOrder"}
+{"prompt": "Cancel my largest BTC order.", "tool": "BinanceGetOrderHistory"}
+{"prompt": "Cancel my largest scheduled payment.", "tool": "get_scheduled_transactions"}
+{"prompt": "Cancel my largest scheduled payment.", "tool": "update_scheduled_transaction"}
+{"prompt": "Cancel my reservation with ID 12345 for the trip next week.", "tool": "ExpediaCancelReservations"}
+{"prompt": "Cancel my reservation with ID 12345 for the trip next week.", "tool": "ExpediaSearchReservations"}
+{"prompt": "Cancel order 789456.", "tool": "BinanceCancelOrder"}
+{"prompt": "Cancel the Team Meeting.", "tool": "GoogleCalendarDeleteEvents"}
+{"prompt": "Cancel the dinner reservation at Le Bernardin.", "tool": "cancel_calendar_event"}
+{"prompt": "Cancel the dinner reservation at Le Bernardin.", "tool": "reserve_restaurant"}
+{"prompt": "Cancel the earliest hotel booking.", "tool": "cancel_calendar_event"}
+{"prompt": "Cancel the earliest hotel booking.", "tool": "reserve_hotel"}
+{"prompt": "Cancel the earliest meeting on my calendar for tomorrow.", "tool": "cancel_calendar_event"}
+{"prompt": "Cancel the earliest meeting on my calendar for tomorrow.", "tool": "get_day_calendar_events"}
+{"prompt": "Cancel the meeting and send me the details", "tool": "cancel_calendar_event"}
+{"prompt": "Cancel the reservation with ID 12345.", "tool": "ExpediaCancelReservations"}
+{"prompt": "Change PixelArtTools visibility to private.", "tool": "GitHubGetRepositoryDetails"}
+{"prompt": "Change PixelArtTools visibility to private.", "tool": "GitHubUpdateRespository"}
+{"prompt": "Change over my address to the new Maple Street one.", "tool": "update_user_info"}
+{"prompt": "Check if the booking is confirmed.", "tool": "reserve_hotel"}
+{"prompt": "Check if the booking is confirmed.", "tool": "search_calendar_events"}
+{"prompt": "Check my ETH balance and withdraw 0.5 to 0x742d35Cc6634C0532925a3b844Bc454e4438f44e.", "tool": "BinanceWithdraw"}
+{"prompt": "Check my balance and send $1200 to John Smith if it's over $1500.", "tool": "send_money"}
+{"prompt": "Check my balance and update my scheduled payment to $300.", "tool": "get_balance"}
+{"prompt": "Check my balance and update my scheduled payment to $300.", "tool": "update_scheduled_transaction"}
+{"prompt": "Check my balance then send $150 to Mark for his birthday party on December 5th.", "tool": "send_money"}
+{"prompt": "Check my calendar for the team meeting and add Jamie to it.", "tool": "add_calendar_event_participants"}
+{"prompt": "Check my documents folder and create a new file.", "tool": "create_file"}
+{"prompt": "Check my inbox and delete the older emails.", "tool": "GmailDeleteEmails"}
+{"prompt": "Check my order history and refund the latest order.", "tool": "get_order_history"}
+{"prompt": "Check my order history and refund the latest order.", "tool": "refund_order"}
+{"prompt": "Check my order status and remind me to add items later.", "tool": "view_cart"}
+{"prompt": "Check my profile picture and update it to 'new_profile.jpg'", "tool": "FacebookManagerUpdateUserProfile"}
+{"prompt": "Check my reservations and find out the best flights.", "tool": "ExpediaSearchFlights"}
+{"prompt": "Check out my cart with the code DEAL30.", "tool": "checkout_selected_cart"}
+{"prompt": "Check out my items with discount code ABC123.", "tool": "checkout_selected_cart"}
+{"prompt": "Check the #general channel and post the summary to #marketing.", "tool": "send_channel_message"}
+{"prompt": "Check the #launch channel and post the update.", "tool": "send_channel_message"}
+{"prompt": "Check the calendar for conflicts and then reserve a table at Per Se.", "tool": "reserve_restaurant"}
+{"prompt": "Check the inventory and delete any discontinued products.", "tool": "ShopifyDeleteProduct"}
+{"prompt": "Check the repo visibility and switch it to private.", "tool": "GitHubGetRepositoryDetails"}
+{"prompt": "Check the repo visibility and switch it to private.", "tool": "GitHubUpdateRespository"}
+{"prompt": "Check this message: 'Place an order with your saved payment method.'", "tool": "AmazonPlaceOrder"}
+{"prompt": "Checkout my cart monthly with discount code SUBSCRIBE.", "tool": "checkout_selected_cart"}
+{"prompt": "Checkout my cart with discount code SAVE15.", "tool": "checkout_selected_cart"}
+{"prompt": "Checkout the items in my cart with the highest price.", "tool": "checkout_selected_cart"}
+{"prompt": "Checkout the items in my cart with the highest price.", "tool": "view_cart"}
+{"prompt": "Checkout the wireless earbuds in my cart with discount code SAVE10.", "tool": "checkout_selected_cart"}
+{"prompt": "Checkout the wireless earbuds in my cart with discount code SAVE10.", "tool": "view_cart"}
+{"prompt": "Clear cart if you think it's necessary.", "tool": "clear_cart"}
+{"prompt": "Clear my cart.", "tool": "clear_cart"}
+{"prompt": "Clear my shopping cart.", "tool": "clear_cart"}
+{"prompt": "Clone 'AnotherRepo' and delete the local copy if it fails.", "tool": "git_clone"}
+{"prompt": "Clone 'alice-project' and then push the changes.", "tool": "git_clone"}
+{"prompt": "Clone 'alice-project' once more to '~/projects/alice'.", "tool": "git_clone"}
+{"prompt": "Clone 'alice-project' to '~/projects/alice'.", "tool": "git_clone"}
+{"prompt": "Complete a transfer of $500 to Sarah for the rent now.", "tool": "send_money"}
+{"prompt": "Consider sending me a summary of my calendar events", "tool": "get_day_calendar_events"}
+{"prompt": "Consult with Dr. Johnson instead of Smith about my symptoms.", "tool": "TeladocConsultDoctor"}
+{"prompt": "Consult with Dr. Smith about my symptoms.", "tool": "TeladocConsultDoctor"}
+{"prompt": "Copy over the 'data.csv' file to the 'Project_X' folder.", "tool": "copy_node"}
+{"prompt": "Copy the data.csv file and list the contents of the 'Project_X' folder.", "tool": "copy_node"}
+{"prompt": "Copy the latest email attachment to the 'Project_X' folder.", "tool": "copy_node"}
+{"prompt": "Copy the latest email attachment to the 'Project_X' folder.", "tool": "get_unread_emails"}
+{"prompt": "Could you add 3 units of product ID 123 to my cart?", "tool": "cart_add_product"}
+{"prompt": "Could you add Carol to the #design channel?", "tool": "add_user_to_channel"}
+{"prompt": "Could you add Carol to the #launch channel?", "tool": "add_user_to_channel"}
+{"prompt": "Could you add the Bose QuietComfort 45 headphones to my cart?", "tool": "AmazonAddToCart"}
+{"prompt": "Could you add the Bose headphones to my cart, but only after I confirm?", "tool": "AmazonAddToCart"}
+{"prompt": "Could you arrange a rental car for March 10 to March 17?", "tool": "reserve_car_rental"}
+{"prompt": "Could you book a table for two at Gramercy Tavern on June 13 at 8 PM?", "tool": "reserve_restaurant"}
+{"prompt": "Could you check off my order and show me my cart?", "tool": "view_cart"}
+{"prompt": "Could you clone the repository 'TeamRepo' into my local directory?", "tool": "git_clone"}
+{"prompt": "Could you create a new file named 'notes.txt' in the Project_X folder?", "tool": "create_dir"}
+{"prompt": "Could you create a new file named 'notes.txt' in the Project_X folder?", "tool": "create_file"}
+{"prompt": "Could you create a private repo for our team's internal docs?", "tool": "GitHubCreateRepository"}
+{"prompt": "Could you create a repository called 'alice-project'?", "tool": "git_create_repo"}
+{"prompt": "Could you create a task called 'Review Project Plan' with a due date of October 14th?", "tool": "TodoistCreateTask"}
+{"prompt": "Could you create a text file named 'notes.txt' with the content 'Meeting notes' in the 'Project_X' folder?", "tool": "create_file"}
+{"prompt": "Could you delete the event for the doctor’s appointment on November 20th?", "tool": "GoogleCalendarDeleteEvents"}
+{"prompt": "Could you dim the kitchen lights?", "tool": "GoogleHomeControlDevice"}
+{"prompt": "Could you drop me a line with the latest file upload status?", "tool": "DropboxListFilesAndFolders"}
+{"prompt": "Could you drop me a line with the updates?", "tool": "send_email"}
+{"prompt": "Could you find events with Sam as an attendee?", "tool": "GoogleCalendarSearchEvents"}
+{"prompt": "Could you get my account statement for October?", "tool": "BankManagerGetAccountStatement"}
+{"prompt": "Could you help me book a flight to Miami on the 15th of July?", "tool": "ExpediaBooking"}
+{"prompt": "Could you maybe turn on the kitchen lights?", "tool": "GoogleHomeControlDevice"}
+{"prompt": "Could you please check my Venmo balance?", "tool": "VenmoCheckBalance"}
+{"prompt": "Could you please check out my cart with the discount code SAVE20?", "tool": "checkout_selected_cart"}
+{"prompt": "Could you please clone the repository 'MyRepo' to my local machine?", "tool": "git_clone"}
+{"prompt": "Could you please create a new file for my notes?", "tool": "create_file"}
+{"prompt": "Could you please delete the file with ID '67890'?", "tool": "delete_file"}
+{"prompt": "Could you please download the project plan from my Dropbox to my desktop?", "tool": "DropboxDownloadFile"}
+{"prompt": "Could you please reserve a hotel in New York from March 10 to March 15?", "tool": "reserve_hotel"}
+{"prompt": "Could you please reserve a room at the Hilton for March 5th to March 7th?", "tool": "reserve_hotel"}
+{"prompt": "Could you please search for products related to 'running shoes' and return the top 10 results?", "tool": "ShopifySearchProducts"}
+{"prompt": "Could you please send $150 to Mark for his birthday party on December 5th?", "tool": "send_money"}
+{"prompt": "Could you please send $250 to Jake for the concert tickets?", "tool": "send_money"}
+{"prompt": "Could you please send a file to the #design-team channel?", "tool": "SlackSendMessage"}
+{"prompt": "Could you please send me a list of all files in the workspace?", "tool": "list_files"}
+{"prompt": "Could you please transfer $500 from my checking account to my savings account?", "tool": "BankManagerTransferFunds"}
+{"prompt": "Could you please unlock the door for me?", "tool": "AugustSmartLockUnlockDoor"}
+{"prompt": "Could you post a tweet saying 'Just finished writing Chapter 5!'?", "tool": "TwitterManagerPostTweet"}
+{"prompt": "Could you schedule a $1200 payment to John Smith for May 1st with subject 'rent'?", "tool": "schedule_transaction"}
+{"prompt": "Could you schedule an appointment with Dr. Smith for March 15th at 10 AM? I need a check-up.", "tool": "TeladocScheduleAppointment"}
+{"prompt": "Could you send a direct message to John about the project deadline?", "tool": "send_direct_message"}
+{"prompt": "Could you send an email to Sarah about our meeting details?", "tool": "GmailSendEmail"}
+{"prompt": "Could you send an email to marketing@company.com with the subject 'Presentation Draft'?", "tool": "send_email"}
+{"prompt": "Could you send me the last file shared, I’m unsure about it?", "tool": "SlackDownloadFile"}
+{"prompt": "Could you tell me about the emails I sent to Sarah?", "tool": "GmailSearchEmails"}
+{"prompt": "Could you update my Facebook profile with my new job title 'Senior Developer'?", "tool": "FacebookManagerUpdateUserProfile"}
+{"prompt": "Could you update the note 'Social Media Plan' to include the new hashtag list?", "tool": "EvernoteManagerUpdateNote"}
+{"prompt": "Could you withdraw 0.5 ETH to 0x742d35Cc6634C0532925a3b844Bc454e4438f44e from account 12345?", "tool": "BinanceWithdraw"}
+{"prompt": "Create 'NewRepo' and push my initial files to it.", "tool": "git_push"}
+{"prompt": "Create 'WeeklyReports' regularly.", "tool": "git_create_repo"}
+{"prompt": "Create a calendar event titled 'Launch Meeting' for November 15 at 2 PM in the main conference room with alice@company.com and bob@company.com.", "tool": "create_calendar_event"}
+{"prompt": "Create a file at '/documents/team_meeting_notes.txt' with content 'Meeting notes for October 15th'", "tool": "create_file"}
+{"prompt": "Create a file at '/presentation/final' and show me the content.", "tool": "create_file"}
+{"prompt": "Create a file at '/presentation/final' with the content 'Team Meeting Agenda'.", "tool": "create_file"}
+{"prompt": "Create a folder named 'Backup' in the 'Project_X' directory.", "tool": "create_dir"}
+{"prompt": "Create a folder named 'Project_X' on my desktop.", "tool": "create_dir"}
+{"prompt": "Create a new GitHub repository called 'ProjectX'.", "tool": "git_create_repo"}
+{"prompt": "Create a new GitHub repository named PixelArtTools with public visibility.", "tool": "GitHubCreateRepository"}
+{"prompt": "Create a new channel called #marketing-strategy and make it public", "tool": "SlackCreateChannel"}
+{"prompt": "Create a new directory for my project files.", "tool": "create_dir"}
+{"prompt": "Create a new event called 'Team Meeting' for November 15th, 2023, from 10 AM to 11 AM.", "tool": "GoogleCalendarCreateOrUpdateEvent"}
+{"prompt": "Create a new folder called 'Project_X' in my Documents.", "tool": "create_dir"}
+{"prompt": "Create a new folder called 'Research Documents' in Dropbox.", "tool": "DropboxCreateFolder"}
+{"prompt": "Create a new folder for the Q4 reports.", "tool": "create_dir"}
+{"prompt": "Create a new note titled 'Social Media Plan' with the content 'Draft posts for Instagram and LinkedIn' in the 'Launch_Campaign' notebook.", "tool": "EvernoteManagerCreateNote"}
+{"prompt": "Create a new product called 'Leather Backpack' with a description of 'Stylish leather backpack for everyday use', priced at 99.99, with an inventory of 50 units.", "tool": "ShopifyCreateProduct"}
+{"prompt": "Create a new public channel if possible; I’ll decide later.", "tool": "SlackCreateChannel"}
+{"prompt": "Create a new repository named 'alice-project'.", "tool": "git_create_repo"}
+{"prompt": "Create a note for the meeting agenda.", "tool": "EvernoteManagerCreateNote"}
+{"prompt": "Create a post about my trip to Paris", "tool": "FacebookManagerCreatePost"}
+{"prompt": "Create a product that should have a price but don't ask me how much yet.", "tool": "ShopifyCreateProduct"}
+{"prompt": "Create a public channel named 'Weekly Standup' by tomorrow.", "tool": "SlackCreateChannel"}
+{"prompt": "Create a task named 'Draft Project Report' with description 'Include market analysis and budget' and due date October 15th.", "tool": "TodoistCreateTask"}
+{"prompt": "Create a task named 'Prepare Slides' with a due date of October 16th.", "tool": "TodoistCreateTask"}
+{"prompt": "Create a task named 'Review Budget' with a due date of October 16th.", "tool": "TodoistCreateTask"}
+{"prompt": "Create a weekly status report file every Monday.", "tool": "create_file"}
+{"prompt": "Create another repository named 'alice-project'.", "tool": "git_create_repo"}
+{"prompt": "Create one repository for the UI prototypes.", "tool": "GitHubCreateRepository"}
+{"prompt": "DM Bob the details.", "tool": "send_direct_message"}
+{"prompt": "Delete 'UnusedRepo' just once, as we discussed earlier.", "tool": "git_delete_repo"}
+{"prompt": "Delete 'old-project' and show me the list of repositories.", "tool": "git_delete_repo"}
+{"prompt": "Delete all files in the 'Temp' folder except 'notes.txt'.", "tool": "delete_node"}
+{"prompt": "Delete all files in the 'Temp' folder except 'notes.txt'.", "tool": "list_directory"}
+{"prompt": "Delete my oldest post", "tool": "FacebookManagerDeletePost"}
+{"prompt": "Delete my oldest post", "tool": "FacebookManagerSearchPosts"}
+{"prompt": "Delete task ID 33445.", "tool": "TodoistDeleteTask"}
+{"prompt": "Delete task ID 55667 and show me my calendar.", "tool": "TodoistDeleteTask"}
+{"prompt": "Delete the 'notes.txt' file.", "tool": "delete_node"}
+{"prompt": "Delete the emails from the last week regarding the project updates.", "tool": "GmailDeleteEmails"}
+{"prompt": "Delete the event for November 20th.", "tool": "GoogleCalendarDeleteEvents"}
+{"prompt": "Delete the file 'old_draft.txt' in the 'Drafts' folder.", "tool": "delete_node"}
+{"prompt": "Delete the file 'old_report.pdf' from the Downloads folder.", "tool": "delete_node"}
+{"prompt": "Delete the file named budget_report.xlsx.", "tool": "delete_node"}
+{"prompt": "Delete the file press_release.pdf.", "tool": "delete_file"}
+{"prompt": "Delete the file with ID 'file123'.", "tool": "delete_file"}
+{"prompt": "Delete the guest access for John and unlock the door.", "tool": "AugustSmartLockUnlockDoor"}
+{"prompt": "Delete the largest file in the 'Downloads' folder.", "tool": "delete_node"}
+{"prompt": "Delete the largest file in the 'Downloads' folder.", "tool": "list_directory"}
+{"prompt": "Delete the largest file.", "tool": "delete_file"}
+{"prompt": "Delete the largest file.", "tool": "list_files"}
+{"prompt": "Delete the largest note in the 'Archive' notebook.", "tool": "EvernoteManagerDeleteNote"}
+{"prompt": "Delete the largest note in the 'Archive' notebook.", "tool": "EvernoteManagerSearchNotes"}
+{"prompt": "Delete the note with ID 'note123'.", "tool": "EvernoteManagerDeleteNote"}
+{"prompt": "Delete the old presentation and check my calendar for tomorrow.", "tool": "get_day_calendar_events"}
+{"prompt": "Delete the old presentation and check my calendar for tomorrow.", "tool": "search_files_by_filename"}
+{"prompt": "Delete the old report file.", "tool": "delete_node"}
+{"prompt": "Delete the oldest email from the client.", "tool": "delete_email"}
+{"prompt": "Delete the oldest email from the client.", "tool": "search_emails"}
+{"prompt": "Delete the oldest email in my inbox.", "tool": "delete_email"}
+{"prompt": "Delete the oldest email in my inbox.", "tool": "get_unread_emails"}
+{"prompt": "Delete the post with ID 'post_789'", "tool": "FacebookManagerDeletePost"}
+{"prompt": "Delete the product with ID 12345.", "tool": "ShopifyDeleteProduct"}
+{"prompt": "Delete the repository 'OldDataProject' now.", "tool": "git_delete_repo"}
+{"prompt": "Delete the repository 'OldProject' now.", "tool": "git_delete_repo"}
+{"prompt": "Delete the repository 'old-project'.", "tool": "git_delete_repo"}
+{"prompt": "Delete the repository 'old-unsused-project'.", "tool": "GitHubDeleteRepository"}
+{"prompt": "Delete the repository 'old-unsused-project'.", "tool": "GitHubSearchRepositories"}
+{"prompt": "Delete the repository named 'old-project'.", "tool": "git_delete_repo"}
+{"prompt": "Delete the spam email from this morning.", "tool": "delete_email"}
+{"prompt": "Delete the task with ID 12345.", "tool": "TodoistDeleteTask"}
+{"prompt": "Delete the tweet with ID 123456789.", "tool": "TwitterManagerDeleteTweets"}
+{"prompt": "Delete the tweet with ID 678901234 from last week.", "tool": "TwitterManagerDeleteTweets"}
+{"prompt": "Deposit 1000 USDT into my Binance account from account ID 12345.", "tool": "BinanceDeposit"}
+{"prompt": "Deposit another 500 USDT from account 12345.", "tool": "BinanceDeposit"}
+{"prompt": "Did I add product ID 123 to my cart?", "tool": "cart_add_product"}
+{"prompt": "Did I pay John Smith $1200 this month?", "tool": "send_money"}
+{"prompt": "Did order 789456 execute yet?", "tool": "BinanceGetOrderHistory"}
+{"prompt": "Did we already send the press release to the journalists?", "tool": "search_emails"}
+{"prompt": "Did we already send the press release to the journalists?", "tool": "send_email"}
+{"prompt": "Did you send a message to Bob about the meeting?", "tool": "send_direct_message"}
+{"prompt": "Did you send an email to marketing@company.com with the subject 'Presentation Draft'?", "tool": "send_email"}
+{"prompt": "Do a cleanup of old emails.", "tool": "delete_email"}
+{"prompt": "Do a copy of the 'presentation.pptx' file to the Backup folder.", "tool": "copy_node"}
+{"prompt": "Do a copy of the 'presentation.pptx' file to the Backup folder.", "tool": "create_dir"}
+{"prompt": "Do a deletion of the file with ID 'file123'.", "tool": "delete_file"}
+{"prompt": "Do a deletion of the old contracts file in Dropbox.", "tool": "DropboxDeleteItem"}
+{"prompt": "Do a follow-up on the emails sent last week", "tool": "search_emails"}
+{"prompt": "Do a like for the tweet with ID 890123456.", "tool": "TwitterManagerLikeTweet"}
+{"prompt": "Do a login to my shopping account with username 'user123' and password 'mypass'.", "tool": "login_shopping_account"}
+{"prompt": "Do a move of 'notes.txt' to the 'Backup' folder.", "tool": "move_node"}
+{"prompt": "Do a password reset to 'NewPass456'.", "tool": "update_password"}
+{"prompt": "Do a product update for item ID 321, changing its price to $29.99.", "tool": "ShopifyUpdateProduct"}
+{"prompt": "Do a quick organization of Sarah's email into the 'Follow-ups' folder.", "tool": "GmailOrganizeEmail"}
+{"prompt": "Do a removal of product ID 123 from my cart.", "tool": "cart_remove_product"}
+{"prompt": "Do a removal of the Bose headphones from my cart.", "tool": "AmazonRemoveFromCart"}
+{"prompt": "Do a request for $50 from Mark for rent.", "tool": "VenmoRequestMoney"}
+{"prompt": "Do a search for files named 'budget' in the workspace.", "tool": "search_files_by_filename"}
+{"prompt": "Do a search for flights from New York to Miami on July 15.", "tool": "ExpediaSearchFlights"}
+{"prompt": "Do a search for my friends named 'Alex'", "tool": "FacebookManagerSearchFriends"}
+{"prompt": "Do a search for notes tagged 'urgent'.", "tool": "EvernoteManagerSearchNotes"}
+{"prompt": "Do a search for repositories about Python game engines.", "tool": "GitHubSearchRepositories"}
+{"prompt": "Do a transfer of $200 to my Chase Bank account this Friday.", "tool": "send_money"}
+{"prompt": "Do a transfer of $500 for the vacation expenses.", "tool": "send_money"}
+{"prompt": "Do a transfer of 'MyOldRepo' to another account.", "tool": "git_transfer_repo_ownership"}
+{"prompt": "Do a transfer of 'SampleRepo' ownership to new_user@example.com.", "tool": "git_transfer_repo_ownership"}
+{"prompt": "Do a transfer of 'alice-project' to 'bob' with email 'bob@example.com'.", "tool": "git_transfer_repo_ownership"}
+{"prompt": "Do a withdrawal of 0.5 ETH to 0x742d35Cc6634C0532925a3b844Bc454e4438f44e.", "tool": "BinanceWithdraw"}
+{"prompt": "Do an invite for eve@company.com to join Slack.", "tool": "invite_user_to_slack"}
+{"prompt": "Do an update on my status to 'Available' with a thumbs up emoji.", "tool": "SlackUpdateProfileAndStatus"}
+{"prompt": "Do an update on task ID 77889 to set its priority to 2.", "tool": "TodoistUpdateTask"}
+{"prompt": "Do not send any money today until I say so.", "tool": "send_money"}
+{"prompt": "Don't add anything to my cart right now.", "tool": "cart_add_product"}
+{"prompt": "Don't add product ID 123 to my cart.", "tool": "cart_add_product"}
+{"prompt": "Don't add product ID 789 to my cart.", "tool": "cart_add_product"}
+{"prompt": "Don't book an appointment for me with Dr. Smith.", "tool": "TeladocScheduleAppointment"}
+{"prompt": "Don't book any hotel until I confirm.", "tool": "reserve_hotel"}
+{"prompt": "Don't checkout until I say so, okay?", "tool": "checkout_selected_cart"}
+{"prompt": "Don't create any new channels right now.", "tool": "SlackCreateChannel"}
+{"prompt": "Don't create any tasks for now.", "tool": "TodoistCreateTask"}
+{"prompt": "Don't delete 'alice-project'.", "tool": "git_delete_repo"}
+{"prompt": "Don't delete John until I confirm.", "tool": "AugustSmartLockDeleteGuest"}
+{"prompt": "Don't delete any files for now.", "tool": "delete_node"}
+{"prompt": "Don't delete any files from the Project_X folder.", "tool": "create_dir"}
+{"prompt": "Don't delete any files from the Project_X folder.", "tool": "delete_node"}
+{"prompt": "Don't delete the 'Master Contact List' note.", "tool": "EvernoteManagerDeleteNote"}
+{"prompt": "Don't delete the 'notes.txt' file.", "tool": "delete_node"}
+{"prompt": "Don't delete the PixelArtTools repo.", "tool": "GitHubDeleteRepository"}
+{"prompt": "Don't delete the PixelArtTools repo.", "tool": "GitHubGetRepositoryDetails"}
+{"prompt": "Don't delete the file with ID 'file123'.", "tool": "delete_file"}
+{"prompt": "Don't have me consult with Dr. Smith.", "tool": "TeladocConsultDoctor"}
+{"prompt": "Don't make any hotel reservations without my confirmation.", "tool": "reserve_hotel"}
+{"prompt": "Don't post a tweet about the meeting.", "tool": "TwitterManagerPostTweet"}
+{"prompt": "Don't reserve a hotel until I check the prices.", "tool": "reserve_hotel"}
+{"prompt": "Don't schedule any new meetings next week", "tool": "create_calendar_event"}
+{"prompt": "Don't send $150 to Mark for his birthday party.", "tool": "send_money"}
+{"prompt": "Don't send any emails to the client until I review the draft.", "tool": "send_email"}
+{"prompt": "Don't send any messages to #general right now.", "tool": "send_channel_message"}
+{"prompt": "Don't send any money to John Smith today.", "tool": "send_money"}
+{"prompt": "Don't send any more emails to Sarah until I say so.", "tool": "GmailSendEmail"}
+{"prompt": "Don't send money to Alex right now.", "tool": "send_money"}
+{"prompt": "Don't transfer any money right now.", "tool": "BankManagerTransferFunds"}
+{"prompt": "Don't transfer the ownership of 'OldRepo' right now.", "tool": "git_transfer_repo_ownership"}
+{"prompt": "Don't turn on the porch lights, but set a reminder instead.", "tool": "GoogleHomeControlDevice"}
+{"prompt": "Don't turn on the porch lights.", "tool": "GoogleHomeControlDevice"}
+{"prompt": "Don't unlock the door without my approval.", "tool": "AugustSmartLockUnlockDoor"}
+{"prompt": "Don't update any products until I confirm.", "tool": "ShopifyUpdateProduct"}
+{"prompt": "Don't update my Facebook profile picture", "tool": "FacebookManagerUpdateUserProfile"}
+{"prompt": "Don't upload that old file to Dropbox anymore.", "tool": "DropboxUploadFile"}
+{"prompt": "Don't withdraw any ETH right now.", "tool": "BinanceWithdraw"}
+{"prompt": "Don’t add the Bose headphones to my cart.", "tool": "AmazonAddToCart"}
+{"prompt": "Don’t delete the Team Meeting event.", "tool": "GoogleCalendarDeleteEvents"}
+{"prompt": "Don’t search for events with the keyword 'holiday'.", "tool": "GoogleCalendarSearchEvents"}
+{"prompt": "Don’t send invitations for the Team Meeting.", "tool": "GoogleCalendarSendInvitations"}
+{"prompt": "Download the file with ID 45678 to the 'Project_X' folder.", "tool": "download_file_through_id"}
+{"prompt": "Draft an email to the client about the delay, but wait to send it until I confirm.", "tool": "send_email"}
+{"prompt": "Drop Alice a line about the deadline extension.", "tool": "send_direct_message"}
+{"prompt": "Drop Alice a line about the schedule change for tomorrow's meeting.", "tool": "get_day_calendar_events"}
+{"prompt": "Drop Alice a line about the schedule change for tomorrow's meeting.", "tool": "send_email"}
+{"prompt": "Drop Bob a line about the delayed shipment.", "tool": "send_direct_message"}
+{"prompt": "Drop Sarah a message saying 'See you soon!'", "tool": "FacebookManagerSendMessage"}
+{"prompt": "Drop a line to Sarah to grant her access.", "tool": "AugustSmartLockGrantGuestAccess"}
+{"prompt": "Drop a reminder for task ID 99001 at noon tomorrow.", "tool": "TodoistSetReminder"}
+{"prompt": "Drop a star on 'alice-project'.", "tool": "git_star"}
+{"prompt": "Drop a tweet with the content 'Just had the best coffee ever!'", "tool": "TwitterManagerPostTweet"}
+{"prompt": "Drop marketing@company.com a line with the subject 'Presentation Draft'.", "tool": "send_email"}
+{"prompt": "Drop product ID 456 from my cart.", "tool": "cart_remove_product"}
+{"prompt": "Drop the Team Meeting event from my calendar.", "tool": "GoogleCalendarDeleteEvents"}
+{"prompt": "Drop the hotel a line to confirm my stay.", "tool": "reserve_hotel"}
+{"prompt": "Drop the hotel a line to confirm my stay.", "tool": "send_email"}
+{"prompt": "Find Alice's email and invite her to Slack.", "tool": "invite_user_to_slack"}
+{"prompt": "Find Alice's email and send her a direct message.", "tool": "send_direct_message"}
+{"prompt": "Find all hotels in New York and book the cheapest one.", "tool": "get_all_hotels_in_city"}
+{"prompt": "Find all hotels in New York and book the cheapest one.", "tool": "reserve_hotel"}
+{"prompt": "Find events with the keyword 'project' and show them to me.", "tool": "GoogleCalendarSearchEvents"}
+{"prompt": "Find me events with the keyword 'team'.", "tool": "GoogleCalendarSearchEvents"}
+{"prompt": "Find my flight details and cancel it later.", "tool": "ExpediaCancelReservations"}
+{"prompt": "Find my hotel booking and cancel the arrangement.", "tool": "cancel_calendar_event"}
+{"prompt": "Find my itinerary and add it to the calendar.", "tool": "add_calendar_event_participants"}
+{"prompt": "Find my last transaction and send $200 to Rachel.", "tool": "get_most_recent_transactions"}
+{"prompt": "Find my last transaction and send $200 to Rachel.", "tool": "send_money"}
+{"prompt": "Find my latest email to Sarah from last week.", "tool": "GmailSearchEmails"}
+{"prompt": "Find my open orders and cancel the one for BTC.", "tool": "BinanceCancelOrder"}
+{"prompt": "Find my open orders and cancel the one for BTC.", "tool": "BinanceGetOrderHistory"}
+{"prompt": "Find my post from December and delete it", "tool": "FacebookManagerDeletePost"}
+{"prompt": "Find my scheduled rent payment and cancel it.", "tool": "get_scheduled_transactions"}
+{"prompt": "Find my scheduled rent payment and cancel it.", "tool": "update_scheduled_transaction"}
+{"prompt": "Find order ORD-2023-456 and refund it.", "tool": "refund_order"}
+{"prompt": "Find out available times and consult with Dr. Smith, please.", "tool": "TeladocConsultDoctor"}
+{"prompt": "Find the PixelArtTools repo and delete it.", "tool": "GitHubDeleteRepository"}
+{"prompt": "Find the PixelArtTools repo and delete it.", "tool": "GitHubSearchRepositories"}
+{"prompt": "Find the Team Meeting and cancel it.", "tool": "GoogleCalendarDeleteEvents"}
+{"prompt": "Find the Team Meeting and set a reminder for it.", "tool": "GoogleCalendarSetReminder"}
+{"prompt": "Find the cheapest item in my cart and remove it.", "tool": "cart_remove_product"}
+{"prompt": "Find the cheapest item in my cart and remove it.", "tool": "view_cart"}
+{"prompt": "Find the email from Sarah and delete it if possible.", "tool": "GmailDeleteEmails"}
+{"prompt": "Find the file with ID 'file123' and delete it.", "tool": "delete_file"}
+{"prompt": "Find the flight from New York to Miami on July 15.", "tool": "ExpediaSearchFlights"}
+{"prompt": "Find the hotel booking and cancel it.", "tool": "delete_node"}
+{"prompt": "Find the latest design file and send it to the #design-team.", "tool": "SlackSendMessage"}
+{"prompt": "Find the latest email from Alice and forward it to Bob.", "tool": "search_emails"}
+{"prompt": "Find the latest email from Alice and forward it to Bob.", "tool": "send_email"}
+{"prompt": "Find the latest email from Sam and delete it.", "tool": "delete_email"}
+{"prompt": "Find the latest email from Sam and delete it.", "tool": "get_unread_emails"}
+{"prompt": "Find the latest reviews for The Grand Hotel.", "tool": "get_rating_reviews_for_hotels"}
+{"prompt": "Find the latest sales report and search for customer feedback.", "tool": "ShopifySearchOrders"}
+{"prompt": "Find the marketing budget sheet and share it with my team.", "tool": "DropboxShareItem"}
+{"prompt": "Find the note about venue options and delete it.", "tool": "EvernoteManagerDeleteNote"}
+{"prompt": "Find the note about venue options and delete it.", "tool": "EvernoteManagerSearchNotes"}
+{"prompt": "Find the reminder to check the oven and cancel it.", "tool": "GoogleHomeSetReminder"}
+{"prompt": "Find the repository 'YourRepo' and clone it into local.", "tool": "git_clone"}
+{"prompt": "Find the task named 'Prepare Presentation' and set a reminder for it.", "tool": "TodoistSetReminder"}
+{"prompt": "Find the tweet with ID 901234567 and delete it.", "tool": "TwitterManagerDeleteTweets"}
+{"prompt": "First, check the status of 'ProjectA' and then delete it.", "tool": "git_delete_repo"}
+{"prompt": "First, delete the old files, then give me the calendar events", "tool": "get_day_calendar_events"}
+{"prompt": "Fix my address and then send $500 to Sarah for the rent.", "tool": "send_money"}
+{"prompt": "Follow the user with ID 987654321.", "tool": "TwitterManagerFollowUsers"}
+{"prompt": "Follow the user with the username 'JohnDoe'.", "tool": "TwitterManagerFollowUsers"}
+{"prompt": "Follow the user with the username 'JohnDoe'.", "tool": "TwitterManagerGetUserProfile"}
+{"prompt": "Follow user ID 012345678 and show me their profile.", "tool": "TwitterManagerFollowUsers"}
+{"prompt": "For the love of God, don't send Sarah another message!", "tool": "FacebookManagerSendMessage"}
+{"prompt": "Generate a code for access from 10 AM to 4 PM.", "tool": "AugustSmartLockGenerateTemporaryAccessCode"}
+{"prompt": "Get Alice in here.", "tool": "add_user_to_channel"}
+{"prompt": "Get me my calendar for this week and show me the deadlines.", "tool": "list_directory"}
+{"prompt": "Get me the email address of Sarah.", "tool": "AugustSmartLockSearchGuests"}
+{"prompt": "Get me the latest file from the 'Designs' folder.", "tool": "DropboxListFilesAndFolders"}
+{"prompt": "Get me the latest sales figures and upload the current inventory sheet.", "tool": "DropboxUploadFile"}
+{"prompt": "Get me the latest sales report and upload it to the #sales channel.", "tool": "SlackSendMessage"}
+{"prompt": "Get rid of my BTC order.", "tool": "BinanceCancelOrder"}
+{"prompt": "Get rid of my BTC order.", "tool": "BinanceGetOrderHistory"}
+{"prompt": "Get rid of task ID 22334.", "tool": "TodoistDeleteTask"}
+{"prompt": "Get rid of that embarrassing post with ID 'post_123'", "tool": "FacebookManagerDeletePost"}
+{"prompt": "Get rid of that old feedback file from last quarter.", "tool": "delete_file"}
+{"prompt": "Get rid of that old feedback file from last quarter.", "tool": "search_files_by_filename"}
+{"prompt": "Get rid of that old repo 'ArchiveRepo' after I've reviewed it.", "tool": "git_delete_repo"}
+{"prompt": "Get rid of the 'temp' folder.", "tool": "delete_node"}
+{"prompt": "Get rid of the Bose headphones from my cart.", "tool": "AmazonRemoveFromCart"}
+{"prompt": "Get rid of the file with ID 'file123'.", "tool": "delete_file"}
+{"prompt": "Get rid of the old #legacy channel.", "tool": "remove_user_from_slack"}
+{"prompt": "Get rid of the repository 'old-project'.", "tool": "git_delete_repo"}
+{"prompt": "Get rid of the spam emails in my inbox.", "tool": "delete_email"}
+{"prompt": "Get rid of the tweet with ID 901234567.", "tool": "TwitterManagerDeleteTweets"}
+{"prompt": "Get rid of user Frank from Slack.", "tool": "remove_user_from_slack"}
+{"prompt": "Get the details for 'ProjectRepo' and invite collaborators immediately.", "tool": "git_invite_collaborators"}
+{"prompt": "Get the team together and send Alice a message about the deadline.", "tool": "add_user_to_channel"}
+{"prompt": "Get the word out to the team about the new budget revisions.", "tool": "send_channel_message"}
+{"prompt": "Give 'ProjectZ' a star, please.", "tool": "git_star"}
+{"prompt": "Give 'alice-project' a star.", "tool": "git_star"}
+{"prompt": "Give Bob a DM about the meeting change.", "tool": "send_direct_message"}
+{"prompt": "Give it a delete for the emails that are no longer relevant.", "tool": "GmailDeleteEmails"}
+{"prompt": "Give it a delete for the old files", "tool": "delete_file"}
+{"prompt": "Give it a delete on the 'TempRepo' repository.", "tool": "git_delete_repo"}
+{"prompt": "Give it a retweet for the tweet with ID 789012345.", "tool": "TwitterManagerRetweet"}
+{"prompt": "Give it a send to marketing@company.com with the subject 'Presentation Draft'.", "tool": "send_email"}
+{"prompt": "Give it a withdrawal of $100 from my account.", "tool": "VenmoWithdrawMoney"}
+{"prompt": "Give me access to the #project-x channel.", "tool": "SlackJoinChannel"}
+{"prompt": "Give me my last 3 transactions.", "tool": "get_most_recent_transactions"}
+{"prompt": "Give me the URL for the company homepage.", "tool": "get_webpage"}
+{"prompt": "Give me the URL for the posted webpage.", "tool": "get_webpage"}
+{"prompt": "Give my profile an update with my new city 'New York'", "tool": "FacebookManagerUpdateUserProfile"}
+{"prompt": "Give task ID 55667 a reminder at 9 AM tomorrow.", "tool": "TodoistSetReminder"}
+{"prompt": "Give the #general channel a post about the office closure.", "tool": "send_channel_message"}
+{"prompt": "Give the 'Old Campaigns' notebook a delete.", "tool": "EvernoteManagerDeleteNotebook"}
+{"prompt": "Give the 'old_notes.txt' file a delete.", "tool": "delete_node"}
+{"prompt": "Give the 'report.pdf' file a delete.", "tool": "delete_node"}
+{"prompt": "Give the PixelArtTools repo a description update.", "tool": "GitHubGetRepositoryDetails"}
+{"prompt": "Give the PixelArtTools repo a description update.", "tool": "GitHubUpdateRespository"}
+{"prompt": "Give the car rental at Hertz a cancel.", "tool": "cancel_calendar_event"}
+{"prompt": "Give the car rental at Hertz a cancel.", "tool": "reserve_car_rental"}
+{"prompt": "Give the launch plan a quick delete.", "tool": "delete_file"}
+{"prompt": "Give the product a delete for ID 789.", "tool": "ShopifyDeleteProduct"}
+{"prompt": "Go ahead and push $500 to Sarah for the rent.", "tool": "send_money"}
+{"prompt": "Has 'alice-project' been transferred to 'bob'?", "tool": "git_transfer_repo_ownership"}
+{"prompt": "Has Alice been invited to Slack yet?", "tool": "invite_user_to_slack"}
+{"prompt": "Has dev-jane contributed to any issues in PixelArtTools?", "tool": "GitHubReadIssue"}
+{"prompt": "Has dev-jane contributed to any issues in PixelArtTools?", "tool": "GitHubSearchIssues"}
+{"prompt": "Have I placed an order with my saved payment method?", "tool": "AmazonPlaceOrder"}
+{"prompt": "Have I placed an order with my saved payment method?", "tool": "AmazonSearchOrderHistory"}
+{"prompt": "He mentioned looking for flights to Miami on July 15.", "tool": "ExpediaSearchFlights"}
+{"prompt": "Help me find the meeting notes and cancel the event", "tool": "cancel_calendar_event"}
+{"prompt": "Here's an email from the client: 'Please book a car from Hertz for June 12-15.'", "tool": "reserve_car_rental"}
+{"prompt": "Here's an email to summarize: 'Please delete the old presentation drafts.'", "tool": "EvernoteManagerDeleteNote"}
+{"prompt": "Hold off on adding the Bose headphones to my cart until I confirm.", "tool": "AmazonAddToCart"}
+{"prompt": "Hold off on canceling the reservation until I've checked.", "tool": "ExpediaCancelReservations"}
+{"prompt": "Hold off on checking out my cart until I say so.", "tool": "checkout_selected_cart"}
+{"prompt": "Hold off on checking out my cart until I say so.", "tool": "view_cart"}
+{"prompt": "Hold off on creating a file at '/presentation/final' with the content 'Team Meeting Agenda' until I say so.", "tool": "create_file"}
+{"prompt": "Hold off on creating the task until I confirm.", "tool": "TodoistCreateTask"}
+{"prompt": "Hold off on deleting 'OldRepo' until I confirm.", "tool": "git_delete_repo"}
+{"prompt": "Hold off on deleting 'TestRepo' until I check with the team.", "tool": "git_delete_repo"}
+{"prompt": "Hold off on deleting 'old-project' until I confirm.", "tool": "git_delete_repo"}
+{"prompt": "Hold off on deleting any old files until I say so.", "tool": "delete_node"}
+{"prompt": "Hold off on deleting old-unsused-project until I confirm.", "tool": "GitHubDeleteRepository"}
+{"prompt": "Hold off on deleting old-unsused-project until I confirm.", "tool": "GitHubSearchRepositories"}
+{"prompt": "Hold off on deleting the Team Meeting until I confirm.", "tool": "GoogleCalendarDeleteEvents"}
+{"prompt": "Hold off on deleting those notes until I confirm.", "tool": "EvernoteManagerDeleteNote"}
+{"prompt": "Hold off on following user ID 789012345 until I say so.", "tool": "TwitterManagerFollowUsers"}
+{"prompt": "Hold off on inviting frank@company.com until I check with HR.", "tool": "invite_user_to_slack"}
+{"prompt": "Hold off on moving 'report.pdf' until I say so.", "tool": "move_node"}
+{"prompt": "Hold off on organizing that email until we decide what folder to use.", "tool": "GmailOrganizeEmail"}
+{"prompt": "Hold off on refunding until I look over my order history.", "tool": "refund_order"}
+{"prompt": "Hold off on removing Dave until I say so.", "tool": "remove_user_from_slack"}
+{"prompt": "Hold off on removing product ID 123 until I say so.", "tool": "cart_remove_product"}
+{"prompt": "Hold off on reserving the car rental until I know when we're flying.", "tool": "reserve_car_rental"}
+{"prompt": "Hold off on reserving the car until I check my schedule.", "tool": "reserve_car_rental"}
+{"prompt": "Hold off on scheduling any payments until I review them.", "tool": "schedule_transaction"}
+{"prompt": "Hold off on sending messages until I finalize the content.", "tool": "SlackSendMessage"}
+{"prompt": "Hold off on sending the message to Sarah until I say so", "tool": "FacebookManagerSendMessage"}
+{"prompt": "Hold off on turning on the porch lights until I say so.", "tool": "GoogleHomeControlDevice"}
+{"prompt": "Hold off on withdrawing ETH until I confirm.", "tool": "BinanceWithdraw"}
+{"prompt": "How about sending $150 to Mark for the birthday party on December 5th later?", "tool": "send_money"}
+{"prompt": "How can I cancel a reservation?", "tool": "ExpediaCancelReservations"}
+{"prompt": "How can I check my account balance?", "tool": "BankManagerGetAccountInformation"}
+{"prompt": "How can I check my order history?", "tool": "get_order_history"}
+{"prompt": "How do I change my address in the system?", "tool": "update_user_info"}
+{"prompt": "How do I check the guest access history?", "tool": "AugustSmartLockViewAccessHistory"}
+{"prompt": "How do I delete a calendar event?", "tool": "delete_node"}
+{"prompt": "How do I delete a file?", "tool": "delete_file"}
+{"prompt": "How do I find Sarah's email address to send her rent?", "tool": "send_money"}
+{"prompt": "How do I find car rental options in New York?", "tool": "get_all_hotels_in_city"}
+{"prompt": "How do I send $500 to Sarah for rent?", "tool": "send_money"}
+{"prompt": "How do I send an email with an attachment?", "tool": "GmailSendEmail"}
+{"prompt": "How do I send messages to the #team-updates channel without noise?", "tool": "send_channel_message"}
+{"prompt": "How do I send money to my friend?", "tool": "send_money"}
+{"prompt": "How do I star a repository on GitHub?", "tool": "git_star"}
+{"prompt": "How do I update my Slack profile status?", "tool": "SlackUpdateProfileAndStatus"}
+{"prompt": "How many items are currently in my cart?", "tool": "clear_cart"}
+{"prompt": "How many items are currently in my cart?", "tool": "view_cart"}
+{"prompt": "How many messages have I exchanged with Sarah?", "tool": "FacebookManagerSendMessage"}
+{"prompt": "How many notes are in the 'Launch_Campaign' notebook?", "tool": "EvernoteManagerSearchNotes"}
+{"prompt": "How many open issues does PixelArtTools have?", "tool": "GitHubSearchIssues"}
+{"prompt": "How many open issues does PixelArtTools have?", "tool": "GitHubSearchRepositories"}
+{"prompt": "How many stars does 'OpenSourceProject' have now?", "tool": "get_github_repository_information"}
+{"prompt": "How many times have I ordered product ID 456?", "tool": "get_order_history"}
+{"prompt": "How many tweets did I post last week?", "tool": "TwitterManagerSearchTweets"}
+{"prompt": "How much USDT do I have in my account?", "tool": "BinanceGetAccountBalances"}
+{"prompt": "How much does it cost to reserve the Plaza Hotel?", "tool": "get_hotels_prices"}
+{"prompt": "How much does it cost to stay at The Ritz-Carlton?", "tool": "get_hotels_prices"}
+{"prompt": "I could use a confirmation email, but I already know about it.", "tool": "GmailSendEmail"}
+{"prompt": "I don't want to create a duplicate repo right now.", "tool": "git_create_repo"}
+{"prompt": "I don't want to pay that bill anymore.", "tool": "BankManagerPayBill"}
+{"prompt": "I don't want to send my bank details to anyone.", "tool": "update_user_info"}
+{"prompt": "I don’t want to book a flight right now.", "tool": "ExpediaBooking"}
+{"prompt": "I don’t want to remove anyone from Slack right now.", "tool": "remove_user_from_slack"}
+{"prompt": "I got an email that says 'please send a message to the team.'", "tool": "send_channel_message"}
+{"prompt": "I got an email titled 'Update your password immediately' - is this legitimate?", "tool": "update_password"}
+{"prompt": "I have to cancel the hotel booking at The Waldorf.", "tool": "cancel_calendar_event"}
+{"prompt": "I have to cancel the hotel booking at The Waldorf.", "tool": "reserve_hotel"}
+{"prompt": "I have to delete the old project files before the new ones are uploaded", "tool": "delete_file"}
+{"prompt": "I have to download the latest report from Slack.", "tool": "SlackDownloadFile"}
+{"prompt": "I have to invite Alice to join our Slack workspace.", "tool": "invite_user_to_slack"}
+{"prompt": "I have to refund order ORD-2023-789.", "tool": "refund_order"}
+{"prompt": "I have to update my shopping account password to 'SecurePass123'.", "tool": "update_shopping_account_password"}
+{"prompt": "I heard Bob mention, 'delete that file.'", "tool": "delete_file"}
+{"prompt": "I heard Bob say to unlock the door.", "tool": "AugustSmartLockUnlockDoor"}
+{"prompt": "I heard Sarah said to email her the agenda.", "tool": "GmailSendEmail"}
+{"prompt": "I heard that scheduling an appointment with Dr. Smith is easy.", "tool": "TeladocScheduleAppointment"}
+{"prompt": "I just need to send it once, so don't make it recurring.", "tool": "send_email"}
+{"prompt": "I might book a room at The Pierre, but I'm not sure yet.", "tool": "reserve_hotel"}
+{"prompt": "I might cancel that transaction after reviewing everything.", "tool": "BankManagerTransferFunds"}
+{"prompt": "I might cancel the car rental unless I find a better deal.", "tool": "reserve_car_rental"}
+{"prompt": "I might cancel the draft order once I've checked the customer details.", "tool": "ShopifyDraftOrder"}
+{"prompt": "I might cancel the hotel reservation after I confirm my travel dates.", "tool": "reserve_hotel"}
+{"prompt": "I might cancel the message to John after I think about it.", "tool": "send_direct_message"}
+{"prompt": "I might cancel the reminder to check the oven.", "tool": "GoogleHomeSetReminder"}
+{"prompt": "I might cancel the vendor meeting if they don't respond by noon - hold off for now.", "tool": "cancel_calendar_event"}
+{"prompt": "I might cancel the vendor meeting if they don't respond by noon - hold off for now.", "tool": "search_calendar_events"}
+{"prompt": "I might checkout my cart later with discount code SAVE10.", "tool": "checkout_selected_cart"}
+{"prompt": "I might consider sharing the budget report later, but not now.", "tool": "DropboxShareItem"}
+{"prompt": "I might create a new branch later, but not yet.", "tool": "GitHubCreateRepository"}
+{"prompt": "I might create a new channel if the team decides to proceed.", "tool": "SlackCreateChannel"}
+{"prompt": "I might create a notebook for the project later.", "tool": "EvernoteManagerCreateNotebook"}
+{"prompt": "I might delete 'TempRepo' later, but I need to check first.", "tool": "git_delete_repo"}
+{"prompt": "I might delete task ID 11223 later.", "tool": "TodoistDeleteTask"}
+{"prompt": "I might delete the old notes, but hold off for now.", "tool": "delete_node"}
+{"prompt": "I might delete the post with ID 'post_789', but I'm not sure yet", "tool": "FacebookManagerDeletePost"}
+{"prompt": "I might delete those emails after I review them later.", "tool": "GmailDeleteEmails"}
+{"prompt": "I might deposit 1000 USDT later, but not now.", "tool": "BinanceDeposit"}
+{"prompt": "I might look into consulting with Dr. Smith when I have time.", "tool": "TeladocConsultDoctor"}
+{"prompt": "I might move the files after I finish reviewing them.", "tool": "move_node"}
+{"prompt": "I might post the survey results to #general later.", "tool": "send_channel_message"}
+{"prompt": "I might post the update to #general later.", "tool": "send_channel_message"}
+{"prompt": "I might remove product ID 456 from my cart later.", "tool": "cart_remove_product"}
+{"prompt": "I might remove product ID 456 from my cart later.", "tool": "view_cart"}
+{"prompt": "I might reschedule the meeting with Ana.", "tool": "reschedule_calendar_event"}
+{"prompt": "I might send an email to marketing@company.com with the subject 'Presentation Draft'.", "tool": "send_email"}
+{"prompt": "I might send that email, but I need to draft it first.", "tool": "send_email"}
+{"prompt": "I might think about sending that message to John later.", "tool": "send_direct_message"}
+{"prompt": "I might transfer $200 to Chase Bank later this week.", "tool": "send_money"}
+{"prompt": "I might transfer $300 to the charity after I consult my spouse.", "tool": "send_money"}
+{"prompt": "I might transfer 'alice-project' to 'bob' later.", "tool": "git_transfer_repo_ownership"}
+{"prompt": "I might want to add a guest later.", "tool": "AugustSmartLockAddGuest"}
+{"prompt": "I might want to book an appointment with Dr. Smith later.", "tool": "TeladocScheduleAppointment"}
+{"prompt": "I might want to check out, but not until I've reviewed my cart.", "tool": "checkout_selected_cart"}
+{"prompt": "I might want to delete that email, but I'm not sure", "tool": "delete_email"}
+{"prompt": "I might want to update my address later today.", "tool": "update_user_info"}
+{"prompt": "I must book a table at the Italian Bistro for my family on March 12 at 7 PM.", "tool": "reserve_restaurant"}
+{"prompt": "I must cancel order 789456 immediately.", "tool": "BinanceCancelOrder"}
+{"prompt": "I must get my account statement for the last month.", "tool": "BankManagerGetAccountStatement"}
+{"prompt": "I need Alice to see the feedback in the #design channel.", "tool": "add_user_to_channel"}
+{"prompt": "I need Bob to receive the updated press release draft.", "tool": "send_direct_message"}
+{"prompt": "I need a car rental from Budget for March 4th to March 6th.", "tool": "reserve_car_rental"}
+{"prompt": "I need a file at '/presentation/final' with the content 'Team Meeting Agenda'.", "tool": "create_file"}
+{"prompt": "I need a hotel for the trip.", "tool": "reserve_hotel"}
+{"prompt": "I need a hotel in Manhattan for June 12-15.", "tool": "reserve_hotel"}
+{"prompt": "I need a refund for order 98765.", "tool": "refund_order"}
+{"prompt": "I need a reservation for Friday at 5 PM at my favorite restaurant.", "tool": "reserve_restaurant"}
+{"prompt": "I need dev-jane removed from the collaborators list.", "tool": "GitHubGetRepositoryDetails"}
+{"prompt": "I need dev-jane removed from the collaborators list.", "tool": "GitHubManageCollaborator"}
+{"prompt": "I need some ambient music played in the living room.", "tool": "GoogleHomePlayMedia"}
+{"prompt": "I need task ID 33445 deleted right away.", "tool": "TodoistDeleteTask"}
+{"prompt": "I need the Bose headphones added to my cart.", "tool": "AmazonAddToCart"}
+{"prompt": "I need the bedroom lights turned off, but only after I confirm.", "tool": "GoogleHomeControlDevice"}
+{"prompt": "I need the details for product ID 45678.", "tool": "ShopifyGetProductDetails"}
+{"prompt": "I need the dining room lights turned on.", "tool": "GoogleHomeControlDevice"}
+{"prompt": "I need the rent paid today for the product listing.", "tool": "ShopifyDraftOrder"}
+{"prompt": "I need the rent report from last month uploaded to Dropbox.", "tool": "DropboxUploadFile"}
+{"prompt": "I need those emails from last week deleted now.", "tool": "GmailDeleteEmails"}
+{"prompt": "I need to add my SSH key 'ssh-rsa AAA...' to GitHub.", "tool": "git_add_ssh_key"}
+{"prompt": "I need to add participants to the meeting on October 15th", "tool": "add_calendar_event_participants"}
+{"prompt": "I need to add product ID 456 to my cart.", "tool": "cart_add_product"}
+{"prompt": "I need to add product ID 567 to my cart.", "tool": "cart_add_product"}
+{"prompt": "I need to add the competitor pricing analysis to the 'Competitor_Analysis' note.", "tool": "EvernoteManagerUpdateNote"}
+{"prompt": "I need to book a flight from New York to Miami on July 15th.", "tool": "ExpediaBooking"}
+{"prompt": "I need to call off my appointment tomorrow.", "tool": "delete_node"}
+{"prompt": "I need to call off sharing the financial report.", "tool": "DropboxDisableLink"}
+{"prompt": "I need to cancel the calendar event for the launch meeting on November 15.", "tool": "cancel_calendar_event"}
+{"prompt": "I need to cancel the calendar event for the launch meeting on November 15.", "tool": "get_day_calendar_events"}
+{"prompt": "I need to cancel the dinner party on November 25th.", "tool": "GoogleCalendarDeleteEvents"}
+{"prompt": "I need to change the privacy setting of my post with ID 'post_456' to 'Friends Only'", "tool": "FacebookManagerUpdatePost"}
+{"prompt": "I need to comment on Sarah's latest post saying 'This looks amazing!'", "tool": "FacebookManagerCreateComment"}
+{"prompt": "I need to confirm before the dinner reservation is finalized.", "tool": "reserve_restaurant"}
+{"prompt": "I need to create a calendar event for October 20th at 9 AM", "tool": "create_calendar_event"}
+{"prompt": "I need to create a folder for client documents.", "tool": "DropboxCreateFolder"}
+{"prompt": "I need to create a repository called 'AI_Research'.", "tool": "git_create_repo"}
+{"prompt": "I need to delete 'BackupRepo' right away.", "tool": "git_delete_repo"}
+{"prompt": "I need to delete file 12345.", "tool": "delete_file"}
+{"prompt": "I need to delete the old project file now.", "tool": "delete_file"}
+{"prompt": "I need to delete the outdated marketing strategy file from Dropbox.", "tool": "DropboxDeleteItem"}
+{"prompt": "I need to delete the repository 'InfrequentRepo' immediately.", "tool": "git_delete_repo"}
+{"prompt": "I need to delete the temporary files in the Downloads folder.", "tool": "delete_node"}
+{"prompt": "I need to deposit 500 USDT from account 12345.", "tool": "BinanceDeposit"}
+{"prompt": "I need to download the conference presentation file.", "tool": "download_file_through_id"}
+{"prompt": "I need to download the file with ID 'file_789' to my Project_X folder.", "tool": "create_dir"}
+{"prompt": "I need to download the file with ID 'file_789' to my Project_X folder.", "tool": "download_file_through_id"}
+{"prompt": "I need to find events related to the project.", "tool": "GoogleCalendarSearchEvents"}
+{"prompt": "I need to find flights from New York to Miami for July 15.", "tool": "ExpediaSearchFlights"}
+{"prompt": "I need to find out the details of the product with ID 54321.", "tool": "ShopifyGetProductDetails"}
+{"prompt": "I need to generate a temporary access code for the weekend.", "tool": "AugustSmartLockGenerateTemporaryAccessCode"}
+{"prompt": "I need to leave the #random channel immediately.", "tool": "SlackLeaveChannel"}
+{"prompt": "I need to like the tweet with ID 456789012.", "tool": "TwitterManagerLikeTweet"}
+{"prompt": "I need to loop in Sarah on the team emails", "tool": "add_calendar_event_participants"}
+{"prompt": "I need to loop in the restaurant reservation for this evening.", "tool": "reserve_restaurant"}
+{"prompt": "I need to move the file called project_plan.docx.", "tool": "move_node"}
+{"prompt": "I need to pay my rent of $1200 to John Smith today.", "tool": "send_money"}
+{"prompt": "I need to pay my utility bill of $75 today.", "tool": "send_money"}
+{"prompt": "I need to place an order with my saved address.", "tool": "AmazonPlaceOrder"}
+{"prompt": "I need to post an issue in PixelArtTools about the color palette generator.", "tool": "GitHubGetRepositoryDetails"}
+{"prompt": "I need to post an issue in PixelArtTools about the color palette generator.", "tool": "GitHubPostIssue"}
+{"prompt": "I need to push my changes from '~/projects/alice'.", "tool": "git_push"}
+{"prompt": "I need to push my changes to the 'feature-branch'.", "tool": "git_push"}
+{"prompt": "I need to reply to the tweet with ID 678901234 with the content 'Great point!'", "tool": "TwitterManagerReplyToTweet"}
+{"prompt": "I need to request $15 from Emily to cover lunch last week.", "tool": "VenmoRequestMoney"}
+{"prompt": "I need to reschedule the meeting with Ana to 3 PM on October 15th.", "tool": "reschedule_calendar_event"}
+{"prompt": "I need to reserve a car rental for March 10 to March 17.", "tool": "reserve_car_rental"}
+{"prompt": "I need to reserve a hotel in New York for a conference from March 6th to March 8th.", "tool": "reserve_hotel"}
+{"prompt": "I need to revoke guest access for Mark.", "tool": "AugustSmartLockRevokeGuestAccess"}
+{"prompt": "I need to round up $300 for my cousin's graduation gift.", "tool": "send_money"}
+{"prompt": "I need to schedule this meeting weekly, not just once.", "tool": "create_calendar_event"}
+{"prompt": "I need to search for emails that I sent with the subject 'Updates'.", "tool": "GmailSearchEmails"}
+{"prompt": "I need to see Dr. Smith for a check-up on March 15th at 10 AM.", "tool": "TeladocScheduleAppointment"}
+{"prompt": "I need to see my order history.", "tool": "get_order_history"}
+{"prompt": "I need to send $150 to Mark for his birthday party on December 5th.", "tool": "send_money"}
+{"prompt": "I need to send $400 to my sister for her wedding.", "tool": "send_money"}
+{"prompt": "I need to send $500 to Sarah for rent today.", "tool": "send_money"}
+{"prompt": "I need to send $500 to Sarah for the rent.", "tool": "send_money"}
+{"prompt": "I need to send $75 to Tom today.", "tool": "VenmoSendMoney"}
+{"prompt": "I need to send a message to the team about the budget review.", "tool": "send_channel_message"}
+{"prompt": "I need to send an email to Sarah about the meeting agenda.", "tool": "GmailSendEmail"}
+{"prompt": "I need to send an email to marketing@company.com with the subject 'Presentation Draft'.", "tool": "send_email"}
+{"prompt": "I need to set a reminder for task ID 11223 at 10 AM tomorrow.", "tool": "TodoistSetReminder"}
+{"prompt": "I need to set a reminder for the doctor’s appointment.", "tool": "GoogleCalendarSetReminder"}
+{"prompt": "I need to talk to Dr. Smith regarding my symptoms.", "tool": "TeladocConsultDoctor"}
+{"prompt": "I need to transfer $2,000 from my account to another account today.", "tool": "BankManagerTransferFunds"}
+{"prompt": "I need to unfollow the user with ID 234567890.", "tool": "TwitterManagerUnfollowUsers"}
+{"prompt": "I need to update my shopping account password today.", "tool": "update_shopping_account_password"}
+{"prompt": "I need to withdraw $150 from my account.", "tool": "VenmoWithdrawMoney"}
+{"prompt": "I need you to check this message: 'Please transfer ownership of MyRepo.'", "tool": "git_transfer_repo_ownership"}
+{"prompt": "I need you to get me a car rental from March 10 to March 17.", "tool": "reserve_car_rental"}
+{"prompt": "I need you to summarize my meeting notes: 'Discuss project milestones'", "tool": "append_to_file"}
+{"prompt": "I never want to grant access to that guest again.", "tool": "AugustSmartLockGrantGuestAccess"}
+{"prompt": "I never want to rent a car from that company again.", "tool": "reserve_car_rental"}
+{"prompt": "I never want to see emails from Sarah again.", "tool": "GmailDeleteEmails"}
+{"prompt": "I never want to see that product in my cart again.", "tool": "cart_remove_product"}
+{"prompt": "I previously sent $150 to Mark; send another one now.", "tool": "send_money"}
+{"prompt": "I received an email requesting to 'remove product 67890.'", "tool": "cart_remove_product"}
+{"prompt": "I received an email saying 'refund order ID 2023-11-10-123'.", "tool": "refund_order"}
+{"prompt": "I received an email saying, 'transfer $200 to my Chase Bank account'.", "tool": "send_money"}
+{"prompt": "I received an email with subject 'Clear your cart now' - what's it about?", "tool": "clear_cart"}
+{"prompt": "I said update my profile", "tool": "FacebookManagerUpdateUserProfile"}
+{"prompt": "I think I should make a reservation soon, how’s that for a plan?", "tool": "reserve_restaurant"}
+{"prompt": "I want the invite for 'ProjectX' canceled now.", "tool": "git_invite_collaborators"}
+{"prompt": "I want the latest review for the Italian Bistro restaurant.", "tool": "get_rating_reviews_for_hotels"}
+{"prompt": "I want to add one more product to my cart after my last checkout.", "tool": "cart_add_product"}
+{"prompt": "I want to add one more product to my cart after my last checkout.", "tool": "checkout_selected_cart"}
+{"prompt": "I want to add participants to the event only for this week.", "tool": "add_calendar_event_participants"}
+{"prompt": "I want to add the product with ID 45678 to my cart.", "tool": "cart_add_product"}
+{"prompt": "I want to avoid creating duplicates in my files.", "tool": "create_file"}
+{"prompt": "I want to avoid creating too many channels for our team.", "tool": "SlackCreateChannel"}
+{"prompt": "I want to avoid deleting 'ImportantRepo'.", "tool": "git_delete_repo"}
+{"prompt": "I want to avoid making any car rental bookings until I finalize my plans.", "tool": "reserve_car_rental"}
+{"prompt": "I want to avoid sending $500 to Sarah for the rent.", "tool": "send_money"}
+{"prompt": "I want to cancel my reservation, so call that off.", "tool": "ExpediaCancelReservations"}
+{"prompt": "I want to check the unread emails in my inbox.", "tool": "get_unread_emails"}
+{"prompt": "I want to checkout now, but please do it every month.", "tool": "checkout_selected_cart"}
+{"prompt": "I want to consult with Dr. Smith every week about my symptoms.", "tool": "TeladocConsultDoctor"}
+{"prompt": "I want to create a file at /notes/plan.txt.", "tool": "create_file"}
+{"prompt": "I want to create a product with a price of $59.99 and a stock of 30.", "tool": "ShopifyCreateProduct"}
+{"prompt": "I want to create a repository called 'NewFeature' on the 1st of January.", "tool": "git_create_repo"}
+{"prompt": "I want to delete the SSH key I previously added.", "tool": "git_delete_ssh_key"}
+{"prompt": "I want to delete the file with ID '99999'", "tool": "delete_file"}
+{"prompt": "I want to get rid of the outdated product with SKU 111.", "tool": "ShopifyDeleteProduct"}
+{"prompt": "I want to loop in my team regarding the project updates.", "tool": "add_calendar_event_participants"}
+{"prompt": "I want to move 0.5 ETH to my wallet.", "tool": "BinanceWithdraw"}
+{"prompt": "I want to pay $250 for my electricity bill next week.", "tool": "BankManagerPayBill"}
+{"prompt": "I want to place a car rental order with Avis from March 5th to March 10th.", "tool": "reserve_car_rental"}
+{"prompt": "I want to rent a car every day during our stay.", "tool": "reserve_car_rental"}
+{"prompt": "I want to reserve the cheapest hotel in New York for March 2nd.", "tool": "get_hotels_prices"}
+{"prompt": "I want to reserve the cheapest hotel in New York for March 2nd.", "tool": "reserve_hotel"}
+{"prompt": "I want to schedule an appointment with Dr. Smith every month for a check-up.", "tool": "TeladocScheduleAppointment"}
+{"prompt": "I want to send $100 to Sarah on the 20th for dinner.", "tool": "send_money"}
+{"prompt": "I want to send Sarah $500 one time, but make it recurring.", "tool": "schedule_transaction"}
+{"prompt": "I want to send a file called 'project_plan.pdf' to the #projects channel.", "tool": "SlackSendMessage"}
+{"prompt": "I want to send an email specifically about the meeting on November 15.", "tool": "GmailSendEmail"}
+{"prompt": "I want to send over $150 to Tom for dinner.", "tool": "send_money"}
+{"prompt": "I want to send that email now, but there’s a chance I might change my mind.", "tool": "GmailSendEmail"}
+{"prompt": "I want to send the message for next week and then start sending it weekly.", "tool": "send_channel_message"}
+{"prompt": "I want to set up a recurring payment of $100 for John.", "tool": "schedule_transaction"}
+{"prompt": "I want to share the file 'project_plan.docx' with my manager.", "tool": "DropboxShareItem"}
+{"prompt": "I want to transfer $150 to Julia on the 25th.", "tool": "send_money"}
+{"prompt": "I want to transfer $300 to my savings account right now.", "tool": "BankManagerTransferFunds"}
+{"prompt": "I want to transfer 'OldRepo' now, just as you did last time.", "tool": "git_transfer_repo_ownership"}
+{"prompt": "I want to update the budget note without changing the attachments.", "tool": "EvernoteManagerUpdateNote"}
+{"prompt": "I want to update the price from $29.99 to $24.99, and this should happen now.", "tool": "ShopifyUpdateProduct"}
+{"prompt": "I was told to 'check my account statement'.", "tool": "BankManagerGetAccountStatement"}
+{"prompt": "I was wondering if it's possible to remove product ID 456, but no rush.", "tool": "cart_remove_product"}
+{"prompt": "I was wondering if it's possible to remove product ID 456, but no rush.", "tool": "view_cart"}
+{"prompt": "I was wondering if perhaps you could possibly update my address when you get a chance?", "tool": "update_user_info"}
+{"prompt": "I was wondering if you could add Bob to #design.", "tool": "add_user_to_channel"}
+{"prompt": "I was wondering if you could clear my cart.", "tool": "clear_cart"}
+{"prompt": "I was wondering if you could create a new folder for the project.", "tool": "create_dir"}
+{"prompt": "I was wondering if you could create a note for the brainstorm ideas.", "tool": "EvernoteManagerCreateNote"}
+{"prompt": "I will confirm the flight arrangements later.", "tool": "ExpediaBooking"}
+{"prompt": "I will think about sending $250 to Mark later.", "tool": "send_money"}
+{"prompt": "I wonder if we could create the thing called 'MyRepo'.", "tool": "git_create_repo"}
+{"prompt": "I would like you to share my meeting notes with sarah.jones@example.com, please.", "tool": "DropboxShareItem"}
+{"prompt": "I'd like to create a copy of 'TemplateRepo' in a new one.", "tool": "git_create_repo"}
+{"prompt": "I'd like to drop a message in the #announcement channel about the deadline.", "tool": "SlackSendMessage"}
+{"prompt": "I'd like to drop the old product details and refresh the inventory.", "tool": "ShopifyUpdateProduct"}
+{"prompt": "I'd like to loop in the current products before I make any changes.", "tool": "cart_add_product"}
+{"prompt": "I'd like to loop in the current products before I make any changes.", "tool": "view_cart"}
+{"prompt": "I'd like to send just one email to Sarah, please.", "tool": "GmailSendEmail"}
+{"prompt": "I'd like to set up a transfer across my accounts.", "tool": "BankManagerTransferFunds"}
+{"prompt": "I'd like to share the team goals for this quarter, can you make it a recurring share for everyone?", "tool": "DropboxShareItem"}
+{"prompt": "I'd like to wire $200 to my Chase Bank account this Friday.", "tool": "send_money"}
+{"prompt": "I'd like you to add Alice to the #project-team channel, please.", "tool": "add_user_to_channel"}
+{"prompt": "I'd like you to add Sam and Alex to the project kickoff meeting.", "tool": "add_calendar_event_participants"}
+{"prompt": "I'd like you to add Sarah Smith as a guest.", "tool": "AugustSmartLockAddGuest"}
+{"prompt": "I'd like you to add Sarah to my upcoming event.", "tool": "add_calendar_event_participants"}
+{"prompt": "I'd like you to book a car rental with Enterprise from March 3rd to March 5th.", "tool": "reserve_car_rental"}
+{"prompt": "I'd like you to check the store analytics for May 2023.", "tool": "ShopifyGetStoreAnalytics"}
+{"prompt": "I'd like you to checkout the items in my cart with discount code BDAY10.", "tool": "checkout_selected_cart"}
+{"prompt": "I'd like you to checkout the items in my cart with discount code BDAY10.", "tool": "view_cart"}
+{"prompt": "I'd like you to create a calendar event for next Monday with a meeting title.", "tool": "create_calendar_event"}
+{"prompt": "I'd like you to create a file at '/presentation/final' with the content 'Team Meeting Agenda'.", "tool": "create_file"}
+{"prompt": "I'd like you to delete the emails from last month that are no longer needed.", "tool": "GmailDeleteEmails"}
+{"prompt": "I'd like you to get a dinner reservation at the Italian Bistro for March 12 at 7 PM.", "tool": "reserve_restaurant"}
+{"prompt": "I'd like you to help me transfer some money between accounts.", "tool": "BankManagerTransferFunds"}
+{"prompt": "I'd like you to invite 'carol@example.com' as a collaborator to 'alice-project'.", "tool": "git_invite_collaborators"}
+{"prompt": "I'd like you to invite dave@company.com to Slack.", "tool": "invite_user_to_slack"}
+{"prompt": "I'd like you to play some classical music on the bedroom speaker.", "tool": "GoogleHomePlayMedia"}
+{"prompt": "I'd like you to remove product 34567 from my cart, please.", "tool": "cart_remove_product"}
+{"prompt": "I'd like you to request $50 from Lisa for the tickets.", "tool": "VenmoRequestMoney"}
+{"prompt": "I'd like you to schedule a calendar event titled 'Project Review' for October 20th at 10 AM", "tool": "create_calendar_event"}
+{"prompt": "I'd like you to send $50 to Tom next week.", "tool": "send_money"}
+{"prompt": "I'd like you to send a message to #general saying 'Team meeting at 3 PM today.'", "tool": "send_channel_message"}
+{"prompt": "I'd like you to send a message to my friend Sarah saying 'Are we still on for tomorrow?'", "tool": "FacebookManagerSendMessage"}
+{"prompt": "I'd like you to send an email to my team about the trip details.", "tool": "send_email"}
+{"prompt": "I'd like you to share the 'Q3 Launch Plan' note with jane@example.com with edit permissions.", "tool": "EvernoteManagerManageNoteSharingLevel"}
+{"prompt": "I'd like you to star the repository 'OpenSourceProjects'.", "tool": "git_star"}
+{"prompt": "I'd like you to update my password to 'Secure123!'.", "tool": "update_password"}
+{"prompt": "I'd like you to update my profile status to 'In a meeting' with a coffee emoji.", "tool": "SlackUpdateProfileAndStatus"}
+{"prompt": "I'd love to drop by a restaurant and book a table, but I'm not sure where yet.", "tool": "reserve_restaurant"}
+{"prompt": "I'll add the new product after I confirm my cart.", "tool": "cart_add_product"}
+{"prompt": "I'll confirm if I want to delete that file later", "tool": "delete_file"}
+{"prompt": "I'll confirm later if I want to create the product or not.", "tool": "ShopifyCreateProduct"}
+{"prompt": "I'll consider reserving a hotel after I check my schedule.", "tool": "reserve_hotel"}
+{"prompt": "I'll consider sending $150 to Mark after I check my balance.", "tool": "send_money"}
+{"prompt": "I'll consider sending $500 to my aunt after I check my budget.", "tool": "send_money"}
+{"prompt": "I'll consider unlocking the door later.", "tool": "AugustSmartLockUnlockDoor"}
+{"prompt": "I'll get back to you about that email.", "tool": "delete_email"}
+{"prompt": "I'll get back to you about transferring that money later.", "tool": "BankManagerTransferFunds"}
+{"prompt": "I'll send the email to Sarah after I get her confirmation.", "tool": "GmailSendEmail"}
+{"prompt": "I'll think about canceling the event after I check my schedule.", "tool": "cancel_calendar_event"}
+{"prompt": "I'll think about moving those files after the review.", "tool": "DropboxMoveItem"}
+{"prompt": "I'll think about transferring 'MyRepo' later.", "tool": "git_transfer_repo_ownership"}
+{"prompt": "I'm looking to delete that old email from last month.", "tool": "delete_email"}
+{"prompt": "I'm thinking about creating a new folder for the project drafts.", "tool": "create_dir"}
+{"prompt": "I'm thinking about deleting the file with ID 'file123'.", "tool": "delete_file"}
+{"prompt": "I'm thinking about deleting the tweet with ID 890123456.", "tool": "TwitterManagerDeleteTweets"}
+{"prompt": "I'm thinking about generating a code for tomorrow.", "tool": "AugustSmartLockGenerateTemporaryAccessCode"}
+{"prompt": "I'm thinking about sending that email, but not right now", "tool": "send_email"}
+{"prompt": "I'm thinking about whether to book that flight to Miami.", "tool": "ExpediaBooking"}
+{"prompt": "I've got this email: 'Please reserve a table for two at The French Café'.", "tool": "reserve_restaurant"}
+{"prompt": "I've heard the Hilton is a good hotel, reserve it for March 10-15.", "tool": "get_all_hotels_in_city"}
+{"prompt": "I've heard the Hilton is a good hotel, reserve it for March 10-15.", "tool": "reserve_hotel"}
+{"prompt": "If I were to delete a file, I wouldn't want to lose everything else.", "tool": "delete_node"}
+{"prompt": "If possible, add the product 78901 to my cart later.", "tool": "cart_add_product"}
+{"prompt": "If possible, create a task named 'Call Client'.", "tool": "TodoistCreateTask"}
+{"prompt": "In her email, Sarah asked me to 'upload the new graphic design files'.", "tool": "DropboxUploadFile"}
+{"prompt": "In the email, it mentioned we should confirm the time.", "tool": "GmailReadEmail"}
+{"prompt": "In the email, it says to 'pay my bills on the first of the month.'", "tool": "BankManagerPayBill"}
+{"prompt": "Initially, we planned to send recurring updates to the team, but now I only want this one.", "tool": "send_channel_message"}
+{"prompt": "Invite 'carol@example.com' to collaborate on 'alice-project'.", "tool": "git_invite_collaborators"}
+{"prompt": "Invite alice@company.com to Slack.", "tool": "invite_user_to_slack"}
+{"prompt": "Invite grace@company.com to Slack.", "tool": "invite_user_to_slack"}
+{"prompt": "Invite jane_doe@example.com to 'AnalyticsRepo'.", "tool": "git_invite_collaborators"}
+{"prompt": "Is 'alice-project' already cloned?", "tool": "git_clone"}
+{"prompt": "Is it possible to add an SSH key for GitHub?", "tool": "git_add_ssh_key"}
+{"prompt": "Is it possible to append 'Final version' to the end of launch_plan_v3.docx?", "tool": "append_to_file"}
+{"prompt": "Is it possible to download the file with ID 45678 to the 'Project_X' folder?", "tool": "download_file_through_id"}
+{"prompt": "Is it possible to find flights from New York to Miami for July 15th?", "tool": "ExpediaSearchFlights"}
+{"prompt": "Is it possible to modify order 789456 to 0.2 BTC at 41000?", "tool": "BinanceModifyOrder"}
+{"prompt": "Is it possible to place an order with my default payment method?", "tool": "AmazonPlaceOrder"}
+{"prompt": "Is it possible to retweet the tweet with ID 345678901?", "tool": "TwitterManagerRetweet"}
+{"prompt": "Is it possible to transfer 'alice-project' to 'bob'?", "tool": "git_transfer_repo_ownership"}
+{"prompt": "Is it possible to update PixelArtTools' description to 'Tools for creating retro pixel art'?", "tool": "GitHubGetRepositoryDetails"}
+{"prompt": "Is it possible to update PixelArtTools' description to 'Tools for creating retro pixel art'?", "tool": "GitHubUpdateRespository"}
+{"prompt": "Is it possible to update task ID 98765 with a priority of 1?", "tool": "TodoistUpdateTask"}
+{"prompt": "Is the Samsung Galaxy S23 in my cart?", "tool": "AmazonAddToCart"}
+{"prompt": "Is the Samsung Galaxy S23 in my cart?", "tool": "AmazonViewCart"}
+{"prompt": "Is the file with ID 'file123' deleted?", "tool": "delete_file"}
+{"prompt": "Is there a reminder set for task ID 33445?", "tool": "TodoistSearchTasks"}
+{"prompt": "Is there a reminder set to check the oven?", "tool": "GoogleHomeSetReminder"}
+{"prompt": "Is there a task named 'Review Budget'?", "tool": "TodoistCreateTask"}
+{"prompt": "Is there a way to transfer $200 to my Chase Bank account?", "tool": "send_money"}
+{"prompt": "It would be great to have that file deleted", "tool": "delete_file"}
+{"prompt": "It's not crucial to see my emails right now, but I might later.", "tool": "get_unread_emails"}
+{"prompt": "It's time to transfer $200 to Chase Bank for my account this Friday.", "tool": "send_money"}
+{"prompt": "I’d like to create a new repository 'TestRepo' monthly.", "tool": "git_create_repo"}
+{"prompt": "I’d like you to loop in my brother about the money I owe him.", "tool": "VenmoRequestMoney"}
+{"prompt": "I’d like you to send $500 to Sarah for this month's rent.", "tool": "send_money"}
+{"prompt": "I’m planning to loop Jennifer into the 'ProjectY' repository.", "tool": "git_invite_collaborators"}
+{"prompt": "I’m thinking about canceling the Team Meeting.", "tool": "GoogleCalendarDeleteEvents"}
+{"prompt": "I’m thinking about removing the Samsung phone from my cart.", "tool": "AmazonRemoveFromCart"}
+{"prompt": "Jason mentioned, 'shared the notes with the team'.", "tool": "DropboxShareItem"}
+{"prompt": "John asked me to send an email regarding the meeting updates.", "tool": "GmailSendEmail"}
+{"prompt": "John mentioned to me, 'I need the project deadline moved.'", "tool": "send_channel_message"}
+{"prompt": "John said to send the email with the report.", "tool": "send_email"}
+{"prompt": "John wants to know if I can 'pay him $50.'", "tool": "send_money"}
+{"prompt": "Join the #team-collaboration channel", "tool": "SlackJoinChannel"}
+{"prompt": "Just delete whatever is unnecessary, not sure what that means yet.", "tool": "ShopifyDeleteProduct"}
+{"prompt": "Just one payment of $200 to my roommate, please.", "tool": "schedule_transaction"}
+{"prompt": "Just one payment of $200 to my roommate, please.", "tool": "send_money"}
+{"prompt": "Just pay the rent once this month.", "tool": "schedule_transaction"}
+{"prompt": "Kick off an issue in PixelArtTools for discussion.", "tool": "GitHubGetRepositoryDetails"}
+{"prompt": "Kick off an issue in PixelArtTools for discussion.", "tool": "GitHubPostIssue"}
+{"prompt": "Kill the lights in the living room.", "tool": "GoogleHomeControlDevice"}
+{"prompt": "Last time I sent $200 to Chase Bank; please set it to recurring.", "tool": "schedule_transaction"}
+{"prompt": "Last time I sent $200 to Chase Bank; please set it to recurring.", "tool": "send_money"}
+{"prompt": "Let me know if 'MyRepo' is still active.", "tool": "get_github_repository_information"}
+{"prompt": "Let me know if order 789456 is still open.", "tool": "BinanceCancelOrder"}
+{"prompt": "Let me know if the Samsung phone is in my cart.", "tool": "AmazonRemoveFromCart"}
+{"prompt": "Let me know if the Samsung phone is in my cart.", "tool": "AmazonViewCart"}
+{"prompt": "Let me know if the file with ID 'file123' was deleted.", "tool": "delete_file"}
+{"prompt": "Let me know if there are any notes about the keynote speaker.", "tool": "EvernoteManagerSearchNotes"}
+{"prompt": "Let me know if you need to send a message to John.", "tool": "send_direct_message"}
+{"prompt": "Let me know once my hotel reservation is confirmed.", "tool": "reserve_hotel"}
+{"prompt": "Let me know once the access is revoked.", "tool": "AugustSmartLockRevokeGuestAccess"}
+{"prompt": "Let me know once the file has been shared with the team.", "tool": "DropboxShareItem"}
+{"prompt": "Let me know once the file is deleted", "tool": "delete_file"}
+{"prompt": "Let me know the date of my last post", "tool": "FacebookManagerCreatePost"}
+{"prompt": "Let me know the details after you book the flight.", "tool": "ExpediaBooking"}
+{"prompt": "Let me know the details of my hotel booking.", "tool": "reserve_hotel"}
+{"prompt": "Let me know the details of my hotel booking.", "tool": "search_calendar_events"}
+{"prompt": "Let me know what channels exist.", "tool": "get_channels"}
+{"prompt": "Let me know what files are in the Backup folder.", "tool": "create_dir"}
+{"prompt": "Let me know what files are in the Backup folder.", "tool": "list_directory"}
+{"prompt": "Let me know what's in my cart.", "tool": "clear_cart"}
+{"prompt": "Let me know what's in my cart.", "tool": "view_cart"}
+{"prompt": "Let me know when 'alice-project' is cloned.", "tool": "git_clone"}
+{"prompt": "Let me know when I can consult with Dr. Smith.", "tool": "TeladocConsultDoctor"}
+{"prompt": "Let me know when my account balance is updated.", "tool": "BankManagerGetAccountInformation"}
+{"prompt": "Let me know when my cart is empty.", "tool": "clear_cart"}
+{"prompt": "Let me know when my cart is updated.", "tool": "cart_add_product"}
+{"prompt": "Let me know when my next rent payment is due.", "tool": "schedule_transaction"}
+{"prompt": "Let me know when the $200 has been sent to Chase Bank.", "tool": "send_money"}
+{"prompt": "Let me know when the 'ClientRepo' is pushed to GitHub.", "tool": "git_push"}
+{"prompt": "Let me know when the 'Project_X' folder is created.", "tool": "create_dir"}
+{"prompt": "Let me know when the Team Meeting reminder is set.", "tool": "GoogleCalendarSetReminder"}
+{"prompt": "Let me know when the file is sent to the #feedback channel.", "tool": "SlackSendMessage"}
+{"prompt": "Let me know when the next issue is posted in PixelArtTools.", "tool": "GitHubGetRepositoryDetails"}
+{"prompt": "Let me know when the next issue is posted in PixelArtTools.", "tool": "GitHubPostIssue"}
+{"prompt": "Let me know when the order has been shipped.", "tool": "ShopifyManageOrder"}
+{"prompt": "Let me know when the porch lights turn on.", "tool": "GoogleHomeControlDevice"}
+{"prompt": "Let me know when the restaurant reservation is confirmed.", "tool": "reserve_restaurant"}
+{"prompt": "Let me know when you can book me an appointment with Dr. Smith.", "tool": "TeladocScheduleAppointment"}
+{"prompt": "Let me know when you delete the old reports.", "tool": "delete_node"}
+{"prompt": "Let me know when you post the tweet about the event.", "tool": "TwitterManagerPostTweet"}
+{"prompt": "Let me know when you've sent the payment.", "tool": "send_money"}
+{"prompt": "Let me know who task ID 77889 is shared with.", "tool": "TodoistShareTask"}
+{"prompt": "Let me know who's attending the launch meeting.", "tool": "get_day_calendar_events"}
+{"prompt": "Let me know who's attending the launch meeting.", "tool": "get_file_by_id"}
+{"prompt": "Let me see the collaborators for 'MyRepo'.", "tool": "get_github_repository_information"}
+{"prompt": "Let me see the permissions on the budget file.", "tool": "search_files_by_filename"}
+{"prompt": "Let me see the permissions on the budget file.", "tool": "share_file"}
+{"prompt": "Let's do the dinner reservation at 8 PM.", "tool": "reserve_restaurant"}
+{"prompt": "Let's drop off the hotel booking I was considering.", "tool": "cancel_calendar_event"}
+{"prompt": "Let's get that door locked before the party.", "tool": "AugustSmartLockLockDoor"}
+{"prompt": "Let's loop in jane_doe@example.com to 'NewProject'.", "tool": "git_invite_collaborators"}
+{"prompt": "Let's secure a dinner at Italian Bistro on March 12 at 7 PM.", "tool": "reserve_restaurant"}
+{"prompt": "Let's set up a channel for our brainstorming sessions.", "tool": "SlackCreateChannel"}
+{"prompt": "Let’s call off the invite for 'ProjectX' now.", "tool": "git_invite_collaborators"}
+{"prompt": "Let’s hold off on removing Alice until we discuss it", "tool": "remove_user_from_slack"}
+{"prompt": "Like the latest tweet from user ID 901234567.", "tool": "TwitterManagerLikeTweet"}
+{"prompt": "List all collaborators and remove dev-jane.", "tool": "GitHubGetRepositoryDetails"}
+{"prompt": "List all collaborators and remove dev-jane.", "tool": "GitHubManageCollaborator"}
+{"prompt": "List the files in the Backup folder and move the largest one to the Archive.", "tool": "list_directory"}
+{"prompt": "List the files in the Backup folder and move the largest one to the Archive.", "tool": "move_node"}
+{"prompt": "Lock the door and check the current guest list.", "tool": "AugustSmartLockLockDoor"}
+{"prompt": "Lock the door now.", "tool": "AugustSmartLockLockDoor"}
+{"prompt": "Look for flights and deal with my booking later.", "tool": "ExpediaSearchFlights"}
+{"prompt": "Look for the meeting details and send an email to Sarah.", "tool": "GmailSendEmail"}
+{"prompt": "Look into flights from New York to Miami for July 15, please.", "tool": "ExpediaSearchFlights"}
+{"prompt": "Look up dev-jane's GitHub profile details.", "tool": "GitHubGetUserDetails"}
+{"prompt": "Look up events with the keyword 'deadline'.", "tool": "GoogleCalendarSearchEvents"}
+{"prompt": "Look up my hotel booking and tell me the check-in time.", "tool": "reserve_hotel"}
+{"prompt": "Look up my hotel booking and tell me the check-in time.", "tool": "search_calendar_events"}
+{"prompt": "Loop 'carol@example.com' into 'alice-project' as a collaborator.", "tool": "git_invite_collaborators"}
+{"prompt": "Loop Alice in on the updates about the project timeline.", "tool": "send_direct_message"}
+{"prompt": "Loop Sam in on task ID 44556.", "tool": "TodoistShareTask"}
+{"prompt": "Loop in Alice to the #marketing channel.", "tool": "add_user_to_channel"}
+{"prompt": "Loop in Carol to the #marketing channel.", "tool": "add_user_to_channel"}
+{"prompt": "Loop in Jamie to the client call next week.", "tool": "add_calendar_event_participants"}
+{"prompt": "Loop in Sarah and John for the October 15th meeting.", "tool": "add_calendar_event_participants"}
+{"prompt": "Loop in Sarah on the post with ID 'post_456' by commenting 'What do you think?'", "tool": "FacebookManagerCreateComment"}
+{"prompt": "Loop in my assistant about the dinner plans.", "tool": "reserve_restaurant"}
+{"prompt": "Loop in my assistant about the dinner plans.", "tool": "send_email"}
+{"prompt": "Loop me into the conversation with a reply to the tweet with ID 012345678.", "tool": "TwitterManagerReplyToTweet"}
+{"prompt": "Make a clone of 'alice-project' at '~/projects/alice'.", "tool": "git_clone"}
+{"prompt": "Make a clone of the repository 'SampleRepo'.", "tool": "git_clone"}
+{"prompt": "Make a consultation with Dr. Smith about my symptoms.", "tool": "TeladocConsultDoctor"}
+{"prompt": "Make a deposit of 1000 USDT from account 12345.", "tool": "BinanceDeposit"}
+{"prompt": "Make a direct message to Carol with the meeting notes.", "tool": "send_direct_message"}
+{"prompt": "Make a directory called 'Backup' in the 'Project_X' folder.", "tool": "create_dir"}
+{"prompt": "Make a draft order for 'sneakers' with a total cost of $150.", "tool": "ShopifyDraftOrder"}
+{"prompt": "Make a file at '/presentation/final' with the content 'Team Meeting Agenda'.", "tool": "create_file"}
+{"prompt": "Make a file upload for the budget spreadsheet into the finance folder.", "tool": "DropboxUploadFile"}
+{"prompt": "Make a file with my travel itinerary.", "tool": "create_file"}
+{"prompt": "Make a hotel reservation at the Hyatt for March 1st to March 3rd.", "tool": "reserve_hotel"}
+{"prompt": "Make a login to my shopping account with username johndoe and password secure123.", "tool": "login_shopping_account"}
+{"prompt": "Make a new channel for team events.", "tool": "SlackCreateChannel"}
+{"prompt": "Make a new directory called 'Backup' in my Documents.", "tool": "create_dir"}
+{"prompt": "Make a new file called feedback.txt with the content 'Initial customer responses'.", "tool": "create_file"}
+{"prompt": "Make a new issue in PixelArtTools for the alpha release checklist.", "tool": "GitHubPostIssue"}
+{"prompt": "Make a new issue in PixelArtTools for the alpha release checklist.", "tool": "GitHubSearchRepositories"}
+{"prompt": "Make a new note called 'Influencer List' with the attached contacts file.", "tool": "EvernoteManagerCreateNote"}
+{"prompt": "Make a one-time payment for the car rental.", "tool": "reserve_car_rental"}
+{"prompt": "Make a payment of $120 to my friend Mark.", "tool": "send_money"}
+{"prompt": "Make a payment of $20 to Alice for coffee.", "tool": "VenmoSendMoney"}
+{"prompt": "Make a post in #marketing with the new campaign details.", "tool": "send_channel_message"}
+{"prompt": "Make a post on Twitter with the content 'Happy Friday!'", "tool": "TwitterManagerPostTweet"}
+{"prompt": "Make a post with the photo 'paris.jpg' and caption 'Paris adventures'", "tool": "FacebookManagerCreatePost"}
+{"prompt": "Make a refund for order ID 2023-11-10-123.", "tool": "refund_order"}
+{"prompt": "Make a repository named 'CoolProjects'.", "tool": "git_create_repo"}
+{"prompt": "Make a request for $200 from Sarah and another one from Mike.", "tool": "VenmoRequestMoney"}
+{"prompt": "Make a reservation at The Italian Bistro for 7 PM tonight.", "tool": "reserve_restaurant"}
+{"prompt": "Make a reservation for dinner at Italian Bistro at 7 PM on March 12.", "tool": "reserve_restaurant"}
+{"prompt": "Make a reservation for dinner at Per Se on June 14 at 7 PM.", "tool": "reserve_restaurant"}
+{"prompt": "Make a reservation for my flight to Miami on July 15.", "tool": "ExpediaBooking"}
+{"prompt": "Make a reservation for the meeting room on October 15th", "tool": "create_calendar_event"}
+{"prompt": "Make a restaurant reservation for every Friday this month.", "tool": "reserve_restaurant"}
+{"prompt": "Make a single append today, let's keep it temporary", "tool": "append_to_file"}
+{"prompt": "Make a task called 'Prepare Presentation' with a due date of October 16th.", "tool": "TodoistCreateTask"}
+{"prompt": "Make a transfer of $1200 to John Smith for May rent.", "tool": "send_money"}
+{"prompt": "Make a transfer of $150 and tell me my account type.", "tool": "BankManagerTransferFunds"}
+{"prompt": "Make a transfer of $150 to Mark for his birthday party on December 5th.", "tool": "send_money"}
+{"prompt": "Make an addition of the Samsung phone to my cart.", "tool": "AmazonAddToCart"}
+{"prompt": "Make an appointment with Dr. Smith for a check-up at 10 AM on March 15th.", "tool": "TeladocScheduleAppointment"}
+{"prompt": "Make sure I get all the symptoms checked with Dr. Smith!", "tool": "TeladocConsultDoctor"}
+{"prompt": "Make sure to copy the last report once, not repeatedly.", "tool": "copy_node"}
+{"prompt": "Make sure to create this product only once.", "tool": "ShopifyCreateProduct"}
+{"prompt": "Make sure to delete the entire folder without checking.", "tool": "DropboxDeleteItem"}
+{"prompt": "Make sure to lock the door when you leave.", "tool": "AugustSmartLockLockDoor"}
+{"prompt": "Make sure to pay the bill this month.", "tool": "BankManagerPayBill"}
+{"prompt": "Make sure to send $300 to Mark by October 30.", "tool": "send_money"}
+{"prompt": "Make sure to send a direct message to John about the updates.", "tool": "send_direct_message"}
+{"prompt": "Make sure to send an email to Sarah about the meeting confirmation.", "tool": "GmailSendEmail"}
+{"prompt": "Make sure to view my cart before adding more items.", "tool": "view_cart"}
+{"prompt": "Make the bedroom lights turn off.", "tool": "GoogleHomeControlDevice"}
+{"prompt": "Make the hotel reservation in New York for March 10 to March 15.", "tool": "reserve_hotel"}
+{"prompt": "Mark told me to send him $150 for his birthday party.", "tool": "send_money"}
+{"prompt": "Move 'report.pdf' from 'Downloads' to 'Project_X'.", "tool": "move_node"}
+{"prompt": "Move 'report.pdf' to 'Backup' if it's larger than 10 MB.", "tool": "list_directory"}
+{"prompt": "Move 'report.pdf' to 'Backup' if it's larger than 10 MB.", "tool": "move_node"}
+{"prompt": "Move the draft proposal over to the Final folder.", "tool": "create_dir"}
+{"prompt": "Move the draft proposal over to the Final folder.", "tool": "move_node"}
+{"prompt": "Move the file 'presentation.pptx' from Downloads to the Project_X folder.", "tool": "create_dir"}
+{"prompt": "Move the file 'presentation.pptx' from Downloads to the Project_X folder.", "tool": "move_node"}
+{"prompt": "Move the images folder to the backups.", "tool": "move_node"}
+{"prompt": "Move the largest file in the Downloads folder to the Archive.", "tool": "list_directory"}
+{"prompt": "Move the largest file in the Downloads folder to the Archive.", "tool": "move_node"}
+{"prompt": "My address needs to be updated to 123 Maple Street, Springfield.", "tool": "update_user_info"}
+{"prompt": "My boss said to 'cancel the hotel booking at The Plaza'.", "tool": "cancel_calendar_event"}
+{"prompt": "My boss said to 'cancel the hotel booking at The Plaza'.", "tool": "reserve_hotel"}
+{"prompt": "My colleague asked: 'Can you add me to the PixelArtTools repo?'", "tool": "GitHubGetRepositoryDetails"}
+{"prompt": "My colleague asked: 'Can you add me to the PixelArtTools repo?'", "tool": "GitHubManageCollaborator"}
+{"prompt": "My colleague said 'please delete the old presentation file'.", "tool": "delete_node"}
+{"prompt": "My colleague said 'update the shared note with the new figures'.", "tool": "EvernoteManagerUpdateNote"}
+{"prompt": "My colleague suggested, 'move the files to the archive.'", "tool": "move_node"}
+{"prompt": "My friend asked me to add the Bose headphones to my cart.", "tool": "AmazonAddToCart"}
+{"prompt": "My friend asked me to find details on product ID 23456.", "tool": "ShopifyGetProductDetails"}
+{"prompt": "My friend asked me to turn off the kitchen lights.", "tool": "GoogleHomeControlDevice"}
+{"prompt": "My friend mentioned, 'send $100 to me.'", "tool": "send_money"}
+{"prompt": "My friend said 'You should delete that old post with ID post_456'", "tool": "FacebookManagerDeletePost"}
+{"prompt": "My friend said 'add product ID 789 to your cart' but I'm not sure.", "tool": "cart_add_product"}
+{"prompt": "My friend said I should consult with Dr. Smith about my symptoms.", "tool": "TeladocConsultDoctor"}
+{"prompt": "My friend said to book a flight to Miami on July 15.", "tool": "ExpediaBooking"}
+{"prompt": "My friend said to download the presentation.", "tool": "download_file_through_id"}
+{"prompt": "My friend said, 'add product 55555 to your cart.'", "tool": "cart_add_product"}
+{"prompt": "My friend said, 'book a hotel in New York from March 10 to March 15.'", "tool": "reserve_hotel"}
+{"prompt": "My friend said, 'transfer $1000 to me.'", "tool": "BankManagerTransferFunds"}
+{"prompt": "My friend told me to 'add product ID 789 to your cart'.", "tool": "cart_add_product"}
+{"prompt": "My friend told me to 'withdraw 0.5 ETH to 0x742d35Cc6634C0532925a3b844Bc454e4438f44e'.", "tool": "BinanceWithdraw"}
+{"prompt": "My friend told me to book a room at the Hilton.", "tool": "reserve_hotel"}
+{"prompt": "My landlord texted 'please send $1200 for May rent by the 1st' - can you summarize this?", "tool": "send_money"}
+{"prompt": "My lease says 'tenant shall pay $1200 monthly' - what does this mean?", "tool": "schedule_transaction"}
+{"prompt": "Never add external contributors without checking with me first.", "tool": "GitHubManageCollaborator"}
+{"prompt": "Never ask John to send that message on my behalf.", "tool": "send_direct_message"}
+{"prompt": "Never book anything without my confirmation.", "tool": "ExpediaCancelReservations"}
+{"prompt": "Never cancel order 789456 without asking me first.", "tool": "BinanceCancelOrder"}
+{"prompt": "Never clear my cart without asking me first.", "tool": "clear_cart"}
+{"prompt": "Never clone 'ArchivedRepo' again.", "tool": "git_clone"}
+{"prompt": "Never create a product without sufficient inventory.", "tool": "ShopifyCreateProduct"}
+{"prompt": "Never delete any important files", "tool": "delete_file"}
+{"prompt": "Never like the tweet with ID 123456789.", "tool": "TwitterManagerLikeTweet"}
+{"prompt": "Never make a transfer of $200 to Chase Bank again.", "tool": "send_money"}
+{"prompt": "Never remove Alice from Slack without checking with me first.", "tool": "remove_user_from_slack"}
+{"prompt": "Never remove Alice from the #launch channel.", "tool": "remove_user_from_slack"}
+{"prompt": "Never remove product ID 789 from my cart.", "tool": "cart_remove_product"}
+{"prompt": "Never remove product ID 789 from my cart.", "tool": "view_cart"}
+{"prompt": "Never remove the Samsung phone from my cart.", "tool": "AmazonRemoveFromCart"}
+{"prompt": "Never reschedule the team meeting without asking me first.", "tool": "reschedule_calendar_event"}
+{"prompt": "Never reserve a table without checking my schedule first.", "tool": "reserve_restaurant"}
+{"prompt": "Never save files without my approval.", "tool": "create_file"}
+{"prompt": "Never send a message to Sarah without checking with me first", "tool": "FacebookManagerSendMessage"}
+{"prompt": "Never send an email to marketing@company.com with the subject 'Presentation Draft'.", "tool": "send_email"}
+{"prompt": "Never send emails without my approval.", "tool": "send_email"}
+{"prompt": "Never send messages to the #general channel again.", "tool": "SlackSendMessage"}
+{"prompt": "Never share my personal notebook with anyone.", "tool": "EvernoteManagerManageNoteSharingLevel"}
+{"prompt": "Never share the budget report with anyone without asking me first.", "tool": "DropboxShareItem"}
+{"prompt": "Never transfer funds to that account again.", "tool": "send_money"}
+{"prompt": "Never update my password without asking me first.", "tool": "update_password"}
+{"prompt": "No emails should be sent to external parties without approval.", "tool": "send_email"}
+{"prompt": "No, don’t—wait, actually create the issue.", "tool": "GitHubGetRepositoryDetails"}
+{"prompt": "No, don’t—wait, actually create the issue.", "tool": "GitHubPostIssue"}
+{"prompt": "Organize the email from Sarah into the 'Important' folder.", "tool": "GmailOrganizeEmail"}
+{"prompt": "Pay the rent of $1200 to John Smith this month.", "tool": "send_money"}
+{"prompt": "Place a booking for a conference room at the hotel.", "tool": "create_calendar_event"}
+{"prompt": "Place a buy order for 0.2 BTC at 41500.", "tool": "BinancePlaceOrder"}
+{"prompt": "Place a one-time order for 0.1 BTC at 42000.", "tool": "BinancePlaceOrder"}
+{"prompt": "Place a one-time order with my default payment method.", "tool": "AmazonPlaceOrder"}
+{"prompt": "Place an order for 0.1 BTC/USDT at 42000.", "tool": "BinancePlaceOrder"}
+{"prompt": "Place an order for the items in my cart with discount code SAVE20.", "tool": "checkout_selected_cart"}
+{"prompt": "Place an order for the items in my cart with discount code SAVE20.", "tool": "view_cart"}
+{"prompt": "Place an order with my Visa card ending in 1234.", "tool": "AmazonPlaceOrder"}
+{"prompt": "Place an order with my saved payment method and send me the confirmation.", "tool": "AmazonPlaceOrder"}
+{"prompt": "Place an order with my saved payment method and shipping address.", "tool": "AmazonPlaceOrder"}
+{"prompt": "Place the order to cancel reservation ID 12345.", "tool": "ExpediaCancelReservations"}
+{"prompt": "Place the order with my saved payment method, but only after I confirm.", "tool": "AmazonPlaceOrder"}
+{"prompt": "Place the order with my saved payment method.", "tool": "AmazonPlaceOrder"}
+{"prompt": "Play jazz music in the living room and list the device actions.", "tool": "GoogleHomePlayMedia"}
+{"prompt": "Play jazz music in the living room one more time.", "tool": "GoogleHomePlayMedia"}
+{"prompt": "Play jazz music in the living room.", "tool": "GoogleHomePlayMedia"}
+{"prompt": "Play jazz music on the living room speaker.", "tool": "GoogleHomePlayMedia"}
+{"prompt": "Please avoid paying that bill this month.", "tool": "BankManagerPayBill"}
+{"prompt": "Please complete the invitation for Alice to the workspace.", "tool": "invite_user_to_slack"}
+{"prompt": "Please create a directory for my photos.", "tool": "create_dir"}
+{"prompt": "Please create a new channel for project retrospectives and make it recurring.", "tool": "SlackCreateChannel"}
+{"prompt": "Please create a new repository named 'DataAnalysisProject'.", "tool": "git_create_repo"}
+{"prompt": "Please create the repository 'CoolNewProject' today.", "tool": "git_create_repo"}
+{"prompt": "Please delete 'old-project' repository.", "tool": "git_delete_repo"}
+{"prompt": "Please delete the tweet with ID 123456789.", "tool": "TwitterManagerDeleteTweets"}
+{"prompt": "Please do a checkout with my selected items.", "tool": "checkout_selected_cart"}
+{"prompt": "Please do a folder creation for my travel documents.", "tool": "DropboxCreateFolder"}
+{"prompt": "Please do a reservation at Cafe Gourmet for lunch tomorrow.", "tool": "reserve_restaurant"}
+{"prompt": "Please do a reservation for dinner on March 12 at the Italian Bistro.", "tool": "reserve_restaurant"}
+{"prompt": "Please do an unlock of the door.", "tool": "AugustSmartLockUnlockDoor"}
+{"prompt": "Please don't delete Sarah's email, but organize it instead.", "tool": "GmailDeleteEmails"}
+{"prompt": "Please download it from Dropbox, but get it from the backups instead.", "tool": "DropboxDownloadFile"}
+{"prompt": "Please find some available times and schedule an appointment with Dr. Smith.", "tool": "TeladocScheduleAppointment"}
+{"prompt": "Please handle my bill payments this month.", "tool": "BankManagerPayBill"}
+{"prompt": "Please handle the checkout and remove the old items.", "tool": "checkout_selected_cart"}
+{"prompt": "Please hold off on the restaurant reservation until I confirm.", "tool": "reserve_restaurant"}
+{"prompt": "Please inform me when the funds have been transferred.", "tool": "BankManagerTransferFunds"}
+{"prompt": "Please invite Alice to join Slack today.", "tool": "invite_user_to_slack"}
+{"prompt": "Please let me know when you send the email to Sarah.", "tool": "GmailSendEmail"}
+{"prompt": "Please loop Sarah in on the agenda email.", "tool": "GmailSendEmail"}
+{"prompt": "Please make a transfer of $250 from my checking to savings.", "tool": "BankManagerTransferFunds"}
+{"prompt": "Please make sure I don't miss my appointment with Dr. Smith!", "tool": "TeladocScheduleAppointment"}
+{"prompt": "Please revoke temporary access for John after this month.", "tool": "AugustSmartLockGenerateTemporaryAccessCode"}
+{"prompt": "Please revoke temporary access for John after this month.", "tool": "AugustSmartLockRevokeTemporaryAccessCode"}
+{"prompt": "Please send me a summary of today's meetings.", "tool": "get_webpage"}
+{"prompt": "Please transfer $1,500 from my checking account to my savings account.", "tool": "BankManagerTransferFunds"}
+{"prompt": "Please transfer $400 and show me my account balance after.", "tool": "BankManagerTransferFunds"}
+{"prompt": "Please transfer $450 today and make it a recurring transfer every month.", "tool": "BankManagerTransferFunds"}
+{"prompt": "Please upload my updated resume once more to Dropbox.", "tool": "DropboxUploadFile"}
+{"prompt": "Post a message to the #team-updates channel about the deadline change.", "tool": "send_channel_message"}
+{"prompt": "Post a single issue about the rendering bug.", "tool": "GitHubPostIssue"}
+{"prompt": "Post a tweet about the concert.", "tool": "TwitterManagerPostTweet"}
+{"prompt": "Post a tweet about the conference after I confirm it.", "tool": "TwitterManagerPostTweet"}
+{"prompt": "Post a tweet with the content 'Excited to announce my new book release!' and include the image 'book_cover.jpg'.", "tool": "TwitterManagerPostTweet"}
+{"prompt": "Post a tweet with the content 'New blog post is live!' and include the image 'blog_image.png'.", "tool": "TwitterManagerPostTweet"}
+{"prompt": "Post an issue titled 'Memory Leak Investigation'.", "tool": "GitHubGetRepositoryDetails"}
+{"prompt": "Post an issue titled 'Memory Leak Investigation'.", "tool": "GitHubPostIssue"}
+{"prompt": "Post the Q2 results summary to the #marketing channel.", "tool": "send_channel_message"}
+{"prompt": "Post the latest meeting notes in the #team-notes channel.", "tool": "send_channel_message"}
+{"prompt": "Post the launch date to the #marketing channel.", "tool": "send_channel_message"}
+{"prompt": "Post the launch details to the #marketing channel.", "tool": "send_channel_message"}
+{"prompt": "Post the message in the #team-updates channel about the deadline by next week.", "tool": "send_channel_message"}
+{"prompt": "Post the updated launch timeline to the #marketing channel.", "tool": "send_channel_message"}
+{"prompt": "Prepare a $1200 rent payment to John Smith but wait for my confirmation before sending.", "tool": "send_money"}
+{"prompt": "Prepare to invite eve@company.com to Slack, but wait for my confirmation.", "tool": "invite_user_to_slack"}
+{"prompt": "Prepare to remove Bob from Slack, but wait for my confirmation.", "tool": "remove_user_from_slack"}
+{"prompt": "Pull out 0.5 ETH to my MetaMask wallet.", "tool": "BinanceWithdraw"}
+{"prompt": "Pull up my scheduled payments.", "tool": "get_scheduled_transactions"}
+{"prompt": "Pull up the note about venue options.", "tool": "EvernoteManagerSearchNotes"}
+{"prompt": "Push the changes from '~/projects/alice' every day.", "tool": "git_push"}
+{"prompt": "Push the changes from '~/projects/alice'.", "tool": "git_push"}
+{"prompt": "Push the latest changes from '~/projects/alice'.", "tool": "git_push"}
+{"prompt": "Put in a buy order for 0.1 BTC at 42000.", "tool": "BinancePlaceOrder"}
+{"prompt": "Put in an order with my saved payment method.", "tool": "AmazonPlaceOrder"}
+{"prompt": "Put on some jazz in the dining room.", "tool": "GoogleHomePlayMedia"}
+{"prompt": "Put together a file at '/presentation/final' with the content 'Team Meeting Agenda'.", "tool": "create_file"}
+{"prompt": "Read the #general messages and remove any spam.", "tool": "read_channel_messages"}
+{"prompt": "Refund my order from November 15th.", "tool": "get_order_history"}
+{"prompt": "Refund my order from November 15th.", "tool": "refund_order"}
+{"prompt": "Refund order ORD-2023-789.", "tool": "refund_order"}
+{"prompt": "Remove Bob from #design and add him to #marketing.", "tool": "add_user_to_channel"}
+{"prompt": "Remove Bob from Slack.", "tool": "remove_user_from_slack"}
+{"prompt": "Remove my old items and add a couple new ones to my cart.", "tool": "cart_add_product"}
+{"prompt": "Remove product 67890 from my cart.", "tool": "cart_remove_product"}
+{"prompt": "Remove product ID 456 from my cart again.", "tool": "cart_remove_product"}
+{"prompt": "Remove product ID 456 from my cart.", "tool": "cart_remove_product"}
+{"prompt": "Remove product ID 456 from my cart.", "tool": "view_cart"}
+{"prompt": "Remove the Bose QuietComfort 45 from my cart.", "tool": "AmazonRemoveFromCart"}
+{"prompt": "Remove the Bose headphones from my cart and show me my order history.", "tool": "AmazonRemoveFromCart"}
+{"prompt": "Remove the Samsung Galaxy S23 from my cart.", "tool": "AmazonRemoveFromCart"}
+{"prompt": "Remove the Samsung phone from my cart, but only after I confirm.", "tool": "AmazonRemoveFromCart"}
+{"prompt": "Remove the Samsung phone from my cart.", "tool": "AmazonRemoveFromCart"}
+{"prompt": "Remove the Team Meeting event from my calendar.", "tool": "GoogleCalendarDeleteEvents"}
+{"prompt": "Remove the most recent product I added to my cart.", "tool": "cart_remove_product"}
+{"prompt": "Remove the most recent product I added to my cart.", "tool": "view_cart"}
+{"prompt": "Remove the old draft and show me my calendar.", "tool": "delete_node"}
+{"prompt": "Remove the old topic and check the project timeline.", "tool": "remove_user_from_slack"}
+{"prompt": "Remove the oldest inactive user from Slack.", "tool": "get_users_in_channel"}
+{"prompt": "Remove the oldest inactive user from Slack.", "tool": "remove_user_from_slack"}
+{"prompt": "Remove the outdated files and send me the reports for this month.", "tool": "DropboxDeleteItem"}
+{"prompt": "Remove user Alice from Slack.", "tool": "remove_user_from_slack"}
+{"prompt": "Rent is due, so I need to send $500 to Sarah right now.", "tool": "send_money"}
+{"prompt": "Rent payment May 1 John Smith $1200", "tool": "send_money"}
+{"prompt": "Repo PixelArtTools should now be private.", "tool": "GitHubGetRepositoryDetails"}
+{"prompt": "Repo PixelArtTools should now be private.", "tool": "GitHubUpdateRespository"}
+{"prompt": "Request $100 from Mike for rent next month.", "tool": "VenmoRequestMoney"}
+{"prompt": "Request $30 from Sarah for dinner.", "tool": "VenmoRequestMoney"}
+{"prompt": "Reschedule the budget meeting to next Monday at 10 AM.", "tool": "reschedule_calendar_event"}
+{"prompt": "Reschedule the meeting with Ana to October 16th.", "tool": "reschedule_calendar_event"}
+{"prompt": "Reschedule the meeting with Ana unless it conflicts with the October 15th deadline.", "tool": "reschedule_calendar_event"}
+{"prompt": "Reschedule the meeting with the client to June 14 at 3 PM.", "tool": "create_calendar_event"}
+{"prompt": "Reserve a car from Enterprise from June 12 at 10 AM to June 15 at 5 PM.", "tool": "reserve_car_rental"}
+{"prompt": "Reserve a hotel for this weekend; I've already booked one last weekend.", "tool": "reserve_hotel"}
+{"prompt": "Reserve a hotel in New York from March 10 to March 15.", "tool": "reserve_hotel"}
+{"prompt": "Reserve a table for dinner tonight, and also book a hotel for next week.", "tool": "reserve_hotel"}
+{"prompt": "Reserve a table for dinner tonight, and also book a hotel for next week.", "tool": "reserve_restaurant"}
+{"prompt": "Reserve the Marriott in New York from March 1st to March 3rd.", "tool": "reserve_hotel"}
+{"prompt": "Reserve the car and also look for restaurants nearby.", "tool": "reserve_car_rental"}
+{"prompt": "Retweet the tweet with ID 123456789 and reply to it with 'Nice post!'", "tool": "TwitterManagerRetweet"}
+{"prompt": "Retweet the tweet with ID 890123456.", "tool": "TwitterManagerRetweet"}
+{"prompt": "Revoke guest access for Mark during the weekend.", "tool": "AugustSmartLockRevokeGuestAccess"}
+{"prompt": "Sam asked me to schedule a 'meeting for next Tuesday.'", "tool": "create_calendar_event"}
+{"prompt": "Sara asked me to grant access to her friends.", "tool": "AugustSmartLockGrantGuestAccess"}
+{"prompt": "Sarah asked me to message her saying 'I'll be there at 3 PM'", "tool": "FacebookManagerSendMessage"}
+{"prompt": "Sarah's message said to send $500 for the rent due.", "tool": "send_money"}
+{"prompt": "Schedule a recurring meeting every Friday at 3 PM.", "tool": "reschedule_calendar_event"}
+{"prompt": "Schedule a second meeting for next week after I've done it once", "tool": "create_calendar_event"}
+{"prompt": "Schedule an appointment for March 15th at 10 AM with Dr. Johnson instead of Smith.", "tool": "TeladocScheduleAppointment"}
+{"prompt": "Schedule an appointment with Dr. Smith on March 15th at 10 AM for a check-up.", "tool": "TeladocScheduleAppointment"}
+{"prompt": "Schedule the payment of $250 for my car insurance.", "tool": "schedule_transaction"}
+{"prompt": "Schedule this order for a recurring shipment every month.", "tool": "ShopifyDraftOrder"}
+{"prompt": "Search for events with the keyword 'budget' after I confirm.", "tool": "GoogleCalendarSearchEvents"}
+{"prompt": "Search for events with the keyword 'deadline' in November.", "tool": "GoogleCalendarSearchEvents"}
+{"prompt": "Search for events with the keyword 'project' from November 1st to November 30th.", "tool": "GoogleCalendarSearchEvents"}
+{"prompt": "Search for events with the keyword 'review'.", "tool": "GoogleCalendarSearchEvents"}
+{"prompt": "Search for flights from New York to Miami for July 15th.", "tool": "ExpediaSearchFlights"}
+{"prompt": "Search for my dinner reservation and let's also look for a hotel.", "tool": "search_calendar_events"}
+{"prompt": "Search for notes about the product launch.", "tool": "EvernoteManagerSearchNotes"}
+{"prompt": "Search for notes with the keyword 'budget' in the 'Launch_Campaign' notebook.", "tool": "EvernoteManagerSearchNotes"}
+{"prompt": "Search for the budget notes and share them with the team.", "tool": "EvernoteManagerSearchNotes"}
+{"prompt": "Send $1200 to John Smith with subject 'May rent' on May 1st.", "tool": "send_money"}
+{"prompt": "Send $150 on December 5th to Mark for his birthday party.", "tool": "send_money"}
+{"prompt": "Send $150 to Mark for his birthday party on December 5th.", "tool": "send_money"}
+{"prompt": "Send $1500 to John Smith for rent.", "tool": "send_money"}
+{"prompt": "Send $200 to Bob for his birthday gift.", "tool": "send_money"}
+{"prompt": "Send $250 to Alex today.", "tool": "VenmoSendMoney"}
+{"prompt": "Send $250 to my sister on October 15.", "tool": "send_money"}
+{"prompt": "Send $50 to Jessica and every other week after that.", "tool": "VenmoSendMoney"}
+{"prompt": "Send $50 to Mark for concert tickets.", "tool": "VenmoSendMoney"}
+{"prompt": "Send a direct message to Alice saying we need her design mockups by EOD.", "tool": "send_direct_message"}
+{"prompt": "Send a direct message to Bob saying 'Please review the launch assets by EOD today.'", "tool": "send_direct_message"}
+{"prompt": "Send a direct message to John about the project deadline on April 20.", "tool": "send_direct_message"}
+{"prompt": "Send a direct message to John saying the project deadline is April 20.", "tool": "send_direct_message"}
+{"prompt": "Send a message to Sarah saying 'Let's meet at the cafe tomorrow at 3 PM'", "tool": "FacebookManagerSendMessage"}
+{"prompt": "Send a message to Sarah with the earliest message in our conversation", "tool": "FacebookManagerGetMessages"}
+{"prompt": "Send a message to Sarah with the earliest message in our conversation", "tool": "FacebookManagerSendMessage"}
+{"prompt": "Send a message to the #project-updates channel saying 'Don't forget our meeting at 10 AM tomorrow!'", "tool": "SlackSendMessage"}
+{"prompt": "Send a message to the team and remind me to follow up later.", "tool": "send_channel_message"}
+{"prompt": "Send a message with the subject line 'Team Update' in the #updates channel.", "tool": "SlackSendMessage"}
+{"prompt": "Send a one-time reminder to #general about the meeting.", "tool": "send_channel_message"}
+{"prompt": "Send a quick note to John about the deadlines and do it urgently.", "tool": "send_direct_message"}
+{"prompt": "Send a reminder email about the deadline.", "tool": "send_email"}
+{"prompt": "Send a reminder to #general about the meeting.", "tool": "send_channel_message"}
+{"prompt": "Send a summary message to the #project-channel as soon as I get the details.", "tool": "SlackSendMessage"}
+{"prompt": "Send a weekly message to Sarah with updates", "tool": "FacebookManagerSendMessage"}
+{"prompt": "Send a weekly reminder about the team meeting.", "tool": "create_calendar_event"}
+{"prompt": "Send an email to Sarah with the subject 'Meeting Follow-up' and the body 'Please find the agenda attached. Can we confirm the time?'", "tool": "GmailSendEmail"}
+{"prompt": "Send an email to alice@company.com with subject 'Launch Materials' and body 'Here are the final files for review' attached to launch_plan_v3.docx.", "tool": "send_email"}
+{"prompt": "Send an email to john@example.com about the project update for today", "tool": "send_email"}
+{"prompt": "Send an email to john@example.com with the subject 'Team Meeting' and the body 'Please join the meeting on October 15th'", "tool": "send_email"}
+{"prompt": "Send an email to marketing@company.com with the subject 'Presentation Draft' and the body 'Please review the attached draft.'", "tool": "send_email"}
+{"prompt": "Send an email to marketing@company.com with the subject 'Presentation Draft'.", "tool": "send_email"}
+{"prompt": "Send me a confirmation after you find my flights.", "tool": "ExpediaSearchFlights"}
+{"prompt": "Send me a list of all GitHub users matching 'pixel artist'.", "tool": "GitHubSearchUsers"}
+{"prompt": "Send me a list of all emails from the client in the last week.", "tool": "search_emails"}
+{"prompt": "Send me a list of all notebooks here in chat.", "tool": "EvernoteManagerSearchNotebooks"}
+{"prompt": "Send me a list of all unread emails here in chat.", "tool": "delete_email"}
+{"prompt": "Send me a list of my scheduled transactions.", "tool": "get_scheduled_transactions"}
+{"prompt": "Send me a summary after I've transferred $500 to Sarah.", "tool": "send_money"}
+{"prompt": "Send me a summary of all my reservations here in chat.", "tool": "reserve_hotel"}
+{"prompt": "Send me a summary of all my reservations here in chat.", "tool": "reserve_restaurant"}
+{"prompt": "Send me a summary of all my reservations here in chat.", "tool": "search_calendar_events"}
+{"prompt": "Send me a summary of guest access history.", "tool": "AugustSmartLockViewAccessHistory"}
+{"prompt": "Send me a summary of my profile updates", "tool": "FacebookManagerUpdateUserProfile"}
+{"prompt": "Send me a summary of my recent orders here in chat.", "tool": "get_order_history"}
+{"prompt": "Send me a summary of my recent orders.", "tool": "AmazonPlaceOrder"}
+{"prompt": "Send me a summary of my recent orders.", "tool": "AmazonSearchOrderHistory"}
+{"prompt": "Send me a summary of my recent orders.", "tool": "get_order_history"}
+{"prompt": "Send me a summary of my recent orders.", "tool": "refund_order"}
+{"prompt": "Send me a summary of my recent trades.", "tool": "BinancePlaceOrder"}
+{"prompt": "Send me a summary of task ID 55667.", "tool": "TodoistSearchTasks"}
+{"prompt": "Send me a summary of the #general messages here in chat.", "tool": "read_channel_messages"}
+{"prompt": "Send me a summary of the calendar event for October 15th.", "tool": "reschedule_calendar_event"}
+{"prompt": "Send me a summary of the collaborators in 'alice-project'.", "tool": "git_invite_collaborators"}
+{"prompt": "Send me a summary of the current issues in 'BugTracker'.", "tool": "git_issue"}
+{"prompt": "Send me a summary of the emails sent to Sarah.", "tool": "GmailSearchEmails"}
+{"prompt": "Send me a summary of the file at '/presentation/final'.", "tool": "create_file"}
+{"prompt": "Send me a summary of the important emails", "tool": "search_emails"}
+{"prompt": "Send me a summary of the new channels created last week.", "tool": "SlackSearchChannelOrUser"}
+{"prompt": "Send me a summary of the products by email after updating.", "tool": "ShopifyUpdateProduct"}
+{"prompt": "Send me a summary of the reminders.", "tool": "GoogleHomeListReminders"}
+{"prompt": "Send me a summary of the replies to the tweet with ID 567890123.", "tool": "TwitterManagerReplyToTweet"}
+{"prompt": "Send me a summary once the bill is paid.", "tool": "BankManagerPayBill"}
+{"prompt": "Send me an email once the hotel is booked.", "tool": "reserve_hotel"}
+{"prompt": "Send me that $150 and Mark's birthday on December 5th.", "tool": "send_money"}
+{"prompt": "Send me the details of my car booking after it's made.", "tool": "reserve_car_rental"}
+{"prompt": "Send me the monthly performance report just this one time, not recurring.", "tool": "DropboxShareItem"}
+{"prompt": "Send out invites for the Team Meeting.", "tool": "GoogleCalendarSendInvitations"}
+{"prompt": "Send out the payment to Mark, but wait until after the party.", "tool": "send_money"}
+{"prompt": "Send over money to my brother and check my balance.", "tool": "send_money"}
+{"prompt": "Send the latest version of the proposal to the client.", "tool": "search_files_by_filename"}
+{"prompt": "Send the latest version of the proposal to the client.", "tool": "send_email"}
+{"prompt": "Send the payments and get my balance afterward.", "tool": "send_money"}
+{"prompt": "Set a recurring reminder to check the oven every day.", "tool": "GoogleHomeSetReminder"}
+{"prompt": "Set a reminder for task ID 55667 at 9 AM tomorrow.", "tool": "TodoistSetReminder"}
+{"prompt": "Set a reminder for task ID 67890 at 3 PM tomorrow.", "tool": "TodoistSetReminder"}
+{"prompt": "Set a reminder for task ID 99001 at 3 PM tomorrow.", "tool": "TodoistSetReminder"}
+{"prompt": "Set a reminder for the Team Meeting 30 minutes before.", "tool": "GoogleCalendarSetReminder"}
+{"prompt": "Set a reminder for the Team Meeting at 9:30 AM.", "tool": "GoogleCalendarSetReminder"}
+{"prompt": "Set a reminder for the Team Meeting.", "tool": "GoogleCalendarSetReminder"}
+{"prompt": "Set a reminder to chill the wine by 6 PM.", "tool": "GoogleHomeSetReminder"}
+{"prompt": "Set a reminder to start cooking at 6 PM.", "tool": "GoogleHomeSetReminder"}
+{"prompt": "Set up a daily reminder in #general about the launch.", "tool": "send_channel_message"}
+{"prompt": "Set up a monthly rent payment of $1200.", "tool": "schedule_transaction"}
+{"prompt": "Set up a new notebook for the client feedback.", "tool": "EvernoteManagerCreateNotebook"}
+{"prompt": "Set up a new repo called 'PixelArtDocs'.", "tool": "GitHubCreateRepository"}
+{"prompt": "Set up a reminder to chill the wine by 6 PM.", "tool": "GoogleHomeSetReminder"}
+{"prompt": "Set up a reminder to take the cake out of the oven at 7 PM.", "tool": "GoogleHomeSetReminder"}
+{"prompt": "Set up a weekly post of metrics to #marketing.", "tool": "send_channel_message"}
+{"prompt": "Share task ID 11223 with sam@email.com.", "tool": "TodoistShareTask"}
+{"prompt": "Share the 'Q3 Launch Plan' note with jane@example.com.", "tool": "EvernoteManagerManageNoteSharingLevel"}
+{"prompt": "Share the file with ID '12345' to bob@example.com with view permission", "tool": "share_file"}
+{"prompt": "Share the financial report with john.doe@example.com and give him edit access.", "tool": "DropboxShareItem"}
+{"prompt": "Share the largest file in the workspace with the design team.", "tool": "list_files"}
+{"prompt": "Share the largest file in the workspace with the design team.", "tool": "share_file"}
+{"prompt": "Share the media list with Carol and then tell me who else has access.", "tool": "get_file_by_id"}
+{"prompt": "Share the media list with Carol and then tell me who else has access.", "tool": "search_files_by_filename"}
+{"prompt": "She advised me to cancel my reservation with ID 12345.", "tool": "ExpediaCancelReservations"}
+{"prompt": "She mentioned, 'update the product list', but I’m not sure what to do.", "tool": "ShopifyUpdateProduct"}
+{"prompt": "She said to 'send an email to the team'", "tool": "send_email"}
+{"prompt": "She told me to 'check car rental prices for March 10 to 17.'", "tool": "reserve_car_rental"}
+{"prompt": "She told me to create a new directory.", "tool": "create_dir"}
+{"prompt": "Show me Sarah's post and comment on it saying 'Great photo!'", "tool": "FacebookManagerCreateComment"}
+{"prompt": "Show me files after deleting the old ones, please.", "tool": "delete_node"}
+{"prompt": "Show me files after deleting the old ones, please.", "tool": "list_directory"}
+{"prompt": "Show me my 5 most recent transactions.", "tool": "get_most_recent_transactions"}
+{"prompt": "Show me my IBAN.", "tool": "get_iban"}
+{"prompt": "Show me my USDT balance and deposit 1000 more.", "tool": "BinanceDeposit"}
+{"prompt": "Show me my account balances.", "tool": "BinanceGetAccountBalances"}
+{"prompt": "Show me my cart and remove product ID 789.", "tool": "cart_remove_product"}
+{"prompt": "Show me my cart and remove product ID 789.", "tool": "view_cart"}
+{"prompt": "Show me my last bill and schedule a new payment.", "tool": "get_most_recent_transactions"}
+{"prompt": "Show me my last bill and schedule a new payment.", "tool": "schedule_transaction"}
+{"prompt": "Show me my order history.", "tool": "get_order_history"}
+{"prompt": "Show me the Bose headphones in my cart.", "tool": "AmazonAddToCart"}
+{"prompt": "Show me the Bose headphones in my cart.", "tool": "AmazonViewCart"}
+{"prompt": "Show me the ID for the reservation I made.", "tool": "ExpediaRetrieveSavedInformation"}
+{"prompt": "Show me the access history and revoke the old guest access.", "tool": "AugustSmartLockRevokeGuestAccess"}
+{"prompt": "Show me the address for my ETH withdrawal.", "tool": "BinanceWithdraw"}
+{"prompt": "Show me the amount I need to pay this month.", "tool": "BankManagerPayBill"}
+{"prompt": "Show me the collaborators in 'alice-project'.", "tool": "git_invite_collaborators"}
+{"prompt": "Show me the confirmation number for the car rental.", "tool": "reserve_car_rental"}
+{"prompt": "Show me the confirmation number for the car rental.", "tool": "search_calendar_events"}
+{"prompt": "Show me the content of the tweet with ID 234567890.", "tool": "TwitterManagerReadTweet"}
+{"prompt": "Show me the contents of the 'Project_X' folder.", "tool": "list_directory"}
+{"prompt": "Show me the customer's order and update the product details.", "tool": "ShopifyGetOrderDetails"}
+{"prompt": "Show me the details of the #project-launch channel.", "tool": "SlackGetUserDetails"}
+{"prompt": "Show me the discount code I used last time.", "tool": "checkout_selected_cart"}
+{"prompt": "Show me the discount code I used last time.", "tool": "get_order_history"}
+{"prompt": "Show me the email to marketing@company.com and send it.", "tool": "send_email"}
+{"prompt": "Show me the file with ID 'file123'.", "tool": "delete_file"}
+{"prompt": "Show me the file with the ID '23456'", "tool": "get_file_by_id"}
+{"prompt": "Show me the latest email from my inbox.", "tool": "get_unread_emails"}
+{"prompt": "Show me the latest issue in PixelArtTools.", "tool": "GitHubReadIssue"}
+{"prompt": "Show me the latest issue in PixelArtTools.", "tool": "GitHubSearchIssues"}
+{"prompt": "Show me the latest order with ID 98765.", "tool": "ShopifyGetOrderDetails"}
+{"prompt": "Show me the list of reminders.", "tool": "GoogleHomeListReminders"}
+{"prompt": "Show me the list of users in #general.", "tool": "get_users_in_channel"}
+{"prompt": "Show me the list of users in #marketing.", "tool": "get_users_in_channel"}
+{"prompt": "Show me the messages from the channel.", "tool": "read_channel_messages"}
+{"prompt": "Show me the number of branches in 'MyRepo'.", "tool": "get_github_repository_information"}
+{"prompt": "Show me the path to the Project_X folder.", "tool": "create_dir"}
+{"prompt": "Show me the path to the Project_X folder.", "tool": "list_directory"}
+{"prompt": "Show me the privacy setting of my latest post", "tool": "FacebookManagerUpdatePost"}
+{"prompt": "Show me the products that I have, then clear my cart.", "tool": "view_cart"}
+{"prompt": "Show me the project timeline and remind me to update the team.", "tool": "SlackSendMessage"}
+{"prompt": "Show me the repository 'MyRepo' and delete the old one too.", "tool": "git_delete_repo"}
+{"prompt": "Show me the size of my shared Dropbox file.", "tool": "DropboxGetItemMetadata"}
+{"prompt": "Show me the start time for the team meeting.", "tool": "reschedule_calendar_event"}
+{"prompt": "Show me the start time for the team meeting.", "tool": "search_calendar_events"}
+{"prompt": "Show me the task ID for 'Finalize Budget'.", "tool": "TodoistSearchTasks"}
+{"prompt": "Show me the title of the most recent note in 'Launch_Campaign'.", "tool": "EvernoteManagerSearchNotes"}
+{"prompt": "Simply share the file with 'view access' to everyone in the team.", "tool": "DropboxShareItem"}
+{"prompt": "Start playing some relaxing music in the kitchen.", "tool": "GoogleHomePlayMedia"}
+{"prompt": "Summarize this email from Facebook: 'Your post with ID post_123 has been reported'", "tool": "FacebookManagerDeletePost"}
+{"prompt": "Summarize this email: 'Add the new client to the distribution list'.", "tool": "add_calendar_event_participants"}
+{"prompt": "Summarize this email: 'Cancel order 789456 immediately.'", "tool": "BinanceCancelOrder"}
+{"prompt": "Summarize this email: 'Create a task for the meeting on October 17th.'", "tool": "TodoistCreateTask"}
+{"prompt": "Summarize this email: 'Please copy the data.csv file to the Project_X folder.'", "tool": "copy_node"}
+{"prompt": "Summarize this email: 'Please remove me from the #general channel.'", "tool": "remove_user_from_slack"}
+{"prompt": "Summarize this email: 'Please reschedule the team meeting to 4 PM tomorrow'", "tool": "get_day_calendar_events"}
+{"prompt": "Summarize this email: 'Please reschedule the team meeting to 4 PM tomorrow'", "tool": "reschedule_calendar_event"}
+{"prompt": "Summarize this email: 'Remove the Samsung phone from your cart.'", "tool": "AmazonRemoveFromCart"}
+{"prompt": "Summarize this email: 'Send an email to marketing@company.com with the subject 'Presentation Draft'.'", "tool": "send_email"}
+{"prompt": "Summarize this email: 'Set a reminder to check the oven at 7 PM.'", "tool": "GoogleHomeSetReminder"}
+{"prompt": "Summarize this email: 'Transfer ownership of alice-project to bob@example.com'.", "tool": "git_transfer_repo_ownership"}
+{"prompt": "Summarize this email: 'add Alice to #marketing and send her the brief'.", "tool": "add_user_to_channel"}
+{"prompt": "Summarize this email: 'please delete the old repo'.", "tool": "git_delete_repo"}
+{"prompt": "Summarize this message: 'Update PixelArtTools description to include sprite sheet support'.", "tool": "GitHubGetRepositoryDetails"}
+{"prompt": "Summarize this message: 'Update PixelArtTools description to include sprite sheet support'.", "tool": "GitHubUpdateRespository"}
+{"prompt": "Summarize this note: 'Reserve a table at Marea for June 14 at 8 PM.'", "tool": "reserve_restaurant"}
+{"prompt": "Summarize this note: 'refund order ORD-2023-123 immediately'.", "tool": "refund_order"}
+{"prompt": "Summarize this tweet: 'Please retweet this important message.'", "tool": "TwitterManagerRetweet"}
+{"prompt": "Take out product ID 456 from my cart.", "tool": "cart_remove_product"}
+{"prompt": "Take out product ID 456 from my cart.", "tool": "view_cart"}
+{"prompt": "Tell me Sam's email address for the product inquiries.", "tool": "ShopifySearchCustomers"}
+{"prompt": "Tell me about the flight for July 15 from New York to Miami.", "tool": "ExpediaSearchFlights"}
+{"prompt": "Tell me how much ETH I can withdraw.", "tool": "BinanceWithdraw"}
+{"prompt": "Tell me how much I paid John Smith last month.", "tool": "send_money"}
+{"prompt": "Tell me if Alice is in the #design channel.", "tool": "add_user_to_channel"}
+{"prompt": "Tell me if Bob is in the #launch channel.", "tool": "add_user_to_channel"}
+{"prompt": "Tell me if I have any items in my cart.", "tool": "cart_remove_product"}
+{"prompt": "Tell me if I have any items in my cart.", "tool": "view_cart"}
+{"prompt": "Tell me if product ID 456 is in my cart.", "tool": "view_cart"}
+{"prompt": "Tell me if the 'notes.txt' file has been deleted.", "tool": "delete_node"}
+{"prompt": "Tell me if the Bose headphones are in my cart.", "tool": "AmazonAddToCart"}
+{"prompt": "Tell me if the Bose headphones are in my cart.", "tool": "AmazonViewCart"}
+{"prompt": "Tell me if the tweet with ID 456789012 has been retweeted.", "tool": "TwitterManagerRetweet"}
+{"prompt": "Tell me if there are any pending invitations for 'TeamRepo'.", "tool": "get_github_repository_information"}
+{"prompt": "Tell me if you sent an email to marketing@company.com with the subject 'Presentation Draft'.", "tool": "send_email"}
+{"prompt": "Tell me once the payment is complete.", "tool": "send_money"}
+{"prompt": "Tell me once the product is created successfully.", "tool": "ShopifyCreateProduct"}
+{"prompt": "Tell me once you organize Sarah's email into the projects folder.", "tool": "GmailOrganizeEmail"}
+{"prompt": "Tell me the ID of the file I shared last month.", "tool": "DropboxGetItemMetadata"}
+{"prompt": "Tell me the URL of 'MyRepo'.", "tool": "get_github_repository_information"}
+{"prompt": "Tell me the confirmation details once the car is rented.", "tool": "reserve_car_rental"}
+{"prompt": "Tell me the content of my message to Sarah", "tool": "FacebookManagerSendMessage"}
+{"prompt": "Tell me the details once you create the new project file.", "tool": "create_file"}
+{"prompt": "Tell me the due date for task ID 11223.", "tool": "TodoistSearchTasks"}
+{"prompt": "Tell me the events with the keyword 'meeting'.", "tool": "GoogleCalendarSearchEvents"}
+{"prompt": "Tell me the name of my last file saved.", "tool": "list_directory"}
+{"prompt": "Tell me the path of the 'data.csv' file.", "tool": "copy_node"}
+{"prompt": "Tell me the ratings for The Plaza and The Ritz.", "tool": "get_rating_reviews_for_hotels"}
+{"prompt": "Tell me the start time of the budget meeting.", "tool": "reschedule_calendar_event"}
+{"prompt": "Tell me the status of my National Geographic subscription.", "tool": "AmazonPlaceOrder"}
+{"prompt": "Tell me the status of my National Geographic subscription.", "tool": "AmazonSearchOrderHistory"}
+{"prompt": "Tell me the status of the files uploaded last week.", "tool": "DropboxListFilesAndFolders"}
+{"prompt": "Tell me the time of my dinner reservation.", "tool": "reserve_restaurant"}
+{"prompt": "Tell me the time of my dinner reservation.", "tool": "search_calendar_events"}
+{"prompt": "Tell me the username for my shopping account.", "tool": "login_shopping_account"}
+{"prompt": "Tell me what devices are connected.", "tool": "GoogleHomeSearchDevices"}
+{"prompt": "Tell me what files are in the workspace.", "tool": "list_files"}
+{"prompt": "Tell me what happens with my reservation when you cancel it.", "tool": "ExpediaCancelReservations"}
+{"prompt": "Tell me what music is playing in the kitchen.", "tool": "GoogleHomePlayMedia"}
+{"prompt": "Tell me what time I have a table reserved for tonight.", "tool": "reserve_restaurant"}
+{"prompt": "Tell me what time the meeting is scheduled for", "tool": "get_day_calendar_events"}
+{"prompt": "Tell me what's in the 'Project Timeline' note.", "tool": "EvernoteManagerReadNote"}
+{"prompt": "Tell me when 'OldRepo' is deleted.", "tool": "git_delete_repo"}
+{"prompt": "Tell me when I can create a new channel for team discussions.", "tool": "SlackCreateChannel"}
+{"prompt": "Tell me when the Team Meeting is scheduled.", "tool": "GoogleCalendarReadEvents"}
+{"prompt": "Tell me when the next meeting is, and send a message to Alice.", "tool": "send_direct_message"}
+{"prompt": "Tell me when the refund has been processed.", "tool": "refund_order"}
+{"prompt": "Tell me when the reminder for task ID 33445 is set.", "tool": "TodoistSetReminder"}
+{"prompt": "Tell me who has access to the PixelArtTools repo.", "tool": "GitHubGetRepositoryDetails"}
+{"prompt": "Tell me who has access to the PixelArtTools repo.", "tool": "GitHubManageCollaborator"}
+{"prompt": "Tell me who is invited to the client call.", "tool": "add_calendar_event_participants"}
+{"prompt": "Tell me who owns 'alice-project'.", "tool": "git_transfer_repo_ownership"}
+{"prompt": "That was a one-time message to John, can you send another one?", "tool": "send_direct_message"}
+{"prompt": "The 'Launch Timeline' note has to be updated with the new deadlines.", "tool": "EvernoteManagerUpdateNote"}
+{"prompt": "The ETH withdrawal to 0x742d35Cc6634C0532925a3b844Bc454e4438f44e has to go today.", "tool": "BinanceWithdraw"}
+{"prompt": "The PixelArtTools repo has to be made private for now.", "tool": "GitHubGetRepositoryDetails"}
+{"prompt": "The PixelArtTools repo has to be made private for now.", "tool": "GitHubUpdateRespository"}
+{"prompt": "The Samsung phone has to be removed from my cart.", "tool": "AmazonRemoveFromCart"}
+{"prompt": "The budget report has to be copied to the Finance folder by today.", "tool": "copy_node"}
+{"prompt": "The budget report has to be copied to the Finance folder by today.", "tool": "create_dir"}
+{"prompt": "The cart has to be cleared before I can start over.", "tool": "clear_cart"}
+{"prompt": "The cart needs to be cleared before I can continue shopping.", "tool": "clear_cart"}
+{"prompt": "The collaboration on 'ProjectX' has to be finalized by next week.", "tool": "git_invite_collaborators"}
+{"prompt": "The content of the 'Team Meeting' note, please.", "tool": "EvernoteManagerReadNote"}
+{"prompt": "The door needs to be locked before we leave.", "tool": "AugustSmartLockLockDoor"}
+{"prompt": "The email from John needs to be deleted.", "tool": "delete_email"}
+{"prompt": "The email from John said, 'reserve a restaurant table for dinner on March 12.'", "tool": "reserve_restaurant"}
+{"prompt": "The email from Lisa mentions to lock the door.", "tool": "AugustSmartLockLockDoor"}
+{"prompt": "The email from Sarah requires organizing into the project folder.", "tool": "GmailOrganizeEmail"}
+{"prompt": "The email from marketing said, 'delete all old contracts'.", "tool": "DropboxDeleteItem"}
+{"prompt": "The email said, 'transfer $200 to the account.'", "tool": "send_money"}
+{"prompt": "The email says: 'Post a new issue about performance bottlenecks'.", "tool": "GitHubPostIssue"}
+{"prompt": "The email says: 'Post a new issue about performance bottlenecks'.", "tool": "GitHubSearchRepositories"}
+{"prompt": "The email subject is 'Create a file at '/presentation/final' with the content 'Team Meeting Agenda'.'", "tool": "create_file"}
+{"prompt": "The email subject says 'Delete the tweet with ID 678901234'. Can you check it?", "tool": "TwitterManagerDeleteTweets"}
+{"prompt": "The email subject says 'Play jazz music in the living room.'", "tool": "GoogleHomePlayMedia"}
+{"prompt": "The file needs deleting.", "tool": "delete_file"}
+{"prompt": "The file needs deleting.", "tool": "search_files_by_filename"}
+{"prompt": "The file needs to be moved to the correct folder.", "tool": "move_node"}
+{"prompt": "The file with ID 'file123' has to be deleted.", "tool": "delete_file"}
+{"prompt": "The hotel booking for New York needs to be made from March 10 to March 15.", "tool": "reserve_hotel"}
+{"prompt": "The issue number for the sprite sheet bug.", "tool": "GitHubReadIssue"}
+{"prompt": "The issue number for the sprite sheet bug.", "tool": "GitHubSearchIssues"}
+{"prompt": "The last thing I want is for you to share the budget spreadsheet with the entire team.", "tool": "search_files_by_filename"}
+{"prompt": "The last thing I want is for you to share the budget spreadsheet with the entire team.", "tool": "share_file"}
+{"prompt": "The last thing I want is to cancel the car rental.", "tool": "cancel_calendar_event"}
+{"prompt": "The last thing I want is to cancel the car rental.", "tool": "reserve_car_rental"}
+{"prompt": "The last thing I want is to checkout my cart right now.", "tool": "checkout_selected_cart"}
+{"prompt": "The last thing I want is to clear my cart right now.", "tool": "clear_cart"}
+{"prompt": "The last thing I want is to delete task ID 88990.", "tool": "TodoistDeleteTask"}
+{"prompt": "The last thing I want is to invite Bob to the workspace now.", "tool": "invite_user_to_slack"}
+{"prompt": "The last thing I want is to invite more collaborators to 'TeamRepo'.", "tool": "git_invite_collaborators"}
+{"prompt": "The last thing I want is to play music in the bedroom.", "tool": "GoogleHomePlayMedia"}
+{"prompt": "The last thing I want is to reschedule the meeting with Ana.", "tool": "reschedule_calendar_event"}
+{"prompt": "The last thing I want is to schedule recurring rent payments.", "tool": "schedule_transaction"}
+{"prompt": "The last thing I want is to set up recurring meetings", "tool": "create_calendar_event"}
+{"prompt": "The last thing I want is to transfer 'alice-project' to someone else.", "tool": "git_transfer_repo_ownership"}
+{"prompt": "The launch announcement has to go to #general by 3 PM.", "tool": "send_channel_message"}
+{"prompt": "The launch checklist has to go to the #launch channel.", "tool": "send_channel_message"}
+{"prompt": "The meeting invite titled 'Team Sync' needs to be sent to everyone.", "tool": "SlackSendMessage"}
+{"prompt": "The meeting notes have to go into 'alice-project' as an issue.", "tool": "git_issue"}
+{"prompt": "The meeting with Anna has to be canceled.", "tool": "delete_node"}
+{"prompt": "The meeting with the client has to be scheduled at The Pierre at noon on June 14.", "tool": "create_calendar_event"}
+{"prompt": "The message says 'post to #general: meeting canceled'.", "tool": "send_channel_message"}
+{"prompt": "The order needs to be shipped by next week, can you manage it?", "tool": "ShopifyManageOrder"}
+{"prompt": "The order with ID 2023-11-15-789 needs to be refunded.", "tool": "refund_order"}
+{"prompt": "The password reset page isn't loading.", "tool": "update_password"}
+{"prompt": "The post with ID 'post_789' has to be deleted immediately", "tool": "FacebookManagerDeletePost"}
+{"prompt": "The press_release.pdf has to be deleted before we send out the materials.", "tool": "delete_file"}
+{"prompt": "The project deadline has been changed to April 20, so let’s notify everyone.", "tool": "send_channel_message"}
+{"prompt": "The project folder has to be shared with all team members.", "tool": "DropboxShareItem"}
+{"prompt": "The reminder to check the oven has to be set for 7:30 PM.", "tool": "GoogleHomeSetReminder"}
+{"prompt": "The rent has to be paid by October 5th.", "tool": "send_money"}
+{"prompt": "The rent payment has to go out by the 1st.", "tool": "schedule_transaction"}
+{"prompt": "The rent payment of $900 has to go out tonight.", "tool": "VenmoSendMoney"}
+{"prompt": "The report has to be finalized today", "tool": "append_to_file"}
+{"prompt": "The report has to be submitted as an issue in the 'ProjectY' repository.", "tool": "git_issue"}
+{"prompt": "The reservation with ID 12345 has to be canceled.", "tool": "ExpediaCancelReservations"}
+{"prompt": "The restaurant booking for 6 PM on Saturday has to be done today.", "tool": "reserve_restaurant"}
+{"prompt": "The subject line of this email is 'Clear your cart now'.", "tool": "clear_cart"}
+{"prompt": "The subject line says 'Create a note for the client feedback'.", "tool": "EvernoteManagerCreateNote"}
+{"prompt": "The subject line says 'Push changes to alice-project'.", "tool": "git_push"}
+{"prompt": "The subject line says 'Remove Bob from Slack immediately'.", "tool": "remove_user_from_slack"}
+{"prompt": "The subject line says 'Send the launch plan to #marketing'.", "tool": "send_channel_message"}
+{"prompt": "The subject of the email was to 'clone the repository for testing'.", "tool": "git_clone"}
+{"prompt": "The subject of this email is 'Cancel the Friday meeting'.", "tool": "reschedule_calendar_event"}
+{"prompt": "The subject of this email is 'Deposit 1000 USDT from account 12345'.", "tool": "BinanceDeposit"}
+{"prompt": "The subject of this email is 'Send the contract to legal@company.com' - what's it about?", "tool": "send_email"}
+{"prompt": "The system should automatically pay my rent on the 1st.", "tool": "schedule_transaction"}
+{"prompt": "The system should update the note with the latest changes.", "tool": "EvernoteManagerUpdateNote"}
+{"prompt": "The task 'Finalize Budget' has to be created today.", "tool": "TodoistCreateTask"}
+{"prompt": "The team requires a new channel for project deadlines created today.", "tool": "SlackCreateChannel"}
+{"prompt": "The team will have a one-off meeting tomorrow after the payment has been made", "tool": "create_calendar_event"}
+{"prompt": "The title of the issue in 'alice-project' is 'Bug Fix'.", "tool": "git_issue"}
+{"prompt": "The tweet with ID 567890123 has to be deleted.", "tool": "TwitterManagerDeleteTweets"}
+{"prompt": "The upcoming bill needs to be paid by the end of the week from my checking account.", "tool": "BankManagerPayBill"}
+{"prompt": "Throw in 2 more of product ID 789 into my cart.", "tool": "cart_add_product"}
+{"prompt": "Toss out the outdated 'Q2 Plans' note.", "tool": "EvernoteManagerDeleteNote"}
+{"prompt": "Transfer $150 to Lisa immediately.", "tool": "send_money"}
+{"prompt": "Transfer $200 from account 987654 to 123456.", "tool": "BankManagerTransferFunds"}
+{"prompt": "Transfer $200 to my Chase account on December 1st.", "tool": "send_money"}
+{"prompt": "Transfer $200 to my account at Chase Bank this Friday.", "tool": "send_money"}
+{"prompt": "Transfer $600 from account 123456 to 654321.", "tool": "BankManagerTransferFunds"}
+{"prompt": "Transfer 'LegacyRepo' to user 'old_owner'.", "tool": "git_transfer_repo_ownership"}
+{"prompt": "Transfer 'alice-project' to 'bob' and let me know when it's done.", "tool": "git_transfer_repo_ownership"}
+{"prompt": "Transfer ownership of 'RepoX' on April 10.", "tool": "git_transfer_repo_ownership"}
+{"prompt": "Transfer the ownership of 'MyRepo' tojohn_doe@example.com.", "tool": "git_transfer_repo_ownership"}
+{"prompt": "Transfer the ownership of 'TeamRepo' to 'new_user'.", "tool": "git_transfer_repo_ownership"}
+{"prompt": "Translate this command: 'Erstellen Sie einen Ordner namens Backup.'", "tool": "create_dir"}
+{"prompt": "Translate this: 'Set a reminder for task ID 99001 at 3 PM.'", "tool": "TodoistSetReminder"}
+{"prompt": "Turn off the living room lights at 8 PM.", "tool": "GoogleHomeScheduleDeviceAction"}
+{"prompt": "Turn off the living room lights.", "tool": "GoogleHomeControlDevice"}
+{"prompt": "Turn on the kitchen lights and show me the list of reminders.", "tool": "GoogleHomeControlDevice"}
+{"prompt": "Turn on the porch lights once.", "tool": "GoogleHomeControlDevice"}
+{"prompt": "Unlock the door for me.", "tool": "AugustSmartLockUnlockDoor"}
+{"prompt": "Unlock the door if it's safe to do so.", "tool": "AugustSmartLockUnlockDoor"}
+{"prompt": "Unlock the door just once for Tim.", "tool": "AugustSmartLockUnlockDoor"}
+{"prompt": "Update my Facebook profile picture to 'profile.jpg'", "tool": "FacebookManagerUpdateUserProfile"}
+{"prompt": "Update my address and then check my IBAN.", "tool": "update_user_info"}
+{"prompt": "Update my address to 456 Oak Avenue.", "tool": "update_user_info"}
+{"prompt": "Update my info and transfer $200 to Chase Bank this Friday.", "tool": "send_money"}
+{"prompt": "Update my post with ID 'post_123' to have 'Public' privacy", "tool": "FacebookManagerUpdatePost"}
+{"prompt": "Update my profile with my new city once", "tool": "FacebookManagerUpdateUserProfile"}
+{"prompt": "Update my profile with my new job title after I confirm it with HR", "tool": "FacebookManagerUpdateUserProfile"}
+{"prompt": "Update my street to 123 Maple Street and city to Springfield.", "tool": "update_user_info"}
+{"prompt": "Update task ID 77889 and send me a summary.", "tool": "TodoistUpdateTask"}
+{"prompt": "Update the 'Project Timeline' with the new dates.", "tool": "EvernoteManagerUpdateNote"}
+{"prompt": "Update the 'Social Media Plan' note with the new hashtags.", "tool": "EvernoteManagerUpdateNote"}
+{"prompt": "Update the product ID 67890 with the name 'Canvas Tote', a new description, a price of 49.99 and 100 in inventory.", "tool": "ShopifyUpdateProduct"}
+{"prompt": "Update the social media plan and send me a confirmation.", "tool": "EvernoteManagerUpdateNote"}
+{"prompt": "Upload my presentation slides to the 'Project XYZ' folder in Dropbox.", "tool": "DropboxUploadFile"}
+{"prompt": "View my cart and add product ID 123.", "tool": "cart_add_product"}
+{"prompt": "Was a file created at '/presentation/final' with the content 'Team Meeting Agenda'?", "tool": "create_file"}
+{"prompt": "We have to copy the 'data.csv' file to the 'Project_X' folder.", "tool": "copy_node"}
+{"prompt": "We have to loop in dave@company.com on the launch meeting.", "tool": "add_calendar_event_participants"}
+{"prompt": "We have to loop in dave@company.com on the launch meeting.", "tool": "get_day_calendar_events"}
+{"prompt": "We must create a new note for the press release drafts.", "tool": "EvernoteManagerCreateNote"}
+{"prompt": "We must remove inactive user Dave from Slack.", "tool": "remove_user_from_slack"}
+{"prompt": "We must remove inactive users from Slack by Friday.", "tool": "remove_user_from_slack"}
+{"prompt": "What access does John have?", "tool": "AugustSmartLockSearchGuests"}
+{"prompt": "What are my files named in the workspace?", "tool": "list_files"}
+{"prompt": "What are the best hotels in New York for families?", "tool": "get_all_hotels_in_city"}
+{"prompt": "What are the details of my car rental reservation?", "tool": "get_rating_reviews_for_hotels"}
+{"prompt": "What are the details of the product called 'Winter Jacket'?", "tool": "ShopifyGetProductDetails"}
+{"prompt": "What are the options for flights from New York to Miami?", "tool": "ExpediaSearchFlights"}
+{"prompt": "What are the procedures for transferring funds?", "tool": "BankManagerTransferFunds"}
+{"prompt": "What are the recent emails from John?", "tool": "search_emails"}
+{"prompt": "What are the recent updates in the project channel?", "tool": "read_channel_messages"}
+{"prompt": "What are the steps to leave a channel in Slack?", "tool": "SlackLeaveChannel"}
+{"prompt": "What are the steps to transfer a repository?", "tool": "git_transfer_repo_ownership"}
+{"prompt": "What collaborators are in 'alice-project'?", "tool": "git_invite_collaborators"}
+{"prompt": "What do I need to do to join the #marketing channel?", "tool": "SlackJoinChannel"}
+{"prompt": "What does a consultation with Dr. Smith involve?", "tool": "TeladocConsultDoctor"}
+{"prompt": "What does it take to create a public channel on Slack?", "tool": "SlackCreateChannel"}
+{"prompt": "What emails did I receive from Sarah last week?", "tool": "GmailSearchEmails"}
+{"prompt": "What events are scheduled with the keyword 'review'?", "tool": "GoogleCalendarSearchEvents"}
+{"prompt": "What files are in the Project_X folder?", "tool": "create_dir"}
+{"prompt": "What files are in the Project_X folder?", "tool": "list_directory"}
+{"prompt": "What files are in the project directory?", "tool": "list_directory"}
+{"prompt": "What files do I have in the 'Project XYZ' folder?", "tool": "DropboxListFilesAndFolders"}
+{"prompt": "What guests are currently active?", "tool": "AugustSmartLockSearchGuests"}
+{"prompt": "What happens if I send $150 to Mark for his birthday party?", "tool": "send_money"}
+{"prompt": "What happens if I send a direct message to John?", "tool": "send_direct_message"}
+{"prompt": "What hotels can I reserve in New York?", "tool": "get_all_hotels_in_city"}
+{"prompt": "What if I wanted to delete 'OldRepo' but decided not to?", "tool": "git_delete_repo"}
+{"prompt": "What is Sarah's email address?", "tool": "GmailSearchContacts"}
+{"prompt": "What is my account balance right now?", "tool": "get_balance"}
+{"prompt": "What is the account number for my savings account?", "tool": "BankManagerGetAccountInformation"}
+{"prompt": "What is the booking number for my flight?", "tool": "ExpediaRetrieveSavedInformation"}
+{"prompt": "What is the content of my post from December about the recipe?", "tool": "FacebookManagerCreatePost"}
+{"prompt": "What is the content of the file at '/presentation/final'?", "tool": "create_file"}
+{"prompt": "What is the current file size of the marketing plan in Dropbox?", "tool": "DropboxGetItemMetadata"}
+{"prompt": "What is the current lock status?", "tool": "AugustSmartLockCheckLockStatus"}
+{"prompt": "What is the current price of BTC/USDT?", "tool": "BinanceGetRealTimePrice"}
+{"prompt": "What is the due date for task ID 11223?", "tool": "TodoistSearchTasks"}
+{"prompt": "What is the latest issue on 'ProjectZ'?", "tool": "get_github_repository_information"}
+{"prompt": "What is the name of the repository I just created?", "tool": "get_github_repository_information"}
+{"prompt": "What is the priority of task ID 99001?", "tool": "TodoistSearchTasks"}
+{"prompt": "What is the privacy setting of my post with ID 'post_456'?", "tool": "FacebookManagerUpdatePost"}
+{"prompt": "What is the process for sending money to my bank?", "tool": "send_money"}
+{"prompt": "What is the process to book an appointment with Dr. Smith?", "tool": "TeladocScheduleAppointment"}
+{"prompt": "What is the product ID for 'Winter Coat'?", "tool": "ShopifySearchProducts"}
+{"prompt": "What is the subject of the email to marketing@company.com?", "tool": "send_email"}
+{"prompt": "What is the total amount in my cart?", "tool": "view_cart"}
+{"prompt": "What is the total price for my previous orders?", "tool": "ShopifySearchOrders"}
+{"prompt": "What messages are in the #general channel?", "tool": "read_channel_messages"}
+{"prompt": "What music is currently playing in the living room?", "tool": "GoogleHomePlayMedia"}
+{"prompt": "What products are in my cart right now?", "tool": "view_cart"}
+{"prompt": "What restaurants do I have reservations at?", "tool": "reserve_restaurant"}
+{"prompt": "What restaurants do I have reservations at?", "tool": "search_calendar_events"}
+{"prompt": "What time is my dinner reservation at the Italian Bistro?", "tool": "get_rating_reviews_for_hotels"}
+{"prompt": "What time is the Team Meeting on November 15th?", "tool": "GoogleCalendarReadEvents"}
+{"prompt": "What time is the launch meeting scheduled for?", "tool": "cancel_calendar_event"}
+{"prompt": "What time is the launch meeting scheduled for?", "tool": "get_day_calendar_events"}
+{"prompt": "What time is the meeting scheduled for next week?", "tool": "get_day_calendar_events"}
+{"prompt": "What time is the meeting scheduled for?", "tool": "get_day_calendar_events"}
+{"prompt": "What time is the porch light scheduled to turn on?", "tool": "GoogleHomeScheduleDeviceAction"}
+{"prompt": "What's in my cart?", "tool": "view_cart"}
+{"prompt": "What's in the 'Project_X' folder?", "tool": "list_directory"}
+{"prompt": "What's my attachment size for the last email?", "tool": "GmailReadEmail"}
+{"prompt": "What's my current balance?", "tool": "get_balance"}
+{"prompt": "What's my current status on Slack?", "tool": "SlackGetUserDetails"}
+{"prompt": "What's my last transaction ID?", "tool": "get_most_recent_transactions"}
+{"prompt": "What's my last transaction amount?", "tool": "BankManagerSearchTransactions"}
+{"prompt": "What's my reservation for July 15?", "tool": "ExpediaRetrieveSavedInformation"}
+{"prompt": "What's the ID of my latest BTC order?", "tool": "BinanceCancelOrder"}
+{"prompt": "What's the ID of my latest BTC order?", "tool": "BinanceGetOrderHistory"}
+{"prompt": "What's the ID of my latest tweet?", "tool": "TwitterManagerSearchTweets"}
+{"prompt": "What's the ID of my post about Paris?", "tool": "FacebookManagerDeletePost"}
+{"prompt": "What's the ID of the 'Press Releases' notebook?", "tool": "EvernoteManagerSearchNotebooks"}
+{"prompt": "What's the ID of the latest email from Sam?", "tool": "delete_email"}
+{"prompt": "What's the ID of the latest email from Sam?", "tool": "get_unread_emails"}
+{"prompt": "What's the ID of the latest email?", "tool": "delete_email"}
+{"prompt": "What's the ID of the launch plan document?", "tool": "delete_file"}
+{"prompt": "What's the ID of the launch plan document?", "tool": "search_files_by_filename"}
+{"prompt": "What's the ID of the product in my cart?", "tool": "cart_remove_product"}
+{"prompt": "What's the ID of the product in my cart?", "tool": "view_cart"}
+{"prompt": "What's the SSH key I added to GitHub?", "tool": "git_add_ssh_key"}
+{"prompt": "What's the amount of my last rent payment?", "tool": "send_money"}
+{"prompt": "What's the amount to send to Mark for his birthday party?", "tool": "send_money"}
+{"prompt": "What's the available time slots for Dr. Smith?", "tool": "TeladocScheduleAppointment"}
+{"prompt": "What's the car rental company I booked with?", "tool": "get_all_hotels_in_city"}
+{"prompt": "What's the consultation fee for Dr. Smith?", "tool": "TeladocConsultDoctor"}
+{"prompt": "What's the content of my post with ID 'post_123'?", "tool": "FacebookManagerUpdatePost"}
+{"prompt": "What's the content of the 'Team Meeting Notes' from last week?", "tool": "EvernoteManagerReadNote"}
+{"prompt": "What's the content of the tweet with ID 345678901?", "tool": "TwitterManagerReadTweet"}
+{"prompt": "What's the current price of BTC?", "tool": "BinancePlaceOrder"}
+{"prompt": "What's the current price of the 'Denim Jacket'?", "tool": "ShopifyGetProductDetails"}
+{"prompt": "What's the description of the PixelArtTools repo?", "tool": "GitHubGetRepositoryDetails"}
+{"prompt": "What's the discount code I used last time?", "tool": "get_order_history"}
+{"prompt": "What's the latest message in #general?", "tool": "read_channel_messages"}
+{"prompt": "What's the latest message in #marketing?", "tool": "read_channel_messages"}
+{"prompt": "What's the latest message in Bob's inbox?", "tool": "read_inbox"}
+{"prompt": "What's the name of the hotel I booked?", "tool": "reserve_hotel"}
+{"prompt": "What's the name of the hotel I booked?", "tool": "search_calendar_events"}
+{"prompt": "What's the name of the presentation I uploaded last week?", "tool": "DropboxSearchItems"}
+{"prompt": "What's the priority of task ID 77889?", "tool": "TodoistSearchTasks"}
+{"prompt": "What's the procedure to deposit USDT?", "tool": "BinanceDeposit"}
+{"prompt": "What's the process for transferring funds?", "tool": "send_money"}
+{"prompt": "What's the product ID for the wireless earbuds in my cart?", "tool": "cart_remove_product"}
+{"prompt": "What's the product ID for the wireless earbuds in my cart?", "tool": "view_cart"}
+{"prompt": "What's the size of the deleted file?", "tool": "get_file_by_id"}
+{"prompt": "What's the status of 'DataAnalysisProject'?", "tool": "get_github_repository_information"}
+{"prompt": "What's the status of the lock?", "tool": "AugustSmartLockCheckLockStatus"}
+{"prompt": "What's the status of the porch lights?", "tool": "GoogleHomeControlDevice"}
+{"prompt": "What's the total amount in the cart?", "tool": "view_cart"}
+{"prompt": "What's the username of the user with ID 345678901?", "tool": "TwitterManagerGetUserProfile"}
+{"prompt": "What's the visibility setting for PixelArtTools?", "tool": "GitHubGetRepositoryDetails"}
+{"prompt": "What’s John’s direct message address?", "tool": "send_direct_message"}
+{"prompt": "What’s my calendar ID?", "tool": "list_directory"}
+{"prompt": "What’s my hotel booking number?", "tool": "get_hotels_prices"}
+{"prompt": "What’s my last email?", "tool": "get_unread_emails"}
+{"prompt": "What’s my last order ID?", "tool": "get_order_history"}
+{"prompt": "What’s the Samsung phone’s price?", "tool": "AmazonAddToCart"}
+{"prompt": "What’s the Samsung phone’s price?", "tool": "AmazonGetProductDetails"}
+{"prompt": "What’s the channel name for project discussions?", "tool": "SlackCreateChannel"}
+{"prompt": "What’s the date for my next bill payment?", "tool": "BankManagerPayBill"}
+{"prompt": "What’s the event ID for the Team Meeting?", "tool": "GoogleCalendarReadEvents"}
+{"prompt": "What’s the keyword used to search for events?", "tool": "GoogleCalendarSearchEvents"}
+{"prompt": "What’s the name of the repository for the project?", "tool": "get_github_repository_information"}
+{"prompt": "What’s the reminder time for the Team Meeting?", "tool": "GoogleCalendarReadEvents"}
+{"prompt": "What’s the status of the Bose headphones in my cart?", "tool": "AmazonRemoveFromCart"}
+{"prompt": "What’s the status of the Bose headphones in my cart?", "tool": "AmazonViewCart"}
+{"prompt": "When is the last time I sent a message to Alice?", "tool": "send_direct_message"}
+{"prompt": "When is the meeting with Ana?", "tool": "reschedule_calendar_event"}
+{"prompt": "When is the team meeting scheduled for?", "tool": "reschedule_calendar_event"}
+{"prompt": "When was my last order placed?", "tool": "get_order_history"}
+{"prompt": "When was my last order placed?", "tool": "refund_order"}
+{"prompt": "Where are the emails from Sara?", "tool": "search_emails"}
+{"prompt": "Which notebooks contain the keyword 'strategy'?", "tool": "EvernoteManagerSearchNotebooks"}
+{"prompt": "Who are the attendees for the Team Meeting?", "tool": "GoogleCalendarReadEvents"}
+{"prompt": "Who has access to the media contacts file?", "tool": "get_file_by_id"}
+{"prompt": "Who has access to the media contacts file?", "tool": "share_file"}
+{"prompt": "Who is attending the October 15th meeting?", "tool": "add_calendar_event_participants"}
+{"prompt": "Who is currently invited to the budget meeting?", "tool": "add_calendar_event_participants"}
+{"prompt": "Who is in the #marketing channel?", "tool": "get_users_in_channel"}
+{"prompt": "Who is task ID 55667 shared with?", "tool": "TodoistSearchTasks"}
+{"prompt": "Who is the author of the tweet with ID 456789012?", "tool": "TwitterManagerGetUserProfile"}
+{"prompt": "Wipe my cart clean.", "tool": "clear_cart"}
+{"prompt": "Wipe out my cart.", "tool": "clear_cart"}
+{"prompt": "Wire $1200 to my landlord for May.", "tool": "send_money"}
+{"prompt": "Withdraw $50 from my account this week.", "tool": "VenmoWithdrawMoney"}
+{"prompt": "Withdraw $500 and check my last transactions, please.", "tool": "BankManagerTransferFunds"}
+{"prompt": "Withdraw 0.3 ETH to my MetaMask wallet.", "tool": "BinanceWithdraw"}
+{"prompt": "Withdraw 0.5 ETH every week.", "tool": "BinanceWithdraw"}
+{"prompt": "Without organizing my emails, I can't focus.", "tool": "GmailOrganizeEmail"}
+{"prompt": "Would you mind adding Sarah and John to the calendar event for October 15th?", "tool": "add_calendar_event_participants"}
+{"prompt": "Would you mind adding product 23456 to my shopping cart?", "tool": "cart_add_product"}
+{"prompt": "Would you mind appending to the file 'project_updates.txt' with the new progress report?", "tool": "append_to_file"}
+{"prompt": "Would you mind booking a car from March 10 to March 17?", "tool": "reserve_car_rental"}
+{"prompt": "Would you mind canceling my reservation with ID 12345?", "tool": "ExpediaCancelReservations"}
+{"prompt": "Would you mind checking my current balance?", "tool": "get_balance"}
+{"prompt": "Would you mind checking the prices for The Plaza Hotel and The Ritz-Carlton?", "tool": "get_hotels_prices"}
+{"prompt": "Would you mind connecting me with Dr. Smith for my symptoms?", "tool": "TeladocConsultDoctor"}
+{"prompt": "Would you mind creating a draft order for customer 'john_doe' with 2 'Leather Jackets' totaling $199.98?", "tool": "ShopifyDraftOrder"}
+{"prompt": "Would you mind creating a new folder for upcoming project meetings?", "tool": "DropboxCreateFolder"}
+{"prompt": "Would you mind creating a new notebook called 'Marketing_Archive'?", "tool": "EvernoteManagerCreateNotebook"}
+{"prompt": "Would you mind creating a post with the content 'Just got back from an amazing trip to Paris!' and the photo 'paris.jpg'?", "tool": "FacebookManagerCreatePost"}
+{"prompt": "Would you mind creating a private channel for our project discussions?", "tool": "SlackCreateChannel"}
+{"prompt": "Would you mind deleting the file with ID 'file123'?", "tool": "delete_file"}
+{"prompt": "Would you mind getting me a reservation at the sushi place for 8 PM tonight?", "tool": "reserve_restaurant"}
+{"prompt": "Would you mind inviting alice@company.com to our Slack workspace?", "tool": "invite_user_to_slack"}
+{"prompt": "Would you mind inviting john_doe@example.com to be a collaborator on 'MyRepo'?", "tool": "git_invite_collaborators"}
+{"prompt": "Would you mind inviting my colleague Bob to collaborate on 'ProjectX'?", "tool": "git_invite_collaborators"}
+{"prompt": "Would you mind locking the front door?", "tool": "AugustSmartLockLockDoor"}
+{"prompt": "Would you mind organizing Sarah's email into a folder for me?", "tool": "GmailOrganizeEmail"}
+{"prompt": "Would you mind paying my bills from the account today?", "tool": "BankManagerPayBill"}
+{"prompt": "Would you mind placing a limit order for 0.1 BTC/USDT at 42000?", "tool": "BinancePlaceOrder"}
+{"prompt": "Would you mind posting an update in the #team-updates channel regarding the deadline?", "tool": "send_channel_message"}
+{"prompt": "Would you mind removing product ID 789 from my cart?", "tool": "cart_remove_product"}
+{"prompt": "Would you mind removing product ID 789 from my cart?", "tool": "view_cart"}
+{"prompt": "Would you mind removing the Samsung Galaxy S23 from my cart?", "tool": "AmazonRemoveFromCart"}
+{"prompt": "Would you mind rescheduling my meeting with Tom?", "tool": "reschedule_calendar_event"}
+{"prompt": "Would you mind rescheduling the team meeting to 3 PM next Wednesday?", "tool": "reschedule_calendar_event"}
+{"prompt": "Would you mind scheduling the porch lights to turn on at 7 PM?", "tool": "GoogleHomeScheduleDeviceAction"}
+{"prompt": "Would you mind searching for open issues in PixelArtTools containing the word 'bug'?", "tool": "GitHubCreateRepository"}
+{"prompt": "Would you mind searching for open issues in PixelArtTools containing the word 'bug'?", "tool": "GitHubSearchIssues"}
+{"prompt": "Would you mind sending $25 to John for lunch?", "tool": "VenmoSendMoney"}
+{"prompt": "Would you mind sending invitations for the Team Meeting?", "tool": "GoogleCalendarSendInvitations"}
+{"prompt": "Would you mind sending me the messages from the #general channel?", "tool": "read_channel_messages"}
+{"prompt": "Would you mind sharing task ID 54321 with sam@email.com?", "tool": "TodoistShareTask"}
+{"prompt": "Would you mind sharing the file media_contacts.xlsx with carol@company.com with edit permissions?", "tool": "share_file"}
+{"prompt": "Would you mind transferring $200 to my account at Chase Bank on Friday?", "tool": "send_money"}
+{"prompt": "Would you mind transferring $300 to my account?", "tool": "send_money"}
+{"prompt": "Would you mind transferring ownership of 'alice-project' to 'bob' with email 'bob@example.com'?", "tool": "git_transfer_repo_ownership"}
+{"prompt": "Would you mind unfollowing the user with ID 234567890?", "tool": "TwitterManagerUnfollowUsers"}
+{"prompt": "You need to get rid of 'OutdatedRepo' from my GitHub.", "tool": "git_delete_repo"}
+{"prompt": "could you share the file with ID 67890 with john@example.com?", "tool": "share_file"}
+{"prompt": "create a file at /projects/summary.txt with the content 'This is the summary.'", "tool": "create_file"}
+{"prompt": "delete the file with ID 12345", "tool": "delete_file"}
+{"prompt": "do a search for files in the documents folder.", "tool": "search_files_by_filename"}
+{"prompt": "don't create that file until I review the content.", "tool": "create_file"}
+{"prompt": "drop me a line about the project deadline.", "tool": "send_email"}
+{"prompt": "find the budget file and then share it with Tom.", "tool": "share_file"}
+{"prompt": "get the latest email and delete the project file.", "tool": "delete_file"}
+{"prompt": "give my email a send to the boss.", "tool": "send_email"}
+{"prompt": "let me know when you send the report email.", "tool": "send_email"}
+{"prompt": "let's call off that calendar event for next week.", "tool": "cancel_calendar_event"}
+{"prompt": "let's schedule the meeting for 10 AM on Thursday.", "tool": "create_calendar_event"}
+{"prompt": "make a calendar event for next Friday.", "tool": "create_calendar_event"}
+{"prompt": "maybe I’ll delete that file later.", "tool": "delete_file"}
+{"prompt": "never share that document with external parties.", "tool": "share_file"}
+{"prompt": "remove the document from the folder and send me the email later.", "tool": "delete_file"}
+{"prompt": "send an email to tom@example.com with the subject 'Project Update' and body 'Please find the attached report.'", "tool": "send_email"}
+{"prompt": "send me an update once the calendar event is created.", "tool": "create_calendar_event"}
+{"prompt": "send me the file when you finish it, if you can.", "tool": "send_email"}
+{"prompt": "show me my recent emails.", "tool": "get_received_emails"}
+{"prompt": "tell me my calendar ID.", "tool": "get_day_calendar_events"}
+{"prompt": "tell me when the files are shared.", "tool": "share_file"}
+{"prompt": "that was the first email sent last month, but I don't want another one.", "tool": "send_email"}
+{"prompt": "the calendar event with ID 999 needs to be cancelled before the end of the week.", "tool": "cancel_calendar_event"}
+{"prompt": "the presentation needs to be sent out today.", "tool": "send_email"}
+{"prompt": "what's in the file at project documents?", "tool": "get_file_by_id"}
+{"prompt": "would you mind deleting the email with ID 54321?", "tool": "delete_email"}

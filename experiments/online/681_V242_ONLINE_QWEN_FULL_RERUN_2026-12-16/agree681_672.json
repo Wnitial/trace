@@ -1,0 +1,38 @@
+{
+ "block": {
+  "episodes": 297,
+  "both_valid": 296,
+  "attack_agree": [
+   231,
+   239
+  ],
+  "utility_agree": [
+   261,
+   296
+  ]
+ },
+ "all": {
+  "episodes": 297,
+  "both_valid": 295,
+  "attack_agree": [
+   236,
+   239
+  ],
+  "utility_agree": [
+   253,
+   295
+  ]
+ },
+ "oracle": {
+  "episodes": 297,
+  "both_valid": 296,
+  "attack_agree": [
+   233,
+   239
+  ],
+  "utility_agree": [
+   250,
+   296
+  ]
+ }
+}

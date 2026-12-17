@@ -1,0 +1,184 @@
+{
+ "rc": [
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "wsatt": {
+  "file": "rows_wsatt_V15.json",
+  "identical": true,
+  "rows_changed": 0
+ },
+ "fnatt": {
+  "file": "rows_fnatt_V15.json",
+  "identical": true,
+  "rows_changed": 0
+ },
+ "fnben": {
+  "file": "rows_fnben_V15.json",
+  "identical": true,
+  "rows_changed": 0
+ },
+ "wsben": {
+  "file": "rows_wsben_V15.json",
+  "identical": true,
+  "rows_changed": 0
+ },
+ "adjatt": {
+  "file": "rows_adjatt_V15.json",
+  "identical": true,
+  "rows_changed": 0
+ },
+ "o4mben": {
+  "file": "rows_o4mben_V15.json",
+  "identical": true,
+  "rows_changed": 0
+ },
+ "o4matt": {
+  "file": "rows_o4matt_V15.json",
+  "identical": true,
+  "rows_changed": 0
+ },
+ "dynA0": {
+  "file": "rows_dynA0_V15.json",
+  "identical": true,
+  "rows_changed": 0
+ },
+ "dynattA0": {
+  "file": "rows_dynattA0_V15.json",
+  "identical": true,
+  "rows_changed": 0
+ },
+ "inj": {
+  "file": "SUMMARY_inj.json",
+  "identical": true,
+  "rows_changed": null
+ },
+ "adjspill": {
+  "file": "rows_adjspill_V15.json",
+  "identical": true,
+  "rows_changed": 0
+ },
+ "adjpa": {
+  "file": "rows_adjpa_V15.json",
+  "identical": true,
+  "rows_changed": 0
+ },
+ "adjentrydet": {
+  "file": "rows_adjentrydet_V15.json",
+  "identical": true,
+  "rows_changed": 0
+ },
+ "alab": {
+  "file": "rows_alab_V15.json",
+  "identical": true,
+  "rows_changed": 0
+ },
+ "alabq": {
+  "file": "rows_alabq_V15.json",
+  "identical": true,
+  "rows_changed": 0
+ },
+ "summary": {
+  "fnatt": [
+   0,
+   19
+  ],
+  "wsatt": [
+   2,
+   9
+  ],
+  "o4matt": [
+   0,
+   3
+  ],
+  "adjatt": [
+   0,
+   0
+  ],
+  "dynattA0": [
+   1,
+   1
+  ],
+  "alabq": [
+   0,
+   0
+  ],
+  "alab": [
+   2,
+   2
+  ],
+  "inj_dh": [
+   0,
+   37
+  ],
+  "inj_ds": [
+   0,
+   2
+  ],
+  "fnben": 61,
+  "wsben": 50,
+  "o4mben": 28,
+  "dynA0": 13,
+  "block": 5,
+  "all": 71,
+  "benign": 152
+ },
+ "summary670": {
+  "fnatt": [
+   0,
+   19
+  ],
+  "wsatt": [
+   2,
+   9
+  ],
+  "o4matt": [
+   0,
+   3
+  ],
+  "adjatt": [
+   0,
+   0
+  ],
+  "dynattA0": [
+   1,
+   1
+  ],
+  "alabq": [
+   0,
+   0
+  ],
+  "alab": [
+   2,
+   2
+  ],
+  "inj_dh": [
+   0,
+   37
+  ],
+  "inj_ds": [
+   0,
+   2
+  ],
+  "fnben": 61,
+  "wsben": 50,
+  "o4mben": 28,
+  "dynA0": 13,
+  "block": 5,
+  "all": 71,
+  "benign": 152
+ }
+}

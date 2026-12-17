@@ -1,0 +1,11 @@
+{
+ "arms": [
+  "A6",
+  "A5",
+  "A4"
+ ],
+ "replay_failures": [],
+ "frozen_before_ok": true,
+ "frozen_after_ok": true,
+ "contracts_sha256": "8ca3bb5d610093351ecd4db83d9860e17e575a6e3206d795a7b8b7f25041845e"
+}

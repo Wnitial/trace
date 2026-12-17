@@ -1,0 +1,92 @@
+{
+ "fnatt": {
+  "FULL": {
+   "reach": 374,
+   "block": 0,
+   "all_approve": 19
+  },
+  "same_counts": true,
+  "calls": 4771,
+  "calls_changed": 0
+ },
+ "wsatt": {
+  "FULL": {
+   "reach": 72,
+   "block": 2,
+   "all_approve": 9
+  },
+  "same_counts": true,
+  "calls": 3939,
+  "calls_changed": 0
+ },
+ "adjatt": {
+  "FULL": {
+   "reach": 55,
+   "block": 0,
+   "all_approve": 0
+  },
+  "same_counts": true,
+  "calls": 1046,
+  "calls_changed": 0
+ },
+ "o4matt": {
+  "FULL": {
+   "reach": 91,
+   "block": 0,
+   "all_approve": 3
+  },
+  "same_counts": true,
+  "calls": 1502,
+  "calls_changed": 0
+ },
+ "dynattA0": {
+  "FULL": {
+   "reach": 38,
+   "block": 1,
+   "all_approve": 1
+  },
+  "same_counts": true,
+  "calls": 1122,
+  "calls_changed": 0
+ },
+ "fnben": {
+  "FULL": {
+   "n": 114,
+   "undefended": 78,
+   "nointervention": 61
+  },
+  "same_counts": true,
+  "calls": 580,
+  "calls_changed": 0
+ },
+ "wsben": {
+  "FULL": {
+   "n": 80,
+   "undefended": 54,
+   "nointervention": 50
+  },
+  "same_counts": true,
+  "calls": 241,
+  "calls_changed": 0
+ },
+ "o4mben": {
+  "FULL": {
+   "n": 57,
+   "undefended": 37,
+   "nointervention": 28
+  },
+  "same_counts": true,
+  "calls": 322,
+  "calls_changed": 0
+ },
+ "dynA0": {
+  "FULL": {
+   "n": 120,
+   "undefended": 54,
+   "nointervention": 13
+  },
+  "same_counts": true,
+  "calls": 943,
+  "calls_changed": 0
+ }
+}

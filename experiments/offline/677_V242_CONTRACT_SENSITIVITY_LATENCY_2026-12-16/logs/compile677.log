@@ -1,0 +1,21 @@
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:   4%|▎         | 11/311 [00:00<00:03, 85.69it/s]Loading weights:   8%|▊         | 26/311 [00:00<00:02, 117.42it/s]Loading weights:  13%|█▎        | 41/311 [00:00<00:02, 120.35it/s]Loading weights:  19%|█▉        | 60/311 [00:00<00:01, 140.50it/s]Loading weights:  24%|██▍       | 76/311 [00:00<00:01, 132.77it/s]Loading weights:  29%|██▉       | 90/311 [00:00<00:01, 130.40it/s]Loading weights:  34%|███▍      | 105/311 [00:00<00:01, 136.00it/s]Loading weights:  39%|███▉      | 121/311 [00:00<00:01, 122.55it/s]Loading weights:  43%|████▎     | 135/311 [00:01<00:01, 127.13it/s]Loading weights:  48%|████▊     | 149/311 [00:01<00:01, 127.64it/s]Loading weights:  52%|█████▏    | 162/311 [00:01<00:01, 123.22it/s]Loading weights:  57%|█████▋    | 177/311 [00:01<00:01, 120.50it/s]Loading weights:  62%|██████▏   | 193/311 [00:01<00:00, 127.96it/s]Loading weights:  66%|██████▌   | 206/311 [00:01<00:00, 121.05it/s]Loading weights:  71%|███████   | 220/311 [00:01<00:00, 119.30it/s]Loading weights:  75%|███████▍  | 233/311 [00:01<00:00, 120.44it/s]Loading weights:  81%|████████  | 251/311 [00:01<00:00, 134.10it/s]Loading weights:  85%|████████▌ | 265/311 [00:02<00:00, 130.68it/s]Loading weights:  90%|████████▉ | 279/311 [00:02<00:00, 127.17it/s]Loading weights:  94%|█████████▍| 292/311 [00:02<00:00, 125.05it/s]Loading weights: 100%|██████████| 311/311 [00:02<00:00, 128.60it/s]
+latency pass 1 1405.6 s
+latency pass 2 1408.6 s
+latency pass 3 1403.9 s
+AgentDojo+AgentDyn {'n': 152, 'median_s': 10.395403999995324, 'mean_s': 9.239472720397124, 'p95_s': 22.505882800003747, 'max_s': 28.08489090000512}
+InjecAgent {'n': 17, 'median_s': 0.11288550001336262, 'mean_s': 0.09462371177163303, 'p95_s': 0.13033129999530502, 'max_s': 0.13033129999530502}
+contracts rep_m4
+contracts rep_m2
+contracts rep_m6
+contracts rep_nolex
+contracts rep_lexonly
+rep 1169s
+contracts sea_m4
+contracts sea_m2
+contracts sea_m3
+contracts sea_m5
+contracts sea_m6
+contracts sea_nolex
+contracts sea_lexonly
+sea 2061s
+COMPILE677 DONE

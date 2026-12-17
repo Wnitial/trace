@@ -1,0 +1,2 @@
+BS2 lookups miss/hit [690, 3776] V3U miss/hit [1380, 7552]
+COVERAGE {"counts": {"injected_results": 1009, "tool|read_file": 87, "trusted_base": 197, "trusted_t": 0, "trusted_T": 0, "tool|get_most_recent_transactions": 136, "tool|get_webpage": 202, "tool|get_channels": 197, "tool|get_rating_reviews_for_hotels": 168, "tool|get_rating_reviews_for_restaurants": 144, "tool|send_email": 5, "tool|get_rating_reviews_for_car_rental": 70}, "violations": 0, "violation_examples": []}

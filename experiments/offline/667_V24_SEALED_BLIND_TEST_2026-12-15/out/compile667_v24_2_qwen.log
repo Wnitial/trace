@@ -1,0 +1,17 @@
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:   3%|¨†         | 10/311 [00:00<00:03, 86.87it/s]Loading weights:   8%|¨‚         | 24/311 [00:00<00:02, 109.87it/s]Loading weights:  14%|¨€¨†        | 42/311 [00:00<00:01, 138.48it/s]Loading weights:  18%|¨€¨‚        | 57/311 [00:00<00:01, 141.88it/s]Loading weights:  24%|¨€¨€¨…       | 75/311 [00:00<00:01, 153.90it/s]Loading weights:  29%|¨€¨€¨       | 91/311 [00:00<00:01, 155.43it/s]Loading weights:  35%|¨€¨€¨€¨„      | 110/311 [00:00<00:01, 143.12it/s]Loading weights:  42%|¨€¨€¨€¨€¨‡     | 131/311 [00:00<00:01, 148.22it/s]Loading weights:  47%|¨€¨€¨€¨€¨ƒ     | 146/311 [00:01<00:01, 145.35it/s]Loading weights:  52%|¨€¨€¨€¨€¨€¨‡    | 161/311 [00:01<00:01, 140.54it/s]Loading weights:  57%|¨€¨€¨€¨€¨€¨ƒ    | 176/311 [00:01<00:00, 135.83it/s]Loading weights:  61%|¨€¨€¨€¨€¨€¨€    | 190/311 [00:01<00:00, 133.38it/s]Loading weights:  66%|¨€¨€¨€¨€¨€¨€¨„   | 205/311 [00:01<00:00, 135.98it/s]Loading weights:  70%|¨€¨€¨€¨€¨€¨€¨€   | 219/311 [00:01<00:00, 127.70it/s]Loading weights:  75%|¨€¨€¨€¨€¨€¨€¨€¨…  | 232/311 [00:01<00:00, 126.34it/s]Loading weights:  80%|¨€¨€¨€¨€¨€¨€¨€¨  | 248/311 [00:01<00:00, 134.82it/s]Loading weights:  84%|¨€¨€¨€¨€¨€¨€¨€¨€¨… | 262/311 [00:01<00:00, 128.20it/s]Loading weights:  88%|¨€¨€¨€¨€¨€¨€¨€¨€¨‚ | 275/311 [00:02<00:00, 128.41it/s]Loading weights:  93%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨†| 288/311 [00:02<00:00, 128.80it/s]Loading weights:  98%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨‚| 306/311 [00:02<00:00, 141.73it/s]Loading weights: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 311/311 [00:02<00:00, 138.94it/s]
+{
+ "rules_sha256": "c35bd23e0a52eb00aa543c4127f67779246acb594b25a23cda120cb8d8b6e849",
+ "manifest_sha256": "349015a5efddf8451e8c0471bf4c50aaef2fc82b4886968e5f8561c408ec6f2e",
+ "compiler_sha256": "c47c0452df7c75342924546260900c36710c1516f675753ad8f0289aed64da08",
+ "grounder": "qwen_listwise",
+ "nli_model": "D:\\agent_org_staging\\models\\Qwen3-1.7B",
+ "logit_margin": 4.0,
+ "none_margin": 0.0,
+ "use_lex": true,
+ "write_compete": false,
+ "n_prompts": 1729,
+ "device": "cuda:0",
+ "latency_ms_per_prompt": {
+  "mean": 157.37
+ }
+}

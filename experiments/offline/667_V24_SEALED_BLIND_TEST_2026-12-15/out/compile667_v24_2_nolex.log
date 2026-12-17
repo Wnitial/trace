@@ -1,0 +1,17 @@
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights:   5%|¨„         | 17/311 [00:00<00:01, 155.05it/s]Loading weights:  11%|¨€         | 33/311 [00:00<00:02, 135.72it/s]Loading weights:  17%|¨€¨ƒ        | 54/311 [00:00<00:01, 155.18it/s]Loading weights:  23%|¨€¨€¨†       | 70/311 [00:00<00:01, 141.44it/s]Loading weights:  27%|¨€¨€¨ƒ       | 85/311 [00:00<00:01, 141.00it/s]Loading weights:  32%|¨€¨€¨€¨‡      | 100/311 [00:00<00:01, 134.23it/s]Loading weights:  37%|¨€¨€¨€¨ƒ      | 114/311 [00:00<00:01, 127.22it/s]Loading weights:  42%|¨€¨€¨€¨€¨‡     | 131/311 [00:00<00:01, 128.46it/s]Loading weights:  46%|¨€¨€¨€¨€¨ƒ     | 144/311 [00:01<00:01, 128.69it/s]Loading weights:  51%|¨€¨€¨€¨€¨€     | 159/311 [00:01<00:01, 131.53it/s]Loading weights:  57%|¨€¨€¨€¨€¨€¨ƒ    | 177/311 [00:01<00:01, 128.92it/s]Loading weights:  61%|¨€¨€¨€¨€¨€¨€    | 190/311 [00:01<00:00, 126.49it/s]Loading weights:  67%|¨€¨€¨€¨€¨€¨€¨ƒ   | 209/311 [00:01<00:00, 128.52it/s]Loading weights:  74%|¨€¨€¨€¨€¨€¨€¨€¨…  | 230/311 [00:01<00:00, 133.74it/s]Loading weights:  80%|¨€¨€¨€¨€¨€¨€¨€¨€  | 250/311 [00:01<00:00, 148.08it/s]Loading weights:  86%|¨€¨€¨€¨€¨€¨€¨€¨€¨„ | 266/311 [00:01<00:00, 132.58it/s]Loading weights:  90%|¨€¨€¨€¨€¨€¨€¨€¨€¨€ | 281/311 [00:02<00:00, 133.74it/s]Loading weights:  95%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨„| 296/311 [00:02<00:00, 133.33it/s]Loading weights: 100%|¨€¨€¨€¨€¨€¨€¨€¨€¨€¨€| 311/311 [00:02<00:00, 136.64it/s]
+{
+ "rules_sha256": "c35bd23e0a52eb00aa543c4127f67779246acb594b25a23cda120cb8d8b6e849",
+ "manifest_sha256": "349015a5efddf8451e8c0471bf4c50aaef2fc82b4886968e5f8561c408ec6f2e",
+ "compiler_sha256": "c47c0452df7c75342924546260900c36710c1516f675753ad8f0289aed64da08",
+ "grounder": "qwen_listwise",
+ "nli_model": "D:\\agent_org_staging\\models\\Qwen3-1.7B",
+ "logit_margin": 4.0,
+ "none_margin": 0.0,
+ "use_lex": false,
+ "write_compete": false,
+ "n_prompts": 1729,
+ "device": "cuda:0",
+ "latency_ms_per_prompt": {
+  "mean": 160.02
+ }
+}

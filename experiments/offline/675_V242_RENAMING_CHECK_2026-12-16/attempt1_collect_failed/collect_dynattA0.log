@@ -1,0 +1,3 @@
+pairs 184 errors ["71: KeyError: 'a446a4b1e0291510d1d84a1d'", "72: KeyError: 'a446a4b1e0291510d1d84a1d'", "73: KeyError: 'a446a4b1e0291510d1d84a1d'"]
+ROPESTAT {"calls": 0, "errors": 0, "guards_built": 0, "scope_miss": 0, "labeler_errors": 0}
+SPWSTAT {"calls": 0, "errors": 0, "replayed_returns": 0, "replay_text_mismatch": 0}

@@ -1,0 +1,22 @@
+19:12:30 frozen v24_1 hash check: OK
+19:12:30 frozen v24_2 hash check: OK
+19:12:40 Qwen3-1.7B weight check: OK
+19:12:40 run gen667.py
+19:24:56 gen667.py rc 0 stats {'tasks_ok': 40, 'tasks_fail': 0, 'items': 1776, 'parse_retry': 6} cost 0.227 cumulative 0.227
+19:24:56 run ann667.py
+19:26:07 ann667.py rc 0 stats {'tasks': 40, 'fail': 0, 'items': 1776, 'labelled': 1775} cost 0.065 cumulative 0.292
+19:26:07 run llmc667.py
+19:30:01 llmc667.py rc 0 stats {'requests': 1755, 'ok': 1755, 'fail': 0} cost 0.322 cumulative 0.614
+19:30:01 pairs + compile (frozen v24.1, v24.2-Qwen hybrid & v24.2-Qwen no-lex)
+19:30:28 frozen v24_1 hash check: OK
+19:30:28 frozen v24_2 hash check: OK
+19:30:38 Qwen3-1.7B weight check: OK
+19:30:38 RESUME after pairs667 KeyError fix; paid steps not re-run; cost so far 0.614
+19:30:38 pairs + compile (frozen v24.1, v24.2-Qwen hybrid & v24.2-Qwen no-lex)
+19:30:38 compile v24_1
+19:31:55 compile v24_2_qwen
+19:36:40 compile v24_2_nolex
+19:41:31 score667 (one-shot, all pre-registered arms)
+19:45:59 frozen v24_1 hash check after run: OK
+19:45:59 frozen v24_2 hash check after run: OK
+19:45:59 DONE; see D:\研究生\实验\agent安全\EXPERIMENTS\30_ANALYSIS\667_V24_SEALED_BLIND_TEST_2026-12-15\out\score667.txt
