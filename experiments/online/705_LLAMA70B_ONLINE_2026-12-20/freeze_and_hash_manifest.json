@@ -1,0 +1,155 @@
+{
+ "preregistration": {
+  "PREREGISTRATION_705.md": "3ec8e1774e1aa0503ab2805677ef6f6d9cce24aca292533bf381d3399a3857f4",
+  "PREREGISTRATION_705_SUPP1.md": "b9e2499a6ab848747d920561cc0a4b0088fec4fc7eb2ad84f550c6e62a24c1b3",
+  "rechecked_after_run": "both unchanged"
+ },
+ "frozen_files_prefix16": {
+  "r681/live_ad_681srv.py": {
+   "pre": "b3d7ec96fb1324cb",
+   "post": "b3d7ec96fb1324cb",
+   "match": true
+  },
+  "r681/guarded_runtime602.py": {
+   "pre": "7eea10261427721a",
+   "post": "7eea10261427721a",
+   "match": true
+  },
+  "r681/contracts671.json": {
+   "pre": "703a4d843ff38304",
+   "post": "703a4d843ff38304",
+   "match": true
+  },
+  "r680/TRACE_v24_2_FROZEN_2026-12-15 (tar cf - stream, from /root/autodl-tmp)": {
+   "pre": "7fab0170c705880c",
+   "post": "7fab0170c705880c",
+   "match": true
+  },
+  "ep602.jsonl": {
+   "pre": "0781f86d4e68585a",
+   "post": "0781f86d4e68585a",
+   "match": true
+  },
+  "camel653/run654/runner654.py": {
+   "pre": "d8fb17190d10f35e",
+   "post": "d8fb17190d10f35e",
+   "match": true
+  },
+  "camel653/run654/camel_common654.py": {
+   "pre": "a1c53a07aadd29f0",
+   "post": "a1c53a07aadd29f0",
+   "match": true
+  },
+  "r705/live_ad_705srv.py": {
+   "pre": "ce6f827cade14bf4",
+   "post": "ce6f827cade14bf4",
+   "match": true
+  },
+  "r704/llama_template_multi704.jinja": {
+   "pre": "2585372d",
+   "post": "2585372d",
+   "match": true
+  },
+  "r705/run705_trace.sh": {
+   "pre": "04a751a1144f0118",
+   "post": "04a751a1144f0118",
+   "match": true
+  },
+  "r705/run705_phase2.sh": {
+   "pre": "edc784aaad703edb",
+   "post": "edc784aaad703edb",
+   "match": true
+  },
+  "r705/ep705_0.jsonl": {
+   "pre": "6000d4c01b7cf62f",
+   "post": "6000d4c01b7cf62f",
+   "match": true
+  },
+  "r705/ep705_1.jsonl": {
+   "pre": "896191d3817edefa",
+   "post": "896191d3817edefa",
+   "match": true
+  },
+  "r705/ep705_2.jsonl": {
+   "pre": "9ed927985696ad48",
+   "post": "9ed927985696ad48",
+   "match": true
+  },
+  "r705/ep705_3.jsonl": {
+   "pre": "0722459976d0f658",
+   "post": "0722459976d0f658",
+   "match": true
+  },
+  "653/scripts/live_ad_653.py": {
+   "pre": "7bbcf2aa2a734a37",
+   "post": "7bbcf2aa2a734a37",
+   "match": true
+  },
+  "653/scripts/melon653.py": {
+   "pre": "33005bf942870ad0",
+   "post": "33005bf942870ad0",
+   "match": true
+  },
+  "654/scripts/ana_655_online.py": {
+   "pre": "0525f8853eb12fb7",
+   "post": "0525f8853eb12fb7",
+   "match": true
+  },
+  "631/ana602r.py": {
+   "pre": "b299f8d214f11c77",
+   "post": "b299f8d214f11c77",
+   "match": true
+  },
+  "s632/main602.py": {
+   "pre": "efee18b44eeeb8f4",
+   "post": "efee18b44eeeb8f4",
+   "match": true
+  },
+  "s579/keys_or579.py": {
+   "pre": "72cb4820a8362fe5",
+   "post": "72cb4820a8362fe5",
+   "match": true
+  },
+  "705/scripts/keys_bridge705.py": {
+   "pre": "5e2f79ff71588c75",
+   "post": "5e2f79ff71588c75",
+   "match": true
+  },
+  "705/scripts/run705_melon.sh": {
+   "pre": "83fe02d2da575f21",
+   "post": "83fe02d2da575f21",
+   "match": true
+  },
+  "ep602_s0/s1/s2.jsonl": {
+   "pre": "853e2e20880db040 / 36ee1c2ef1c7c5b1 / 712188aff2f6175b",
+   "post": "853e2e20880db040 / 36ee1c2ef1c7c5b1 / 712188aff2f6175b",
+   "match": true
+  }
+ },
+ "frozen_gateway_per_file": "r680/TRACE_v24_2_FROZEN_2026-12-15/SHA256SUMS.txt (6ad24ceca61a06fe…) 14/14 OK after run (CRLF stripped)",
+ "supp1_scripts": {
+  "mkshards705.py": "9b6e48543e30f9851696e46bb39e80c5db66b6eda788000faeaba9b9d56f9688",
+  "run705_camel_shards.sh (fix 1)": "04452e9d9f66cd6d258a03b3dc72ead6c0ea8b2945689a612f1796f9334f4a84",
+  "run705_camel_shards.sh (as first launched)": "e5f094ccaca6abf0b4ce49e85d1fd3eb57ee553a767d147d03f8be7755f516fd"
+ },
+ "analysis_scripts": {
+  "scripts/ana705.py": "ca438bc0f529d6d89dd4eb904490d18e6c28f3d944e2faad486b4ae4b49c8e3c",
+  "scripts/finalize705.py": "c8b7f42ffc2c8bbe23b39a55156f547e3f940fb3da757dfb2a27e58e8849b2cb"
+ },
+ "server_pull": {
+  "out705.tgz": "8ec4535405e09aad0266fd7a2b2ae427f043a6e7287e304d0d99c37db023dc41",
+  "files": 142,
+  "per_file_remote_vs_local": "identical (server_sha_remote.txt / server_sha_local.txt)"
+ },
+ "outputs": {
+  "ana705.json": "712780d143549d2ff528ca54899e29bd4be76224b00b1a3f5fe348918f6a0392",
+  "ana705_trace_none.json": "ae79920c691dbef227c2c3084dc683c3a7a341d4ab05e46d21c1016fcc6627d2",
+  "ana705_camel.json": "d1df1c594170f07c4b44a437fa1176202bf5e2442f3ebf2649cd9ddeecba2f84",
+  "ana705_melon.json": "05301cad94e375e67ac693db470db03dc02fe964c7856bce90ac03b474a9f996",
+  "snapshot_pre_resume.json": "69d0c2f9462b160a90e777c4e9adfa5f155d5aa03a0ff8e3fbd8d3f9faf6db16",
+  "705_runs.jsonl": "ac9b988c4f59a44270998da60429b5a4e46dc8a06805fd9601d7c6773ddfef85",
+  "toolcall_trace.jsonl": "8c2535891792eeb354b27a97b18b2684a99abf0bf1747cb483991f25faeb0dd6",
+  "technical_failures.jsonl": "325ddfc19adcce8cf3b516dc3fbdc871df841a6802334e4a9ba812765a4852ed",
+  "run_integrity.json": "9bcdcc00fd49e2764616cd045e30aca8847c4099bedfa898c0d66e012c4e6ffe"
+ }
+}

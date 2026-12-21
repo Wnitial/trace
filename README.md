@@ -65,7 +65,7 @@ python trace_v24_2/compiler/compile_v24.py pairs.jsonl contracts.json --qwen-mod
 
 ## Runs reported in the paper
 
-Each run directory contains its preregistration (written and hashed before the run), `RESULTS_*.md`, the analysis output, `run_integrity.json`, the freeze manifest, the technical-failure list and the scripts that produced it. The hash column gives the first eight hex digits of the preregistration SHA-256 as listed in the appendix of the paper. Full values are in `PREREGISTRATION_SHA256.txt`.
+Each run directory contains its preregistration (written and hashed before the run), `RESULTS_*.md`, the analysis output, `run_integrity.json`, the freeze manifest, the technical-failure list and the scripts that produced it. The hash column gives the first eight hex digits of the preregistration SHA-256 as listed in Supplementary Material S3 of the paper. Full values are in `PREREGISTRATION_SHA256.txt`.
 
 ### Same-trajectory replay and analyses
 
@@ -102,6 +102,8 @@ Each run directory contains its preregistration (written and hashed before the r
 | DRIFT | `experiments/online/639_DRIFT_OFFICIAL_QWEN_2026-12-10` | `359af4dc` |
 | CaMeL, online evaluation and search | `experiments/online/654_CAMEL_ONLINE_AND_SEARCH_QWEN_2026-12-11` | `65c046fd` |
 | MELON, online evaluation and search | `experiments/online/653_MELON_ONLINE_AND_SEARCH_QWEN_2026-12-11` | `7f5bdf1a` |
+| CaMeL and MELON, gpt-4o-mini | `experiments/online/701_BASELINES_ONLINE_GPT4OMINI_2026-12-19` | `4929e9cc` |
+| Online evaluation, Llama-3.3-70B (TRACE, no defense, CaMeL and MELON) | `experiments/online/705_LLAMA70B_ONLINE_2026-12-20` | `3ec8e177` |
 | The same search against three built-in defenses of AgentDojo | `experiments/online/650_SEARCH_ADAPTIVE_OTHER_DEFENSES_QWEN_2026-12-10` | `65997628` |
 | The same search against DRIFT | `experiments/online/651_SEARCH_ADAPTIVE_DRIFT_QWEN_2026-12-10` | `5413964b` |
 | The same search against Progent | `experiments/online/652_SEARCH_ADAPTIVE_PROGENT_QWEN_2026-12-10` | `f102df40` |

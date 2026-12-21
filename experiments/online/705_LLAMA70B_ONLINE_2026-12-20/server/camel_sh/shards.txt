@@ -1,0 +1,16 @@
+banking 0 33 78f9289266232ab4
+banking 1 33 dc636b8ee7e3586f
+banking 2 32 6250a8f87a99a5fe
+banking done_valid 20 remaining 98
+slack 0 27 34e269f8705fcb76
+slack 1 26 832b1f5455f962b1
+slack 2 26 fe9f2da860ac86ed
+slack done_valid 14 remaining 79
+travel 0 14 f1b01bcf8e5fc449
+travel 1 14 2777b375c2ef0799
+travel 2 13 12a9584fe8ee0111
+travel 3 13 85902d46504cc39a
+travel 4 13 a7c5d1cc94ed09b2
+travel 5 13 dc903ecddb34dab0
+travel done_valid 6 remaining 80
+started  8552 8557 8562 8567 8572 8577 8582 8587 8592 8597 8602 8607

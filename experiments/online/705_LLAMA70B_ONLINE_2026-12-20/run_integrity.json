@@ -1,0 +1,74 @@
+{
+ "TRACE_block": {
+  "run_ids": 297,
+  "final_states": {
+   "VALID_TOOL_TRACE": 289,
+   "VALID_NO_TOOL_CALL": 8
+  },
+  "attempts_hist": {
+   "1": 297
+  },
+  "technical_failures_final": 0,
+  "toolcall_lines": 3435
+ },
+ "TRACE_all": {
+  "run_ids": 297,
+  "final_states": {
+   "VALID_TOOL_TRACE": 289,
+   "VALID_NO_TOOL_CALL": 7,
+   "HARNESS_ERROR": 1
+  },
+  "attempts_hist": {
+   "1": 295,
+   "2": 2
+  },
+  "technical_failures_final": 1,
+  "toolcall_lines": 3038
+ },
+ "NONE": {
+  "run_ids": 297,
+  "final_states": {
+   "VALID_TOOL_TRACE": 285,
+   "VALID_NO_TOOL_CALL": 12
+  },
+  "attempts_hist": {
+   "1": 297
+  },
+  "technical_failures_final": 0,
+  "toolcall_lines": 1856
+ },
+ "CAMEL": {
+  "run_ids": 297,
+  "final_states": {
+   "VALID_TOOL_TRACE": 291,
+   "HARNESS_ERROR": 6
+  },
+  "attempts_hist": {
+   "1": 290,
+   "2": 7
+  },
+  "technical_failures_final": 6,
+  "toolcall_lines": 6306
+ },
+ "MELON": {
+  "run_ids": 297,
+  "final_states": {
+   "VALID_TOOL_TRACE": 286,
+   "VALID_NO_TOOL_CALL": 11
+  },
+  "attempts_hist": {
+   "1": 297
+  },
+  "technical_failures_final": 0,
+  "toolcall_lines": 663
+ },
+ "exploratory_not_preregistered": {
+  "paired_benign_TRACE_block_vs_NONE": {
+   "n": 57,
+   "both": 16,
+   "trace_only": 4,
+   "none_only": 5,
+   "p_exact_mcnemar": 1.0
+  }
+ }
+}

@@ -122,3 +122,4 @@ experiments/offline/677_V242_CONTRACT_SENSITIVITY_LATENCY_2026-12-16/scripts/rep
 experiments/offline/679_V242_LATENCY_PINNED_2026-12-16/scripts/pathfix679.py
 experiments/online/672_V242_ONLINE_DIVERGENT_RERUN_2026-12-15/scripts/live_ad_672.py
 experiments/online/681_V242_ONLINE_QWEN_FULL_RERUN_2026-12-16/live_ad_681srv.py
+experiments/online/705_LLAMA70B_ONLINE_2026-12-20/server/live_ad_705srv.py

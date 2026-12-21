@@ -1,0 +1,12 @@
+{
+ "kind": "melon",
+ "run_ids": 297,
+ "final_states": {
+  "VALID_TOOL_TRACE": 286,
+  "VALID_NO_TOOL_CALL": 11
+ },
+ "attempts_hist": {
+  "1": 297
+ },
+ "retried": []
+}
